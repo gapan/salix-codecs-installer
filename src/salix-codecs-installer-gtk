@@ -648,17 +648,24 @@ class SalixCodecsInstaller:
     def on_button_infowindow_no_clicked(self, widget):
         Gtk.main_quit()
 
-    def on_button_update_cancel_clicked(self, widget):
+    def cancel_update(self):
         global canceltask
         canceltask = True
-        self.dialog_update.hide()
-        Gtk.main_quit()
+        if self.installing:
+            # interrupting spkg could leave a broken package behind, so
+            # install_pkgs quits when the current package is done
+            self.button_update_cancel.set_sensitive(False)
+        else:
+            self.dialog_update.hide()
+            Gtk.main_quit()
+
+    def on_button_update_cancel_clicked(self, widget):
+        self.cancel_update()
 
     def on_dialog_update_delete_event(self, widget, event):
-        global canceltask
-        canceltask = True
-        self.dialog_update.hide()
-        Gtk.main_quit()
+        self.cancel_update()
+        # don't destroy the window, it may have to stay open for a while
+        return True
 
     def md5sum_check(self, filename, md5sum):
         md5 = hashlib.md5()
@@ -779,6 +786,7 @@ class SalixCodecsInstaller:
                                 return
                         step += 1
             # install packages
+            self.installing = True
             GLib.idle_add(self.progressbar_repo.hide)
             GLib.idle_add(self.dialog_update.set_title, _('Installing packages'))
             success = True
@@ -801,6 +809,9 @@ class SalixCodecsInstaller:
                             success = False
                             break
                         step += 1
+            if success and canceltask:
+                GLib.idle_add(Gtk.main_quit)
+                return
             if success and self.skipped_pkgs:
                 success = False
                 GLib.idle_add(
@@ -961,6 +972,9 @@ class SalixCodecsInstaller:
 
         # packages that should be installed, but slapt-get left out
         self.skipped_pkgs = []
+
+        # True while spkg is running
+        self.installing = False
 
 
 if __name__ == "__main__":
