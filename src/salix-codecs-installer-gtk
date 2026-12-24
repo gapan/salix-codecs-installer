@@ -420,6 +420,8 @@ class SalixCodecsInstaller:
                     if not self.verify_checksum(working_dir, checksum):
                         self.dialog_update.hide()
                         self.messagedialog_repo_checksum.show()
+                        # never use anything from this repository
+                        raise KeyboardInterrupt
                 step += 1
                 self.progressbar_repo_total.set_fraction(step / steps)
             if not canceltask:
