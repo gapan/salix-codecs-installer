@@ -12,10 +12,12 @@ import subprocess
 import errno
 import chardet
 import hashlib
+import socket
 import threading
 import gzip
 import urllib.request, urllib.error, urllib.parse
 import urlgrabber
+import urlgrabber.grabber
 import urlgrabber.progress as urlp
 from textconfig import TextConfig
 
@@ -56,6 +58,14 @@ def pkg_is_installed(pkg):
         return True, None
     return False, pkg
 
+
+
+def is_download_error(e):
+    if isinstance(e, urlgrabber.grabber.URLGrabError):
+        # 16 means that the local file could not be written
+        return e.errno != 16
+    return isinstance(e, (urllib.error.URLError, ConnectionError,
+                          socket.timeout))
 
 
 class PackageListError(Exception):
@@ -588,9 +598,12 @@ class SalixCodecsInstaller:
         except PackageListError:
             GLib.idle_add(self.dialog_update.hide)
             GLib.idle_add(self.messagedialog_pkglist_error.show)
-        except IOError:
+        except OSError as e:
             GLib.idle_add(self.dialog_update.hide)
-            GLib.idle_add(self.messagedialog_dir_error.show)
+            if is_download_error(e):
+                GLib.idle_add(self.messagedialog_sources_error.show)
+            else:
+                GLib.idle_add(self.messagedialog_dir_error.show)
 
     def on_button_infowindow_no_clicked(self, widget):
         Gtk.main_quit()
@@ -714,12 +727,12 @@ class SalixCodecsInstaller:
                 GLib.idle_add(self.messagedialog_pkginstall_error.show)
         except KeyboardInterrupt:
             GLib.idle_add(self.dialog_update.hide)
-        except OSError:
+        except OSError as e:
             GLib.idle_add(self.dialog_update.hide)
-            GLib.idle_add(self.messagedialog_dir_error.show)
-        except IOError:
-            GLib.idle_add(self.dialog_update.hide)
-            GLib.idle_add(self.messagedialog_dir_error.show)
+            if is_download_error(e):
+                GLib.idle_add(self.messagedialog_sources_error.show)
+            else:
+                GLib.idle_add(self.messagedialog_dir_error.show)
 
     def on_button_dlg_pkglist_cancel_clicked(self, widget):
         Gtk.main_quit()
