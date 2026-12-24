@@ -105,7 +105,7 @@ not_installed_pkgs=`echo $not_installed_pkgs | sed "s/ /\n/g" | sort | \
 #
 # If there is nothing to install, inform the user and exit
 #
-if [[ x$not_installed_pkgs == x"" ]]; then
+if [[ -z "${not_installed_pkgs// /}" ]]; then
 	MSG=$( gettext "All codec packages are already installed." )
 	TITLE=$( gettext "Nothing to install" )
 	dialog --title "$TITLE" \
