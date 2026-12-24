@@ -14,7 +14,10 @@ import chardet
 import hashlib
 import socket
 import threading
+import traceback
 import gzip
+import zlib
+import http.client
 import urllib.request, urllib.error, urllib.parse
 import urlgrabber
 import urlgrabber.grabber
@@ -68,7 +71,9 @@ def is_download_error(e):
         # 16 means that the local file could not be written
         return e.errno != 16
     return isinstance(e, (urllib.error.URLError, ConnectionError,
-                          socket.timeout))
+                          socket.timeout, http.client.HTTPException,
+                          # incomplete or corrupted .gz files
+                          EOFError, zlib.error, gzip.BadGzipFile))
 
 
 class PackageListError(Exception):
@@ -208,7 +213,8 @@ class SalixCodecsInstaller:
     def write_package_data_file(self, pkgtxt_file, mirror, priority,
                                 checksums_list):
         working_dir = self.working_dir
-        with open(working_dir + '/package_data.new', 'a') as f:
+        with open(working_dir + '/package_data.new', 'a',
+                  encoding='utf-8') as f:
             has_mirror_line = False
             is_extra = False
             pkgname = ''
@@ -224,7 +230,8 @@ class SalixCodecsInstaller:
                     encoding = chardet.detect(line)['encoding']
                     try:
                         line_str = line.decode(encoding)
-                    except UnicodeDecodeError:
+                    except (UnicodeDecodeError, LookupError, TypeError):
+                        # the encoding is None if it can't be guessed
                         continue
                 if line_str.startswith('PACKAGE NAME'):
                     pkgname = line_str.partition('PACKAGE NAME:')[2].strip()
@@ -274,7 +281,7 @@ class SalixCodecsInstaller:
                 with gzip.open(checksumspath, 'rb') as f:
                     checksums_file = f.readlines()
             else:
-                with open(checksumspath) as f:
+                with open(checksumspath, encoding='utf-8') as f:
                     checksums_file = f.readlines()
             for line in checksums_file:
                 try:
@@ -505,7 +512,7 @@ class SalixCodecsInstaller:
 
     def pkg_detailed_list(self, uris):
         working_dir = self.working_dir
-        with open(working_dir + '/package_data') as f:
+        with open(working_dir + '/package_data', encoding='utf-8') as f:
             package_data = f.readlines()
         uri_list = []
         for i in uris:
@@ -623,12 +630,15 @@ class SalixCodecsInstaller:
         except PackageListError:
             GLib.idle_add(self.dialog_update.hide)
             GLib.idle_add(self.messagedialog_pkglist_error.show)
-        except OSError as e:
+        except Exception as e:
             GLib.idle_add(self.dialog_update.hide)
             if is_download_error(e):
                 GLib.idle_add(self.messagedialog_sources_error.show)
-            else:
+            elif isinstance(e, OSError):
                 GLib.idle_add(self.messagedialog_dir_error.show)
+            else:
+                traceback.print_exc()
+                GLib.idle_add(self.messagedialog_pkglist_error.show)
 
     def on_button_infowindow_no_clicked(self, widget):
         Gtk.main_quit()
@@ -751,12 +761,15 @@ class SalixCodecsInstaller:
                 GLib.idle_add(self.messagedialog_pkginstall_error.show)
         except KeyboardInterrupt:
             GLib.idle_add(self.dialog_update.hide)
-        except OSError as e:
+        except Exception as e:
             GLib.idle_add(self.dialog_update.hide)
             if is_download_error(e):
                 GLib.idle_add(self.messagedialog_sources_error.show)
-            else:
+            elif isinstance(e, OSError):
                 GLib.idle_add(self.messagedialog_dir_error.show)
+            else:
+                traceback.print_exc()
+                GLib.idle_add(self.messagedialog_pkginstall_error.show)
 
     def on_button_dlg_pkglist_cancel_clicked(self, widget):
         Gtk.main_quit()
