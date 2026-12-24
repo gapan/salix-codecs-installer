@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:10+0200\n"
+"POT-Creation-Date: 2026-12-24 16:31+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: Thorsten, 2012\n"
 "Language-Team: German (http://app.transifex.com/gapan/salix/language/de/)\n"
@@ -22,16 +22,16 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
+#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:153
 msgid "All codec packages are already installed."
 msgstr "Alle Codec-Pakete sind bereits installiert."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
-#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
+#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:44
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
+#: src/salix-codecs-installer-gtk:824 src/salix-codecs-installer:40
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
@@ -39,7 +39,7 @@ msgstr ""
 "Klicken Sie auf Weiter, um den Paket-Cache zu aktualisieren und eine Liste "
 "der Pakete zu empfangen, die installiert werden sollen."
 
-#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
+#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:272
 msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
@@ -56,11 +56,11 @@ msgstr ""
 "Möglicherweise fehlen einige Pakete in Ihren Repositorys. Bitte überprüfen "
 "Sie Ihre Paketquellen."
 
-#: src/salix-codecs-installer-gtk:848
+#: src/salix-codecs-installer-gtk:874
 msgid "Description"
 msgstr "Beschreibung"
 
-#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
+#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:273
 msgid "Done!"
 msgstr "Erledigt!"
 
@@ -68,13 +68,15 @@ msgstr "Erledigt!"
 msgid "Download rate:"
 msgstr "Downloadrate:"
 
-#: src/salix-codecs-installer-gtk:647
+#: src/salix-codecs-installer-gtk:667
 msgid "Downloading packages"
 msgstr "Lade Pakete herunter"
 
 #: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
 #: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
 #: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
+#: src/salix-codecs-installer.ui:789 src/salix-codecs-installer:25
+#: src/salix-codecs-installer:262 src/salix-codecs-installer:282
 msgid "Error"
 msgstr "Fehler"
 
@@ -95,7 +97,7 @@ msgstr ""
 "kompromittiertes Repository verwenden. Bitte überprüfen Sie Ihre "
 "Paketquellen."
 
-#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
+#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:865
 msgid "Install"
 msgstr "Installieren"
 
@@ -109,33 +111,34 @@ msgstr "Installiere Codecs für Formate mit rechtlichen Einschränkungen"
 msgid "Install multimedia codecs"
 msgstr "Installiere Multimedia-Codecs"
 
-#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
+#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:42
 msgid "Install multimedia codecs?"
 msgstr "Multimedia-Codecs installieren?"
 
-#: src/salix-codecs-installer-gtk:698
+#: src/salix-codecs-installer-gtk:718
 msgid "Installing packages"
 msgstr "Installiere Pakete"
 
-#: src/salix-codecs-installer.ui:466
+#: src/salix-codecs-installer.ui:466 src/salix-codecs-installer:24
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
 "Anscheinend haben Sie nicht die Zugriffsrechte, um die Repository-Dateien zu "
 "schreiben."
 
-#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
+#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:191
 msgid "List of packages to install"
 msgstr "Liste der Pakete zum Installieren"
 
-#: src/salix-codecs-installer-gtk:842
+#: src/salix-codecs-installer-gtk:868
 msgid "Name"
 msgstr "Name"
 
-#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
+#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:43
 msgid "Next"
 msgstr "Weiter"
 
-#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
+#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:154
+#: src/salix-codecs-installer:204
 msgid "Nothing to install"
 msgstr "Nichts zu installieren"
 
@@ -143,7 +146,7 @@ msgstr "Nichts zu installieren"
 msgid "OK"
 msgstr "OK"
 
-#: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
+#: src/salix-codecs-installer-gtk:823 src/salix-codecs-installer:39
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
@@ -155,7 +158,7 @@ msgstr ""
 msgid "Quit"
 msgstr "Beenden"
 
-#: src/salix-codecs-installer-gtk:320
+#: src/salix-codecs-installer-gtk:320 src/salix-codecs-installer:82
 msgid "Reading package lists..."
 msgstr "Lese Paketlisten..."
 
@@ -183,7 +186,7 @@ msgstr "Empfange Paketdaten..."
 msgid "Retrieving patch list..."
 msgstr "Empfange Patchliste..."
 
-#: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
+#: src/salix-codecs-installer-gtk:821 src/salix-codecs-installer:37
 msgid ""
 "Some multimedia codecs are patent encumbered and pose distribution problems "
 "in certain countries. Therefore, support for all codecs is not included by "
@@ -192,6 +195,21 @@ msgstr ""
 "Einige Multimedia-Codecs sind patentgeschützt und stellen ein "
 "Distributionsproblem in einigen Ländern dar. Deshalb unterstützt Salix "
 "standardmäßig nicht alle Codecs."
+
+#: src/salix-codecs-installer.ui:797 src/salix-codecs-installer:281
+msgid "The codecs installer could not be removed from your system."
+msgstr ""
+"Das Codec-Installationsprogramm konnte nicht von Ihrem System entfernt "
+"werden."
+
+#: src/salix-codecs-installer:224
+msgid ""
+"The following packages were not selected, but they are required by the "
+"selected ones and will be installed anyway. Do you want to continue?"
+msgstr ""
+"Die folgenden Pakete wurden nicht ausgewählt, werden aber von den "
+"ausgewählten Paketen benötigt und daher trotzdem installiert. Möchten Sie "
+"fortfahren?"
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -203,7 +221,7 @@ msgstr ""
 "sicher, dass Sie eine funktionierende Internetverbindung haben und dass die "
 "richtigen Paketquellen in /etc/slapt-get/slapt-getrc eingetragen sind."
 
-#: src/salix-codecs-installer.ui:587
+#: src/salix-codecs-installer.ui:587 src/salix-codecs-installer:261
 msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
@@ -213,7 +231,7 @@ msgstr ""
 "sicher, dass genügend freier Speicher auf Ihrer Festplatte verfügbar ist und "
 "dass sie mit Schreibrechten eingehängt ist. Versuchen Sie es dann erneut."
 
-#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
+#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:190
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
@@ -226,7 +244,7 @@ msgstr ""
 msgid "Total progress"
 msgstr "Gesamtfortschritt"
 
-#: src/salix-codecs-installer-gtk:573
+#: src/salix-codecs-installer-gtk:587
 msgid "Updating local package cache"
 msgstr "Aktualisiere lokalen Paket-Cache"
 
@@ -234,11 +252,11 @@ msgstr "Aktualisiere lokalen Paket-Cache"
 msgid "Verifying checksum signature..."
 msgstr "Verifiziere Prüfsummensignatur..."
 
-#: src/salix-codecs-installer-gtk:845
+#: src/salix-codecs-installer-gtk:871
 msgid "Version"
 msgstr "Version"
 
-#: src/salix-codecs-installer-gtk:796 src/salix-codecs-installer:26
+#: src/salix-codecs-installer-gtk:822 src/salix-codecs-installer:38
 msgid ""
 "You will be able to play files encoded with free codecs, but you will not be "
 "able to play commercial DVDs or use some proprietary formats without these "

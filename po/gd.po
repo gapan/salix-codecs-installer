@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:10+0200\n"
+"POT-Creation-Date: 2026-12-24 16:31+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: fb838fb90678363d4ec2dd7b668cfac6_65891b7 "
 "<4d8ae0baddab3f20efb01cabef66bdda_8048>, 2011-2013\n"
@@ -23,16 +23,16 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n==1 || n==11) ? 0 : (n==2 || n==12) ? 1 : "
 "(n > 2 && n < 20) ? 2 : 3;\n"
 
-#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
+#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:153
 msgid "All codec packages are already installed."
 msgstr "Tha na pacaidean codec uile stàlaichte mar-thà."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
-#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
+#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:44
 msgid "Cancel"
 msgstr "Sguir dheth"
 
-#: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
+#: src/salix-codecs-installer-gtk:824 src/salix-codecs-installer:40
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
@@ -40,7 +40,7 @@ msgstr ""
 "Briog air “Air adhart” gus tasgadan nam pacaidean ùrachadh agus liosta "
 "fhaighinn de na pacaidean a thèid a stàladh."
 
-#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
+#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:272
 msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
@@ -57,11 +57,11 @@ msgstr ""
 "Dh'fhaoidte gu bheil cuid de phacaidean a dhìth sna h-ionadan-tasgaidh agad. "
 "Thoir sùil air tùsan nam pacaidean agad."
 
-#: src/salix-codecs-installer-gtk:848
+#: src/salix-codecs-installer-gtk:874
 msgid "Description"
 msgstr "Dealbh-chunntas"
 
-#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
+#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:273
 msgid "Done!"
 msgstr "Dèante!"
 
@@ -69,13 +69,15 @@ msgstr "Dèante!"
 msgid "Download rate:"
 msgstr "Ìre luchdaidh a-nuas:"
 
-#: src/salix-codecs-installer-gtk:647
+#: src/salix-codecs-installer-gtk:667
 msgid "Downloading packages"
 msgstr "Luchdadh a-nuas pacaidean"
 
 #: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
 #: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
 #: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
+#: src/salix-codecs-installer.ui:789 src/salix-codecs-installer:25
+#: src/salix-codecs-installer:262 src/salix-codecs-installer:282
 msgid "Error"
 msgstr "Mearachd"
 
@@ -97,7 +99,7 @@ msgstr ""
 "bheil thu a' cleachdadh ionad-tasgaidh a chaidh a thruailleadh. Thoir sùil "
 "air tùsan nam pacaidean agad."
 
-#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
+#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:865
 msgid "Install"
 msgstr "Stàlaich"
 
@@ -111,33 +113,34 @@ msgstr "Stàlaich codec-ean riatanach airson cluich fòrmatan cuibhrichte"
 msgid "Install multimedia codecs"
 msgstr "Stàlaich codec-ean ioma-mheadhanan"
 
-#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
+#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:42
 msgid "Install multimedia codecs?"
 msgstr "A bheil thu airson codec-ean ioma-mheadhanan a stàladh?"
 
-#: src/salix-codecs-installer-gtk:698
+#: src/salix-codecs-installer-gtk:718
 msgid "Installing packages"
 msgstr "Stàladh pacaidean"
 
-#: src/salix-codecs-installer.ui:466
+#: src/salix-codecs-installer.ui:466 src/salix-codecs-installer:24
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
 "Tha coltas nach eil na ceadan agad gus faidhlichean an ionaid-tasgaidh a "
 "sgrìobhadh."
 
-#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
+#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:191
 msgid "List of packages to install"
 msgstr "Liosta nam pacaidean ri stàladh"
 
-#: src/salix-codecs-installer-gtk:842
+#: src/salix-codecs-installer-gtk:868
 msgid "Name"
 msgstr "Ainm"
 
-#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
+#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:43
 msgid "Next"
 msgstr "Air adhart"
 
-#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
+#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:154
+#: src/salix-codecs-installer:204
 msgid "Nothing to install"
 msgstr "Chan eil dad ri stàladh"
 
@@ -145,7 +148,7 @@ msgstr "Chan eil dad ri stàladh"
 msgid "OK"
 msgstr "Ceart ma-thà"
 
-#: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
+#: src/salix-codecs-installer-gtk:823 src/salix-codecs-installer:39
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
@@ -157,7 +160,7 @@ msgstr ""
 msgid "Quit"
 msgstr "Fàg an-seo"
 
-#: src/salix-codecs-installer-gtk:320
+#: src/salix-codecs-installer-gtk:320 src/salix-codecs-installer:82
 msgid "Reading package lists..."
 msgstr "A' leughadh liostaichean nam pacaidean..."
 
@@ -185,7 +188,7 @@ msgstr "A' faighinn air ais dàta nam pacaidean..."
 msgid "Retrieving patch list..."
 msgstr "A' faighinn air ais liosta nan càraidhean..."
 
-#: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
+#: src/salix-codecs-installer-gtk:821 src/salix-codecs-installer:37
 msgid ""
 "Some multimedia codecs are patent encumbered and pose distribution problems "
 "in certain countries. Therefore, support for all codecs is not included by "
@@ -194,6 +197,21 @@ msgstr ""
 "Tha cuid de chodec-ean ioma-mheadhanan fo chuingealachadh pheutantan agus "
 "tha duilgheadasan ann a thaobh an sgaoilidh ann an cuid a dhùthchannan. Mar "
 "sin, chan eil taic ris a h-uile codec am broinn Salix a ghnàth."
+
+#: src/salix-codecs-installer.ui:797 src/salix-codecs-installer:281
+msgid "The codecs installer could not be removed from your system."
+msgstr ""
+"Cha b' urrainn dhuinn stàlaichear nan codec-ean a thoirt air falbh on t-"
+"siostam agad."
+
+#: src/salix-codecs-installer:224
+msgid ""
+"The following packages were not selected, but they are required by the "
+"selected ones and will be installed anyway. Do you want to continue?"
+msgstr ""
+"Cha deach na pacaidean a leanas a thaghadh, ach tha feum aig na pacaidean a "
+"thagh thu orra agus thèid an stàladh co-dhiù. A bheil thu airson leantainn "
+"air adhart?"
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -205,7 +223,7 @@ msgstr ""
 "cinnteach gu bheil ceangal ris an eadar-lìon agad a tha ag obair agus gun "
 "deach na tùsan cearta a shònrachadh ann an /etc/slapt-get/slapt-getrc."
 
-#: src/salix-codecs-installer.ui:587
+#: src/salix-codecs-installer.ui:587 src/salix-codecs-installer:261
 msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
@@ -215,7 +233,7 @@ msgstr ""
 "àite gu leòr air a' chlàr-chruaidh agad agus gu bheil e air a mhunntachadh "
 "le cead sgrìobhaidh is feuch ris a-rithist."
 
-#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
+#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:190
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
@@ -228,7 +246,7 @@ msgstr ""
 msgid "Total progress"
 msgstr "Suim an adhartais"
 
-#: src/salix-codecs-installer-gtk:573
+#: src/salix-codecs-installer-gtk:587
 msgid "Updating local package cache"
 msgstr "Ùrachadh tasgadan ionadail nam pacaidean"
 
@@ -236,11 +254,11 @@ msgstr "Ùrachadh tasgadan ionadail nam pacaidean"
 msgid "Verifying checksum signature..."
 msgstr "A' dearbhadh soidhneadh na suime-dearbhaidh..."
 
-#: src/salix-codecs-installer-gtk:845
+#: src/salix-codecs-installer-gtk:871
 msgid "Version"
 msgstr "Tionndadh"
 
-#: src/salix-codecs-installer-gtk:796 src/salix-codecs-installer:26
+#: src/salix-codecs-installer-gtk:822 src/salix-codecs-installer:38
 msgid ""
 "You will be able to play files encoded with free codecs, but you will not be "
 "able to play commercial DVDs or use some proprietary formats without these "

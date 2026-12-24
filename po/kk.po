@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:10+0200\n"
+"POT-Creation-Date: 2026-12-24 16:31+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Kazakh (http://app.transifex.com/gapan/salix/language/kk/)\n"
@@ -17,16 +17,16 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
-#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
+#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:153
 msgid "All codec packages are already installed."
 msgstr "Барлық кодек дестелері орнатылған."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
-#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
+#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:44
 msgid "Cancel"
 msgstr "Бас тарту"
 
-#: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
+#: src/salix-codecs-installer-gtk:824 src/salix-codecs-installer:40
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
@@ -34,7 +34,7 @@ msgstr ""
 "Дестелер кэшін жаңарту және орнатылатын дестелер тізімін алу үшін «Келесі» "
 "батырмасын басыңыз."
 
-#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
+#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:272
 msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
@@ -50,11 +50,11 @@ msgstr ""
 "Орнатылатын дестелер тізімін жасау мүмкін емес. Репозиторийлеріңізде кейбір "
 "дестелер жоқ болуы мүмкін. Дестелер көздерін тексеріңіз."
 
-#: src/salix-codecs-installer-gtk:848
+#: src/salix-codecs-installer-gtk:874
 msgid "Description"
 msgstr "Сипаттамасы"
 
-#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
+#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:273
 msgid "Done!"
 msgstr "Дайын!"
 
@@ -62,13 +62,15 @@ msgstr "Дайын!"
 msgid "Download rate:"
 msgstr "Жүктеп алу жылдамдығы:"
 
-#: src/salix-codecs-installer-gtk:647
+#: src/salix-codecs-installer-gtk:667
 msgid "Downloading packages"
 msgstr "Дестелер жүктеп алынуда"
 
 #: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
 #: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
 #: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
+#: src/salix-codecs-installer.ui:789 src/salix-codecs-installer:25
+#: src/salix-codecs-installer:262 src/salix-codecs-installer:282
 msgid "Error"
 msgstr "Қате"
 
@@ -89,7 +91,7 @@ msgstr ""
 "репозиторийді пайдаланып отырған болуыңыз мүмкін. Дестелер көздерін "
 "тексеріңіз."
 
-#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
+#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:865
 msgid "Install"
 msgstr "Орнату"
 
@@ -103,31 +105,32 @@ msgstr "Шектелген пішімдерді ойнату үшін қажет
 msgid "Install multimedia codecs"
 msgstr "Мультимедиа кодектерін орнату"
 
-#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
+#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:42
 msgid "Install multimedia codecs?"
 msgstr "Мультимедиа кодектерін орнату керек пе?"
 
-#: src/salix-codecs-installer-gtk:698
+#: src/salix-codecs-installer-gtk:718
 msgid "Installing packages"
 msgstr "Дестелер орнатылуда"
 
-#: src/salix-codecs-installer.ui:466
+#: src/salix-codecs-installer.ui:466 src/salix-codecs-installer:24
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr "Сізде репозиторий файлдарын жазуға рұқсат жоқ сияқты."
 
-#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
+#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:191
 msgid "List of packages to install"
 msgstr "Орнатылатын дестелер тізімі"
 
-#: src/salix-codecs-installer-gtk:842
+#: src/salix-codecs-installer-gtk:868
 msgid "Name"
 msgstr "Атауы"
 
-#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
+#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:43
 msgid "Next"
 msgstr "Келесі"
 
-#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
+#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:154
+#: src/salix-codecs-installer:204
 msgid "Nothing to install"
 msgstr "Орнататын ештеңе жоқ"
 
@@ -135,7 +138,7 @@ msgstr "Орнататын ештеңе жоқ"
 msgid "OK"
 msgstr "ОК"
 
-#: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
+#: src/salix-codecs-installer-gtk:823 src/salix-codecs-installer:39
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
@@ -147,7 +150,7 @@ msgstr ""
 msgid "Quit"
 msgstr "Шығу"
 
-#: src/salix-codecs-installer-gtk:320
+#: src/salix-codecs-installer-gtk:320 src/salix-codecs-installer:82
 msgid "Reading package lists..."
 msgstr "Дестелер тізімдері оқылуда..."
 
@@ -175,7 +178,7 @@ msgstr "Дестелер деректері алынуда..."
 msgid "Retrieving patch list..."
 msgstr "Патчтар тізімі алынуда..."
 
-#: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
+#: src/salix-codecs-installer-gtk:821 src/salix-codecs-installer:37
 msgid ""
 "Some multimedia codecs are patent encumbered and pose distribution problems "
 "in certain countries. Therefore, support for all codecs is not included by "
@@ -184,6 +187,18 @@ msgstr ""
 "Кейбір мультимедиа кодектері патенттермен шектелген, сондықтан оларды кейбір "
 "елдерде тарату қиындық тудырады. Осыған байланысты Salix жүйесінде әдепкі "
 "бойынша барлық кодектердің қолдауы қамтылмаған."
+
+#: src/salix-codecs-installer.ui:797 src/salix-codecs-installer:281
+msgid "The codecs installer could not be removed from your system."
+msgstr "Кодектерді орнату құралын жүйеңізден өшіру мүмкін болмады."
+
+#: src/salix-codecs-installer:224
+msgid ""
+"The following packages were not selected, but they are required by the "
+"selected ones and will be installed anyway. Do you want to continue?"
+msgstr ""
+"Келесі дестелер таңдалмаған, бірақ олар таңдалған дестелерге қажет, "
+"сондықтан бәрібір орнатылады. Жалғастырғыңыз келе ме?"
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -195,7 +210,7 @@ msgstr ""
 "байланысы жұмыс істеп тұрғанына және /etc/slapt-get/slapt-getrc ішінде дұрыс "
 "көздер көрсетілгеніне көз жеткізіңіз."
 
-#: src/salix-codecs-installer.ui:587
+#: src/salix-codecs-installer.ui:587 src/salix-codecs-installer:261
 msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
@@ -205,7 +220,7 @@ msgstr ""
 "жеткілікті екеніне және оның жазу құқығымен тіркелгеніне көз жеткізіп, "
 "қайталап көріңіз."
 
-#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
+#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:190
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
@@ -218,7 +233,7 @@ msgstr ""
 msgid "Total progress"
 msgstr "Жалпы барысы"
 
-#: src/salix-codecs-installer-gtk:573
+#: src/salix-codecs-installer-gtk:587
 msgid "Updating local package cache"
 msgstr "Жергілікті дестелер кэші жаңартылуда"
 
@@ -226,11 +241,11 @@ msgstr "Жергілікті дестелер кэші жаңартылуда"
 msgid "Verifying checksum signature..."
 msgstr "Бақылау сомасының қолтаңбасы тексерілуде..."
 
-#: src/salix-codecs-installer-gtk:845
+#: src/salix-codecs-installer-gtk:871
 msgid "Version"
 msgstr "Нұсқасы"
 
-#: src/salix-codecs-installer-gtk:796 src/salix-codecs-installer:26
+#: src/salix-codecs-installer-gtk:822 src/salix-codecs-installer:38
 msgid ""
 "You will be able to play files encoded with free codecs, but you will not be "
 "able to play commercial DVDs or use some proprietary formats without these "
