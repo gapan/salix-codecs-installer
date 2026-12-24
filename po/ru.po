@@ -7,14 +7,15 @@
 # ad26c78e4cea31924fe6835256c58e53_c750607 <0538253d2329600969092d4464094b84_7024>, 2011
 # ad26c78e4cea31924fe6835256c58e53_c750607 <0538253d2329600969092d4464094b84_7024>, 2012
 # Serg Bormant <bormant@mail.ru>, 2016,2022
+# Victor, 2022-2023
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-24 16:10+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
-"Last-Translator: Serg Bormant <bormant@mail.ru>, 2016,2022\n"
-"Language-Team: Russian (http://www.transifex.com/gapan/salix/language/ru/)\n"
+"Last-Translator: Victor, 2022-2023\n"
+"Language-Team: Russian (http://app.transifex.com/gapan/salix/language/ru/)\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -203,10 +204,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
-"Ошибка при попытке соединения с одним из репозиториев.\n"
-"\n"
-"Проверьте интернет-соединение и правильность указания адресов репозиториев в "
-"файле /etc/slapt-get/slapt-getrc."
+"Ошибка при попытке соединения с одним из репозиториев. Проверьте интернет-"
+"соединение и правильность указания адресов репозиториев в файле /etc/slapt-"
+"get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""

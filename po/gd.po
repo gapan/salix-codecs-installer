@@ -5,6 +5,7 @@
 # Translators:
 # fb838fb90678363d4ec2dd7b668cfac6_65891b7 <4d8ae0baddab3f20efb01cabef66bdda_8048>, 2013
 # fb838fb90678363d4ec2dd7b668cfac6_65891b7 <4d8ae0baddab3f20efb01cabef66bdda_8048>, 2011, 2012
+# fb838fb90678363d4ec2dd7b668cfac6_65891b7 <4d8ae0baddab3f20efb01cabef66bdda_8048>, 2011-2013
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
@@ -12,8 +13,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-24 16:10+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: fb838fb90678363d4ec2dd7b668cfac6_65891b7 "
-"<4d8ae0baddab3f20efb01cabef66bdda_8048>, 2013\n"
-"Language-Team: Gaelic, Scottish (http://www.transifex.com/gapan/salix/"
+"<4d8ae0baddab3f20efb01cabef66bdda_8048>, 2011-2013\n"
+"Language-Team: Gaelic, Scottish (http://app.transifex.com/gapan/salix/"
 "language/gd/)\n"
 "Language: gd\n"
 "MIME-Version: 1.0\n"
