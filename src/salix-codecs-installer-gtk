@@ -690,7 +690,7 @@ class SalixCodecsInstaller:
                 enabled = i[0]
                 if enabled:
                     steps += 1
-            # *2 because we download the md5sum too
+            # *2 because every package is downloaded and then installed
             steps = steps * 2
             # download packages
             for i in pkglist:
@@ -729,9 +729,7 @@ class SalixCodecsInstaller:
                                 GLib.idle_add(self.messagedialog_pkg_checksum.show)
                                 return
                         step += 1
-            GLib.idle_add(self.progressbar_repo_total.set_fraction, 1)
             # install packages
-            GLib.idle_add(self.progressbar_repo_total.set_fraction, 0)
             GLib.idle_add(self.progressbar_repo.hide)
             GLib.idle_add(self.dialog_update.set_title, _('Installing packages'))
             success = True
@@ -753,7 +751,7 @@ class SalixCodecsInstaller:
                         if retval != 0:
                             success = False
                             break
-                    step += 1
+                        step += 1
             if success and self.skipped_pkgs:
                 success = False
                 GLib.idle_add(
