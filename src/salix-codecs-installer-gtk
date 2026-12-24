@@ -124,8 +124,11 @@ class SalixCodecsInstaller:
             # file is already there
             self.progressbar_repo.set_fraction(1)
         else:
+            # copy_local is needed for file:// repositories, otherwise
+            # urlgrab doesn't create the file in the working directory
             urlgrabber.urlgrab(url, filename=working_dir +
-                               '/' + murl, progress_obj=meter)
+                               '/' + murl, progress_obj=meter,
+                               copy_local=1)
             self.__store_head(working_dir, murl + '.head', new)
 
     def get_sources(self):
@@ -155,6 +158,12 @@ class SalixCodecsInstaller:
             return True
         except urllib.error.HTTPError:
             return False
+        except urllib.error.URLError:
+            # a missing file in a file:// repository raises a plain URLError.
+            # For remote repositories that means a connection problem.
+            if url.startswith('file:'):
+                return False
+            raise
 
     def verify_checksum(self, working_dir, file):
         cmd = 'gpg --verify ' + working_dir + '/' + \
@@ -306,6 +315,8 @@ class SalixCodecsInstaller:
                 else:
                     self.dialog_update.hide()
                     self.messagedialog_sources_error.show()
+                    # abort, there is nothing to download
+                    raise KeyboardInterrupt
                 self.label_repo_desc.set_text(_('Retrieving package data...'))
                 self.download_repofile(working_dir, url)
                 fullpath = working_dir + '/' + self.__mangled_url(url)
@@ -343,6 +354,8 @@ class SalixCodecsInstaller:
                 else:
                     self.dialog_update.hide()
                     self.messagedialog_sources_error.show()
+                    # abort, there is nothing to download
+                    raise KeyboardInterrupt
                 self.label_repo_desc.set_text(_('Retrieving checksum list...'))
                 self.download_repofile(working_dir, url)
                 fullpath = working_dir + '/' + self.__mangled_url(url)
@@ -434,7 +447,7 @@ class SalixCodecsInstaller:
         uris = []
         for line in output:
             line = line.strip()
-            if line.startswith('https:') or line.startswith('http:') or line.startswith('ftp:'):
+            if line.startswith(('https:', 'http:', 'ftp:', 'file:')):
                 uris.append(line)
         return uris
 
@@ -615,7 +628,8 @@ class SalixCodecsInstaller:
                         GLib.idle_add(self.progressbar_repo.set_fraction, 0)
                         if download:
                             urlgrabber.urlgrab(
-                                uri, filename=dest, progress_obj=meter)
+                                uri, filename=dest, progress_obj=meter,
+                                copy_local=1)
                             if not self.md5sum_check(dest, md5sum):
                                 # never install anything if a package is
                                 # corrupted
