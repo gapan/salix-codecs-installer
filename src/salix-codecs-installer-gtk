@@ -87,6 +87,8 @@ class SalixCodecsInstaller:
     def __get_head(self, url):
         u = urllib.request.urlopen(url)
         head = u.headers['last-modified']
+        if head is None:
+            return None
         return 'Last-Modified: ' + head
 
     def __local_head(self, working_dir, url):
@@ -125,7 +127,7 @@ class SalixCodecsInstaller:
         new = self.__get_head(url)
         local = self.__local_head(working_dir, url)
         murl = self.__mangled_url(url)
-        if new == local:
+        if new is not None and new == local:
             # file is already there
             self.progressbar_repo.set_fraction(1)
         else:
@@ -134,7 +136,11 @@ class SalixCodecsInstaller:
             urlgrabber.urlgrab(url, filename=working_dir +
                                '/' + murl, progress_obj=meter,
                                copy_local=1)
-            self.__store_head(working_dir, murl + '.head', new)
+            if new is not None:
+                self.__store_head(working_dir, murl + '.head', new)
+            elif local is not None:
+                # it doesn't match the downloaded file any more
+                os.remove(working_dir + '/' + murl + '.head')
 
     def get_sources(self):
         sources = []
