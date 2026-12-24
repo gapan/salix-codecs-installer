@@ -228,12 +228,12 @@ class SalixCodecsInstaller:
                         f.write('PACKAGE LOCATION:  ' + location)
                     else:
                         f.write(line_str)
-                elif line_str.startswith('PACKAGE SUGGESTS'):
-                    f.write(line_str)
+                elif line_str.startswith('PACKAGE DESCRIPTION'):
                     for sum in checksums_list:
                         if sum[1] == pkgname:
                             f.write('PACKAGE MD5SUM:  ' + sum[0] + '\n')
                             break
+                    f.write(line_str)
                 else:
                     f.write(line_str)
 
@@ -506,6 +506,12 @@ class SalixCodecsInstaller:
                     continue
             if line_str.startswith('PACKAGE NAME'):
                 pkgfilename = line_str.partition('PACKAGE NAME:')[2].strip()
+                # don't mix up data from different packages
+                pkgname = ''
+                pkgname_match = False
+                location_found = False
+                md5sum_found = False
+                description_found = False
                 for i in uri_list:
                     if pkgfilename == i[0]:
                         pkgname = pkgfilename.rpartition(
@@ -514,7 +520,6 @@ class SalixCodecsInstaller:
                             pkgname)[2].lstrip('-').rpartition('.')[0]
                         uri = i[1]
                         pkgname_match = True
-                        location_found = False
             elif line_str.startswith('PACKAGE LOCATION'):
                 location = line_str.partition('PACKAGE LOCATION:')[2].strip()
                 location_found = True
