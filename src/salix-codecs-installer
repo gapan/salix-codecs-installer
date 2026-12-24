@@ -55,8 +55,8 @@ fi
 # are already there
 #
 installed=$( ls /var/lib/pkgtools/packages/ | sed "s/\(.*\)-\(.*\)-\(.*\)-\(.*\)/\1/" )
-installed=" $installed "
-installed=$( echo $installed | tr '\n' ' ' )
+# every package name needs to have a space on both sides
+installed=" $( echo $installed ) "
 
 #
 # Make a list of all the packages that are going to be checked for
@@ -83,7 +83,7 @@ for i in $all_pkgs; do
 	if [[ $i == *"|"* ]]; then
 		found_alternative=0
 		for alternative in `echo $i | tr '|' ' '`; do
-			if echo $installed | grep " $alternative " 2>&1 >/dev/null; then
+			if [[ "$installed" == *" $alternative "* ]]; then
 				found_alternative=1
 				break
 			fi
@@ -94,7 +94,7 @@ for i in $all_pkgs; do
 			not_installed_pkgs="$not_installed_pkgs $alt "
 		fi
 	else
-		if ! echo $installed | grep " $i " 2>&1 >/dev/null; then
+		if [[ "$installed" != *" $i "* ]]; then
 			not_installed_pkgs="$not_installed_pkgs $i "
 		fi
 	fi
