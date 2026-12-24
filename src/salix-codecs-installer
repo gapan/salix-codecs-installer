@@ -156,6 +156,15 @@ while true; do
 	if [ $retval -ne 0 ]; then
 		exit 0
 	fi
+	# if everything was deselected, there is nothing left to do
+	if [[ -z "${answer// /}" ]]; then
+		MSG=$( gettext "Nothing to install" )
+		dialog --title "$TITLE" \
+			--msgbox "$MSG" \
+			0 0
+		clear
+		exit 0
+	fi
 
 	to_be_installed=$( LC_ALL=C $SLAPTGET --simulate --install $answer | \
 		sed -n "s/^\(.*\)-[^-]*-[^-]*-[^-]* is to be installed$/\1/p" )

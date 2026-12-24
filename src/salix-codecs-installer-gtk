@@ -754,6 +754,9 @@ class SalixCodecsInstaller:
                     i[0] = False
                 else:
                     i[0] = True
+        # there is nothing to do if no package is selected
+        self.button_dlg_pkglist_exec.set_sensitive(
+            any(i[0] for i in self.liststore_pkglist))
 
     @threaded
     def on_button_uninstall_clicked(self, widget):
@@ -831,7 +834,7 @@ class SalixCodecsInstaller:
         self.treeview_pkglist = builder.get_object('treeview_pkglist')
         self.liststore_pkglist = builder.get_object('liststore_pkglist')
         self.button_dlg_pkglist_exec = builder.get_object(
-            'button_dlg_pkglist_cancel')
+            'button_dlg_pkglist_exec')
         self.button_dlg_pkglist_cancel = builder.get_object(
             'button_dlg_pkglist_cancel')
         self.treeviewcolumn_checkbox = builder.get_object(
