@@ -28,13 +28,15 @@ msgstr "كافة ترميز الحزم مثبتة بالفعل."
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "إلغاء"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
+"انقر \"التالي\" لتحديث ذاكرة التخزين للحزم والحصول على قائمة بالحزم التي "
+"سيتم تثبيتها."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
@@ -47,6 +49,8 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"تعذر إنشاء قائمة الحزم المطلوب تثبيتها. قد تكون بعض الحزم مفقودة من "
+"مستودعاتك. الرجاء التحقق من مصادر الحزمة."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -122,7 +126,7 @@ msgstr "اسم"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "التالي"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -130,17 +134,19 @@ msgstr "لا توجد عناصر لإزالة تثبيتها"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr ""
+msgstr "موافق"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
+"الرجاء التحقق من التشريعات في بلدك، ولا تختر تثبيت برامج الترميز إلا إذا كان "
+"ذلك قانونيًا بالنسبة لك."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "خروج"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
@@ -176,6 +182,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
+"بعض برامج ترميز الوسائط المتعددة مقيدة ببراءات اختراع، مما يسبب مشاكل في "
+"توزيعها في بعض البلدان. لذلك لا يتضمن Salix افتراضيًا دعمًا لجميع برامج "
+"الترميز."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -226,3 +235,5 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"ستتمكن من تشغيل الملفات المرمّزة ببرامج ترميز حرة، لكنك لن تتمكن من تشغيل "
+"أقراص DVD التجارية أو استخدام بعض الصيغ الاحتكارية بدون برامج الترميز هذه."

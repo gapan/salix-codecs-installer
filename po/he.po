@@ -26,25 +26,29 @@ msgstr "כל חבילות קודק כבר מותקנות."
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "ביטול"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
+"נא ללחוץ על ״הבא״ כדי לעדכן את מטמון החבילות ולקבל רשימה של החבילות שעומדות "
+"להיות מותקנות."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
-msgstr ""
+msgstr "התקנת הקודקים הושלמה בהצלחה. להסיר את מתקין הקודקים מהמערכת שלך?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"לא ניתן ליצור את רשימת החבילות להתקנה. ייתכן שחלק מהחבילות חסרות במאגרים "
+"שלך. נא לבדוק את מקורות החבילות שלך."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -73,12 +77,16 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
+"שגיאה באימות סכום הביקורת של חבילה. הסיבה לכך היא כנראה הורדה פגומה. נא "
+"לבדוק את החיבור שלך לאינטרנט."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
+"שגיאה באימות סכום הביקורת של מאגר. ייתכן שנעשה שימוש במאגר שאבטחתו נפגעה. נא "
+"לבדוק את מקורות החבילות שלך."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -87,7 +95,7 @@ msgstr "התקן"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr ""
+msgstr "התקנת קודקים הדרושים לניגון תסדירים מוגבלים"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -104,7 +112,7 @@ msgstr "מתקין כעת חבילות"
 
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
-msgstr ""
+msgstr "נראה שאין לך הרשאות לכתיבת קובצי המאגר."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
@@ -116,7 +124,7 @@ msgstr "שם"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "הבא"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -124,17 +132,18 @@ msgstr "אין מה להתקין"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr ""
+msgstr "אישור"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
+"נא לבדוק את החקיקה במדינה שלך ולבחור להתקין את הקודקים רק אם הדבר חוקי עבורך."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "יציאה"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
@@ -170,6 +179,8 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
+"חלק מקודקי המולטימדיה מוגנים בפטנטים ומציבים בעיות הפצה במדינות מסוימות. "
+"לכן, התמיכה בכל הקודקים אינה כלולה כברירת מחדל ב־Salix."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -177,6 +188,8 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
+"אירעה שגיאה בהתחברות לאחד המאגרים. נא לוודא שיש לך חיבור תקין לאינטרנט "
+"ושהמקורות הנכונים מוגדרים בקובץ ‎/etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -184,6 +197,8 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
+"אירעה שגיאה בהתקנת אחת החבילות. נא לוודא שיש מספיק מקום פנוי בכונן הקשיח "
+"ושהוא מעוגן עם הרשאות כתיבה, ולנסות שוב."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -191,6 +206,8 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
+"אלו החבילות שעומדות להיות מותקנות. נא לבדוק את החקיקה במדינה שלך ולבחור "
+"להתקין רק את אלו שמותרות לך."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -214,3 +231,5 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"תהיה לך אפשרות לנגן קבצים שמקודדים בקודקים חופשיים, אך ללא קודקים אלו לא "
+"תהיה לך אפשרות לנגן תקליטורי DVD מסחריים או להשתמש בחלק מהתסדירים הקנייניים."

@@ -49,6 +49,8 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Kunde inte skapa listan över paket att installera. Vissa paket kanske saknas "
+"i dina förråd. Vänligen, kontrollera dina paketkällor."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -124,7 +126,7 @@ msgstr "Namn"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Nästa"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -234,3 +236,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Du kommer att kunna spela filer som är kodade med fria codecs, men du kommer "
+"inte att kunna spela kommersiella DVD-skivor eller använda vissa proprietära "
+"format utan dessa codecs."

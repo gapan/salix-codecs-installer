@@ -28,7 +28,7 @@ msgstr "Všechny kodekové balíčky jsou již nainstalovány."
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
@@ -49,6 +49,8 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Nepodařilo se vytvořit seznam balíčků k instalaci. Některé balíčky možná ve "
+"vašich repozitářích chybí. Prosím zkontrolujte zdroje balíčků."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -124,7 +126,7 @@ msgstr "Název"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Další"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -132,7 +134,7 @@ msgstr "Nic k nainstalování"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
@@ -144,7 +146,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Ukončit"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
@@ -235,3 +237,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Budete moci přehrávat soubory zakódované svobodnými kodeky, ale bez těchto "
+"kodeků nebudete moci přehrávat komerční DVD ani používat některé "
+"proprietární formáty."

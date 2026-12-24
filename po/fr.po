@@ -47,6 +47,9 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Impossible de créer la liste des paquets à installer. Certains paquets sont "
+"peut‑être absents de vos dépôts. Veuillez vérifier les sources des dépôts de "
+"paquets."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -125,7 +128,7 @@ msgstr "Nom"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Suivant"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"

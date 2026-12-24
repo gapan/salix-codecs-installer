@@ -29,25 +29,32 @@ msgstr "Tha na pacaidean còdaichean stàlaicte mar thà"
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "Sguir dheth"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
+"Briog air “Air adhart” gus tasgadan nam pacaidean ùrachadh agus liosta "
+"fhaighinn de na pacaidean a thèid a stàladh."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
+"Chaidh na codec-ean a stàladh gu soirbheachail. A bheil thu airson "
+"stàlaichear nan codec-ean a thoirt air falbh on t-siostam agad?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Cha b' urrainn dhuinn liosta nam pacaidean ri stàladh a chruthachadh. "
+"Dh'fhaoidte gu bheil cuid de phacaidean a dhìth sna h-ionadan-tasgaidh agad. "
+"Thoir sùil air tùsan nam pacaidean agad."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -76,12 +83,18 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
+"Mearachd a' dearbhadh suim-dhearbhaidh na pacaid. 'S dòcha gur e droch "
+"luchdadh a-nuas as coireach. Thoir sùil air a' cheangal agad ris an eadar-"
+"lìon."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
+"Mearachd a' dearbhadh suim-dhearbhaidh an ionaid-tasgaidh. Dh'fhaoidte gu "
+"bheil thu a' cleachdadh ionad-tasgaidh a chaidh a thruailleadh. Thoir sùil "
+"air tùsan nam pacaidean agad."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -108,6 +121,8 @@ msgstr "Stàladh pacaidean"
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
+"Tha coltas nach eil na ceadan agad gus faidhlichean an ionaid-tasgaidh a "
+"sgrìobhadh."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
@@ -119,7 +134,7 @@ msgstr "Ainm"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Air adhart"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -127,17 +142,19 @@ msgstr "Neoni a stàladh"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr ""
+msgstr "Ceart ma-thà"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
+"Thoir sùil air an reachdas san dùthaich agad agus na tagh na codec-ean a "
+"stàladh ach ma tha e laghail dhut sin a dhèanamh."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Fàg an-seo"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
@@ -145,7 +162,7 @@ msgstr "A' leughadh liostaichean nam pacaidean..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
-msgstr ""
+msgstr "Thoir air falbh"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
@@ -153,19 +170,19 @@ msgstr "Faighinn air ais ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
-msgstr ""
+msgstr "A' faighinn air ais liosta nan suimean-dearbhaidh..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
-msgstr ""
+msgstr "A' faighinn air ais soidhneadh na suime-dearbhaidh..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr ""
+msgstr "A' faighinn air ais dàta nam pacaidean..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
-msgstr ""
+msgstr "A' faighinn air ais liosta nan càraidhean..."
 
 #: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
 msgid ""
@@ -173,6 +190,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
+"Tha cuid de chodec-ean ioma-mheadhanan fo chuingealachadh pheutantan agus "
+"tha duilgheadasan ann a thaobh an sgaoilidh ann an cuid a dhùthchannan. Mar "
+"sin, chan eil taic ris a h-uile codec am broinn Salix a ghnàth."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -180,6 +200,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
+"Thachair mearachd a' ceangal ri fear de na h-ionadan-tasgaidh. Dèan "
+"cinnteach gu bheil ceangal ris an eadar-lìon agad a tha ag obair agus gun "
+"deach na tùsan cearta a shònrachadh ann an /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -187,6 +210,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
+"Thachair mearachd a' stàladh tè de na pacaidean. Dèan cinnteach gu bheil "
+"àite gu leòr air a' chlàr-chruaidh agad agus gu bheil e air a mhunntachadh "
+"le cead sgrìobhaidh is feuch ris a-rithist."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -194,6 +220,8 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
+"Seo na pacaidean a thèid a stàladh. Thoir sùil air reachdas na dùthcha agad "
+"agus na tagh ach an fheadhainn a tha ceadaichte dhut a stàladh."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -201,11 +229,11 @@ msgstr "Suim an adhartais"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr ""
+msgstr "Ùrachadh tasgadan ionadail nam pacaidean"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr ""
+msgstr "A' dearbhadh soidhneadh na suime-dearbhaidh..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"
@@ -217,3 +245,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Bidh e comasach dhut faidhlichean a chluich a tha air an còdachadh le codec-"
+"ean saora, ach às aonais nan codec-ean seo cha bhi e comasach dhut DVDan "
+"malairteach a chluich no cuid de dh'fhòrmatan seilbheach a chleachdadh."

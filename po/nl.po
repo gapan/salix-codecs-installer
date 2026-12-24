@@ -50,6 +50,8 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Kon de lijst van te installeren pakketten niet aanmaken. Mogelijk ontbreken "
+"er enkele pakketten in uw 'repositories'. Controleer uw pakket 'sources'."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"

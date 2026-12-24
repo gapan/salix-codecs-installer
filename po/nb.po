@@ -20,106 +20,117 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr ""
+msgstr "Alle kodekpakkene er allerede installert."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
+"Klikk på «Neste» for å oppdatere pakkemellomlageret og få en liste over "
+"pakkene som vil bli installert."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
+"Installasjonen av kodekene ble fullført. Vil du fjerne "
+"kodekinstallasjonsprogrammet fra systemet ditt?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Kunne ikke lage listen over pakker som skal installeres. Noen pakker kan "
+"mangle i pakkebrønnene dine. Sjekk pakkekildene dine."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
-msgstr ""
+msgstr "Beskrivelse"
 
 #: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
 msgid "Done!"
-msgstr ""
+msgstr "Ferdig!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr ""
+msgstr "Nedlastingshastighet:"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
-msgstr ""
+msgstr "Laster ned pakker"
 
 #: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
 #: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
 #: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
 msgid "Error"
-msgstr ""
+msgstr "Feil"
 
 #: src/salix-codecs-installer.ui:551
 msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
+"Feil under verifisering av pakkens sjekksum. Dette skyldes sannsynligvis en "
+"mislykket nedlasting. Sjekk internettforbindelsen din."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
+"Feil under verifisering av pakkebrønnens sjekksum. Du kan være i ferd med å "
+"bruke en kompromittert pakkebrønn. Sjekk pakkekildene dine."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
-msgstr ""
+msgstr "Installer"
 
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr ""
+msgstr "Installer kodeker som kreves for å spille av begrensede formater"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
 msgid "Install multimedia codecs"
-msgstr ""
+msgstr "Installer multimediekodeker"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr ""
+msgstr "Vil du installere multimediekodeker?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
-msgstr ""
+msgstr "Installerer pakker"
 
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
+"Det ser ut til at du ikke har tillatelse til å skrive til pakkebrønnfilene."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
-msgstr ""
+msgstr "Liste over pakker som skal installeres"
 
 #: src/salix-codecs-installer-gtk:842
 msgid "Name"
-msgstr ""
+msgstr "Navn"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Neste"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
-msgstr ""
+msgstr "Ingenting å installere"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
@@ -130,38 +141,40 @@ msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
+"Sjekk lovgivningen i landet ditt, og velg å installere kodekene kun hvis det "
+"er lovlig for deg å gjøre det."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Avslutt"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr ""
+msgstr "Leser pakkelister..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
-msgstr ""
+msgstr "Fjern"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr ""
+msgstr "Henter ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
-msgstr ""
+msgstr "Henter sjekksumliste..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
-msgstr ""
+msgstr "Henter sjekksumsignatur..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr ""
+msgstr "Henter pakkedata..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
-msgstr ""
+msgstr "Henter oppdateringsliste..."
 
 #: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
 msgid ""
@@ -169,6 +182,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
+"Noen multimediekodeker er beheftet med patenter, noe som gir problemer med "
+"distribusjon i enkelte land. Støtte for alle kodeker er derfor ikke "
+"inkludert som standard i Salix."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -176,6 +192,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
+"Det oppsto en feil under tilkobling til en av pakkebrønnene. Kontroller at "
+"du har en fungerende internettforbindelse og at riktige kilder er oppgitt i /"
+"etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -183,6 +202,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
+"Det oppsto en feil under installasjon av en av pakkene. Kontroller at det er "
+"nok ledig plass på harddisken og at den er montert med skrivetilgang, og "
+"prøv igjen."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -190,22 +212,24 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
+"Dette er pakkene som vil bli installert. Sjekk lovgivningen i landet ditt, "
+"og velg å installere bare dem du har lov til å installere."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
-msgstr ""
+msgstr "Total fremdrift"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr ""
+msgstr "Oppdaterer lokalt pakkemellomlager"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr ""
+msgstr "Verifiserer sjekksumsignatur..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"
-msgstr ""
+msgstr "Versjon"
 
 #: src/salix-codecs-installer-gtk:796 src/salix-codecs-installer:26
 msgid ""
@@ -213,3 +237,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Du vil kunne spille av filer som er kodet med frie kodeker, men uten disse "
+"kodekene vil du ikke kunne spille av kommersielle DVD-er eller bruke enkelte "
+"proprietære formater."

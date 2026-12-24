@@ -28,7 +28,7 @@ msgstr "Ya están instalados todos los paquetes de codecs"
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
@@ -51,6 +51,9 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"No se pudo crear la lista de paquetes a instalar. Es posible que falten "
+"algunos paquetes en sus repositorios. Por favor, verifique sus fuentes de "
+"paquetes."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -129,7 +132,7 @@ msgstr "Nombre"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Siguiente"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -137,7 +140,7 @@ msgstr "Nada que instalar"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr ""
+msgstr "Aceptar"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
@@ -149,7 +152,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Salir"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
@@ -240,3 +243,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Podrá reproducir archivos codificados con codecs libres, pero no podrá "
+"reproducir DVD comerciales ni usar algunos formatos propietarios sin estos "
+"codecs."

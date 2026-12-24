@@ -20,34 +20,40 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr ""
+msgstr "Kaikki koodekkipaketit on jo asennettu."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "Peru"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
+"Napsauta ”Seuraava” päivittääksesi pakettivälimuistin ja saadaksesi "
+"luettelon asennettavista paketeista."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
+"Koodekkien asennus valmistui onnistuneesti. Haluatko poistaa koodekkien "
+"asennusohjelman järjestelmästäsi?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Asennettavien pakettien luetteloa ei voitu luoda. Joitakin paketteja saattaa "
+"puuttua pakettivarastoistasi. Tarkista pakettilähteesi."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
-msgstr ""
+msgstr "Kuvaus"
 
 #: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
 msgid "Done!"
@@ -55,33 +61,37 @@ msgstr "Valmis!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr ""
+msgstr "Latausnopeus:"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
-msgstr ""
+msgstr "Ladataan paketteja"
 
 #: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
 #: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
 #: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
 msgid "Error"
-msgstr ""
+msgstr "Virhe"
 
 #: src/salix-codecs-installer.ui:551
 msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
+"Virhe paketin tarkistussummaa tarkistettaessa. Tämä johtuu todennäköisesti "
+"epäonnistuneesta latauksesta. Tarkista internetyhteytesi."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
+"Virhe pakettivaraston tarkistussummaa tarkistettaessa. Saatat käyttää "
+"vaarantunutta pakettivarastoa. Tarkista pakettilähteesi."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
-msgstr ""
+msgstr "Asenna"
 
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
@@ -100,69 +110,72 @@ msgstr "Asenna multimedia koodekit?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
-msgstr ""
+msgstr "Asennetaan paketteja"
 
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
+"Sinulla ei näytä olevan oikeuksia kirjoittaa pakettivaraston tiedostoja."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
-msgstr ""
+msgstr "Luettelo asennettavista paketeista"
 
 #: src/salix-codecs-installer-gtk:842
 msgid "Name"
-msgstr ""
+msgstr "Nimi"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Seuraava"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
-msgstr ""
+msgstr "Ei asennettavaa"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
+"Tarkista maasi lainsäädäntö ja valitse koodekkien asennus vain, jos se on "
+"sinulle laillista."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Lopeta"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr ""
+msgstr "Luetaan pakettiluetteloita..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
-msgstr ""
+msgstr "Poista"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr ""
+msgstr "Noudetaan ChangeLog.txt-tiedostoa..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
-msgstr ""
+msgstr "Noudetaan tarkistussummaluetteloa..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
-msgstr ""
+msgstr "Noudetaan tarkistussummien allekirjoitusta..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr ""
+msgstr "Noudetaan pakettitietoja..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
-msgstr ""
+msgstr "Noudetaan päivitysluetteloa..."
 
 #: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
 msgid ""
@@ -170,6 +183,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
+"Jotkin multimediakoodekit ovat patenttien rasittamia, ja niiden levittäminen "
+"on ongelmallista tietyissä maissa. Siksi Salix ei oletusarvoisesti sisällä "
+"tukea kaikille koodekeille."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -177,6 +193,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
+"Yhteyden muodostamisessa yhteen pakettivarastoista tapahtui virhe. Varmista, "
+"että internetyhteytesi toimii ja että oikeat pakettilähteet on määritetty "
+"tiedostossa /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -184,6 +203,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
+"Yhden paketin asentamisessa tapahtui virhe. Varmista, että kiintolevylläsi "
+"on riittävästi vapaata tilaa ja että se on liitetty kirjoitusoikeuksin, ja "
+"yritä uudelleen."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -191,22 +213,24 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
+"Nämä paketit aiotaan asentaa. Tarkista maasi lainsäädäntö ja valitse "
+"asennettaviksi vain ne, joiden asentaminen on sinulle sallittua."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
-msgstr ""
+msgstr "Kokonaisedistyminen"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr ""
+msgstr "Päivitetään paikallista pakettivälimuistia"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr ""
+msgstr "Varmennetaan tarkistussummien allekirjoitusta..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"
-msgstr ""
+msgstr "Versio"
 
 #: src/salix-codecs-installer-gtk:796 src/salix-codecs-installer:26
 msgid ""
@@ -214,3 +238,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Voit toistaa vapailla koodekeilla koodattuja tiedostoja, mutta ilman näitä "
+"koodekkeja et voi toistaa kaupallisia DVD-levyjä etkä käyttää joitakin "
+"suljettuja tiedostomuotoja."

@@ -50,6 +50,9 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Nem sikerült összeállítani a telepítendő csomagok listáját. Lehet, hogy "
+"néhány csomag hiányzik a csomagtárolókból. Kérem, ellenőrizze a csomagok "
+"forrását."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -125,7 +128,7 @@ msgstr "Név"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Tovább"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -145,7 +148,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Kilépés"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
@@ -236,3 +239,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"A szabad kodekekkel kódolt fájlokat le tudja majd játszani, de ezek nélkül a "
+"kodekek nélkül nem tudja lejátszani a kereskedelmi DVD-ket, és nem tud "
+"használni egyes zárt formátumokat."

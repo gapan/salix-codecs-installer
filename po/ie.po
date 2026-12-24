@@ -20,30 +20,36 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr ""
+msgstr "Omni paccages de codecs es ja installat."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
 msgid "Cancel"
-msgstr ""
+msgstr "Anullar"
 
 #: src/salix-codecs-installer-gtk:798 src/salix-codecs-installer:28
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
+"Clicca sur «Sequent» por actualisar li cache de paccages e reciver un liste "
+"del paccages quel va esser installat."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
+"Li installation del codecs ha esset completat con successe. Esque vu vole "
+"remover li installator de codecs de vor sistema?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Ne successat crear li liste de paccages a installar. Alcun paccages fórsan "
+"manca in vor repositorias. Ples controlar vor fontes de paccages."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -51,15 +57,15 @@ msgstr "Descrition"
 
 #: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
 msgid "Done!"
-msgstr ""
+msgstr "Finit!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr ""
+msgstr "Rapiditá de descargation:"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
-msgstr ""
+msgstr "Descargante paccages"
 
 #: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
 #: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
@@ -72,12 +78,16 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
+"Errore verificante li summe de control del paccage. To es probabilmen pro un "
+"defectiv descargation. Ples controlar vor conexion al internet."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
+"Errore verificante li summe de control del repositoria. Es possibil que vu "
+"usa un compromisset repositoria. Ples controlar vor fontes de paccages."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -86,28 +96,28 @@ msgstr "Installar"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr ""
+msgstr "Installar codecs besonat por reproducter restrictet formates"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
 msgid "Install multimedia codecs"
-msgstr ""
+msgstr "Installar codecs de multimedia"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr ""
+msgstr "Installar codecs de multimedia?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
-msgstr ""
+msgstr "Installante paccages"
 
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
-msgstr ""
+msgstr "Sembla que vu ne have permissiones por scrir li files del repositoria."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
-msgstr ""
+msgstr "Liste de paccages a installar"
 
 #: src/salix-codecs-installer-gtk:842
 msgid "Name"
@@ -115,7 +125,7 @@ msgstr "Nómine"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "Sequent"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -123,21 +133,23 @@ msgstr "Necós por installar"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
+"Ples controlar li legislation in vor país e selecter installar li codecs "
+"solmen si to es legal por vu."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Surtir"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr ""
+msgstr "Letion del listes de paccages..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -145,23 +157,23 @@ msgstr "Remover"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr ""
+msgstr "Obtenente ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
-msgstr ""
+msgstr "Obtenente li liste de summes de control..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
-msgstr ""
+msgstr "Obtenente li signatura del summes de control..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr ""
+msgstr "Obtenente data pri paccages..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
-msgstr ""
+msgstr "Obtenente li liste de correctiones..."
 
 #: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
 msgid ""
@@ -169,6 +181,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
+"Alcun codecs de multimedia es gravat per patentes e posi problemas de "
+"distribution in cert países. Pro to, li supporte por omni codecs ne es "
+"includet in Salix per predefinition."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -176,6 +191,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
+"Un errore evenit conexente a un del repositorias. Ples certificar que vu "
+"have un functionant conexion al internet e que li corect fontes es "
+"specificat in /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -183,6 +201,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
+"Un errore evenit installante un del paccages. Ples certificar que vor disc "
+"dur have sat líber spacie e que it es montat con permissiones de scrition, e "
+"prova denov."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -190,18 +211,20 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
+"Tis-ci es li paccages quel va esser installat. Ples controlar li legislation "
+"de vor país e selecter installar solmen tis quel es permisset a vu."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
-msgstr ""
+msgstr "Total progression"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr ""
+msgstr "Actualisante li local cache de paccages"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr ""
+msgstr "Verificante li signatura del summes de control..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"
@@ -213,3 +236,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Vu va posser reproducter files codificat con líber codecs, ma sin ti-ci "
+"codecs vu ne va posser reproducter commercial DVDs ni usar cert proprietari "
+"formates."

@@ -44,7 +44,7 @@ msgstr "कोडेक्स इंस्टॉल सफल रहा। क�
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
-msgstr ""
+msgstr "इंस्टॉल हेतु पैकेज सूची निर्मित नहीं की जा सकी। संभवतः आपके पैकेज-संग्रहों में कुछ पैकेज अनुपस्थित हैं। कृपया पैकेज स्रोत जाँचें।"
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"

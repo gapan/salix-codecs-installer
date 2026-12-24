@@ -38,6 +38,8 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
+"Paket belleğini güncellemek ve yüklenecek paketlerin listesini almak için "
+"İleri'ye tıklayın."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
@@ -52,6 +54,8 @@ msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
 msgstr ""
+"Yüklenecek paketlerin listesi oluşturulamadı. Bazı paketler depolarınızda "
+"eksik olabilir. Lütfen, paket kaynaklarınızı kontrol edin."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -128,7 +132,7 @@ msgstr "İsim"
 
 #: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:31
 msgid "Next"
-msgstr ""
+msgstr "İleri"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
@@ -143,10 +147,12 @@ msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
+"Lütfen ülkenizdeki yasaları kontrol edin ve kodekleri yalnızca bunu yapmanız "
+"yasalsa yüklemeyi seçin."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
-msgstr ""
+msgstr "Çık"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
@@ -182,6 +188,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
+"Bazı multimedya kodekleri patent kısıtlamaları altındadır ve belirli "
+"ülkelerde dağıtım sorunlarına yol açar. Bu nedenle, Salix'te öntanımlı "
+"olarak tüm kodekler için destek sunulmaz."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -231,3 +240,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
+"Özgür kodeklerle kodlanmış dosyaları oynatabileceksiniz, ancak bu kodekler "
+"olmadan ticari DVD'leri oynatamayacak veya bazı sahipli biçimleri "
+"kullanamayacaksınız."
