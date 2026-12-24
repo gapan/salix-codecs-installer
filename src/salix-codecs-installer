@@ -66,16 +66,41 @@ installed=$( list_installed )
 # Make a list of all the packages that are going to be checked for
 # installation, including their dependencies and suggestions
 #
-all_pkgs=" $CODEC_PKGS "
-for i in $CODEC_PKGS; do
-	output=$( LC_ALL=C $SLAPTGET --show $i | \
-		grep "Package Required:\|Package Suggests" | \
-		sed "s/Package Required:[ ]*//" | \
-		sed "s/Package Suggests:[ ]*//" | \
+parse_pkgs() {
+	sed "s/^Package [^:]*:[ ]*//" | \
 		sed "s/[ ]*[<>=][<>=]*[ ]*[^ ,|]*//g" | \
-		sed "s/,/\n/g" | \
-		sed "s/ /\n/g")
-	all_pkgs="$all_pkgs $output"
+		sed "s/,/ /g"
+}
+required=""
+suggested=""
+for i in $CODEC_PKGS; do
+	output=$( LC_ALL=C $SLAPTGET --show $i )
+	required="$required $( echo "$output" | grep "^Package Required:" | parse_pkgs )"
+	suggested="$suggested $( echo "$output" | grep "^Package Suggests:" | parse_pkgs )"
+done
+
+#
+# Packages are often suggested even if an installed alternative already
+# provides what is needed, e.g. gcc is suggested while aaa_libraries|gcc is
+# required and aaa_libraries is installed. Find those, so that they can be
+# left out.
+#
+covered=" "
+for i in $required $suggested; do
+	if [[ $i == *"|"* ]]; then
+		for alternative in ${i//|/ }; do
+			if [[ "$installed" == *" $alternative "* ]]; then
+				covered="$covered${i//|/ } "
+				break
+			fi
+		done
+	fi
+done
+all_pkgs="$CODEC_PKGS $required"
+for i in $suggested; do
+	if [[ "$covered" != *" $i "* ]]; then
+		all_pkgs="$all_pkgs $i"
+	fi
 done
 all_pkgs=$( echo $all_pkgs | sed "s/ /\n/g" | sort | uniq )
 

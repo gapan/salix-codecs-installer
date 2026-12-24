@@ -441,9 +441,14 @@ class SalixCodecsInstaller:
                '|grep "^Package Required:\|^Package Suggests:"']
         process = subprocess.Popen(cmd, stdout=subprocess.PIPE, shell=True)
         output = process.communicate()[0].decode()
-        pkgs = []
+        required = []
+        suggested = []
         for line in output.split('\n'):
             if line.startswith('Package'):
+                if line.startswith('Package Required:'):
+                    pkgs = required
+                else:
+                    pkgs = suggested
                 # drop version constraints, e.g. "foo >= 1.0"
                 line = re.sub(r' *[<>=]+ *[^ ,|]*', '', line)
                 for i in line.rpartition('Package Required:')[2]\
@@ -453,18 +458,27 @@ class SalixCodecsInstaller:
                                         .split(','):
                     if i != '':
                         pkgs.append(i)
-        return pkgs
+        return required, suggested
 
     def pkglist(self):
         with open('/usr/share/salix-codecs-installer/codecs-list.txt', 'r') as f:
             pkgs = f.readlines()
         pkgs[:] = [x.rstrip() for x in pkgs]
-        deps = []
+        required = []
+        suggested = []
         for pkg in pkgs:
-            for i in self.pkg_deps_and_sugs(pkg):
-                deps.append(i)
-        for i in pkgs:
-            deps.append(i)
+            req, sug = self.pkg_deps_and_sugs(pkg)
+            required += req
+            suggested += sug
+        # Packages are often suggested even if an installed alternative
+        # already provides what is needed, e.g. gcc is suggested while
+        # aaa_libraries|gcc is required and aaa_libraries is installed. Find
+        # those, so that they can be left out.
+        covered = set()
+        for i in required + suggested:
+            if '|' in i and pkg_is_installed(i)[0]:
+                covered.update(i.split('|'))
+        deps = pkgs + required + [i for i in suggested if i not in covered]
 
         to_be_installed = []
         for i in set(deps):
