@@ -277,7 +277,7 @@ class SalixCodecsInstaller:
                 with gzip.open(pkgtxtpath, 'rb') as f:
                     pkgtxt_file = f.readlines()
             else:
-                with open(pkgtxtpath) as f:
+                with open(pkgtxtpath, 'rb') as f:
                     pkgtxt_file = f.readlines()
             self.write_package_data_file(
                 pkgtxt_file, mirror, priority, checksums_list)
@@ -287,7 +287,7 @@ class SalixCodecsInstaller:
                     with gzip.open(patchespath, 'rb') as f:
                         pkgtxt_file = f.readlines()
                 else:
-                    with open(patchespath) as f:
+                    with open(patchespath, 'rb') as f:
                         pkgtxt_file = f.readlines()
                 self.write_package_data_file(
                     pkgtxt_file, mirror, priority + 1, checksums_list)
