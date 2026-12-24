@@ -46,6 +46,9 @@ for i in os.listdir(package_dir):
 
 canceltask = False
 
+# seconds to wait for a server that doesn't respond
+timeout = 30
+
 
 def threaded(f):
     def wrapper(*args):
@@ -103,7 +106,7 @@ class SalixCodecsInstaller:
     sources = c.get_all('SOURCE')
 
     def __get_head(self, url):
-        u = urllib.request.urlopen(url)
+        u = urllib.request.urlopen(url, timeout=timeout)
         head = u.headers['last-modified']
         if head is None:
             return None
@@ -153,7 +156,7 @@ class SalixCodecsInstaller:
             # urlgrab doesn't create the file in the working directory
             urlgrabber.urlgrab(url, filename=working_dir +
                                '/' + murl, progress_obj=meter,
-                               copy_local=1)
+                               copy_local=1, timeout=timeout, minrate=1)
             if new is not None:
                 self.__store_head(working_dir, murl + '.head', new)
             elif local is not None:
@@ -183,7 +186,7 @@ class SalixCodecsInstaller:
 
     def url_exists(self, url):
         try:
-            u = urllib.request.urlopen(url)
+            u = urllib.request.urlopen(url, timeout=timeout)
             return True
         except urllib.error.HTTPError:
             return False
@@ -715,7 +718,7 @@ class SalixCodecsInstaller:
                         if download:
                             urlgrabber.urlgrab(
                                 uri, filename=dest, progress_obj=meter,
-                                copy_local=1)
+                                copy_local=1, timeout=timeout, minrate=1)
                             if not self.md5sum_check(dest, md5sum):
                                 # never install anything if a package is
                                 # corrupted
