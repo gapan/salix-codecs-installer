@@ -73,7 +73,7 @@ install-mo:
 
 .PHONY: install-desktop
 install-desktop:
-	install -d m 755 $(DESKTOPDIR)
+	install -d -m 755 $(DESKTOPDIR)
 	install -m 644 salix-codecs-installer.desktop $(DESKTOPDIR)/
 	install -m 644 salix-codecs-installer-kde.desktop $(DESKTOPDIR)/
 
