@@ -817,9 +817,14 @@ class SalixCodecsInstaller:
     def __init__(self):
         builder = Gtk.Builder()
         builder.set_translation_domain("salix-codecs-installer")
-        if os.path.exists('salix-codecs-installer.ui'):
-            builder.add_from_file('salix-codecs-installer.ui')
-        elif os.path.exists('/usr/share/salix-codecs-installer/salix-codecs-installer.ui'):
+        # Prefer the file next to this script, for running it from the source
+        # tree. Don't look in the current directory, as this runs as root and
+        # anyone could have put a file there.
+        local_ui = os.path.join(os.path.dirname(os.path.realpath(__file__)),
+                                'salix-codecs-installer.ui')
+        if os.path.exists(local_ui):
+            builder.add_from_file(local_ui)
+        else:
             builder.add_from_file('/usr/share/salix-codecs-installer/salix-codecs-installer.ui')
         self.window = builder.get_object('salix-codecs-installer')
 
