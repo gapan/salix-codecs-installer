@@ -1,4 +1,4 @@
-[salix.salix-codecs-installer]
+[o:gapan:p:salix:r:salix-codecs-installer]
 file_filter = po/<lang>.po
 source_file = po/salix-codecs-installer.pot
 source_lang = en
