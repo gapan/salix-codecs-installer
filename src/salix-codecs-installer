@@ -118,31 +118,67 @@ fi
 #
 # Create a list of packages to be installed
 #
-final_list=()
+declare -A descriptions
 for i in $not_installed_pkgs; do
-	desc=$( LC_ALL=C $SLAPTGET --show $i | \
+	descriptions[$i]=$( LC_ALL=C $SLAPTGET --show $i | \
 		grep -A1 "Package Description:" | \
 		sed "/Package Description:/d" | \
 		sed "s/^[ ]*\(.*\)[ ]*$/\1/" )
-	final_list+=("$i" "$desc" on)
 done
 
 #
 # Present the list of packages to be installed. By default everything is
 # selected.
 #
-MSG=$( gettext "These are the packages that are about to be installed. Please check your country's legislation and select to install only the ones that you are allowed to." )
-TITLE=$( gettext "List of packages to install" )
-answer="$( dialog --stdout \
-	--title "$TITLE" \
-	--checklist "$MSG" \
-	0 0 15 "${final_list[@]}" )"
-retval=$?
-clear
-# if cancel is pressed, exit
-if [ $retval -ne 0 ]; then
-	exit 0
-fi
+# slapt-get also installs whatever the selected packages require, even if
+# it was deselected here. If that's the case, ask for confirmation and go
+# back to the list if it's not given.
+#
+answer="$not_installed_pkgs"
+while true; do
+	final_list=()
+	for i in $not_installed_pkgs; do
+		if [[ " $answer " == *" $i "* ]]; then
+			final_list+=("$i" "${descriptions[$i]}" on)
+		else
+			final_list+=("$i" "${descriptions[$i]}" off)
+		fi
+	done
+	MSG=$( gettext "These are the packages that are about to be installed. Please check your country's legislation and select to install only the ones that you are allowed to." )
+	TITLE=$( gettext "List of packages to install" )
+	answer="$( dialog --stdout \
+		--title "$TITLE" \
+		--checklist "$MSG" \
+		0 0 15 "${final_list[@]}" )"
+	retval=$?
+	clear
+	# if cancel is pressed, exit
+	if [ $retval -ne 0 ]; then
+		exit 0
+	fi
+
+	to_be_installed=$( LC_ALL=C $SLAPTGET --simulate --install $answer | \
+		sed -n "s/^\(.*\)-[^-]*-[^-]*-[^-]* is to be installed$/\1/p" )
+	not_selected=""
+	for i in $to_be_installed; do
+		if [[ " $answer " != *" $i "* && \
+			" $not_installed_pkgs " == *" $i "* ]]; then
+			not_selected="$not_selected $i"
+		fi
+	done
+	if [[ -z "$not_selected" ]]; then
+		break
+	fi
+	MSG=$( gettext "The following packages were not selected, but they are required by the selected ones and will be installed anyway. Do you want to continue?" )
+	dialog --title "$TITLE" \
+		--yesno "$MSG"$'\n\n'"${not_selected# }" \
+		0 0
+	retval=$?
+	clear
+	if [ $retval -eq 0 ]; then
+		break
+	fi
+done
 
 #
 # Install the packages, all in one go
