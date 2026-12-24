@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:31+0200\n"
+"POT-Creation-Date: 2026-12-24 19:02+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: Davidmp <medipas@gmail.com>, 2016,2022\n"
 "Language-Team: Catalan (http://app.transifex.com/gapan/salix/language/ca/)\n"
@@ -19,16 +19,16 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:153
+#: src/salix-codecs-installer.ui:500 src/salix-codecs-installer:153
 msgid "All codec packages are already installed."
 msgstr "Tots els paquets de còdecs ja estan instal·lats."
 
-#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
-#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:44
+#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:156
+#: src/salix-codecs-installer.ui:285 src/salix-codecs-installer:44
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#: src/salix-codecs-installer-gtk:824 src/salix-codecs-installer:40
+#: src/salix-codecs-installer-gtk:902 src/salix-codecs-installer:40
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
@@ -36,7 +36,7 @@ msgstr ""
 "Feu clic a Següent per actualitzar la memòria cau de paquets i rebre una "
 "llista de paquets a punt d'instal·lar."
 
-#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:272
+#: src/salix-codecs-installer.ui:747 src/salix-codecs-installer:272
 msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
@@ -44,7 +44,7 @@ msgstr ""
 "La instal·lació de còdecs s'ha completat amb èxit. Voleu eliminar "
 "l'instal·lador de còdecs del sistema?"
 
-#: src/salix-codecs-installer.ui:659
+#: src/salix-codecs-installer.ui:660
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
@@ -53,31 +53,31 @@ msgstr ""
 "alguns paquets als vostres repositoris. Si us plau, comproveu les fonts de "
 "paquets."
 
-#: src/salix-codecs-installer-gtk:874
+#: src/salix-codecs-installer-gtk:952
 msgid "Description"
 msgstr "Descripció"
 
-#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:273
+#: src/salix-codecs-installer.ui:740 src/salix-codecs-installer:273
 msgid "Done!"
 msgstr "Fet!"
 
-#: src/salix-codecs-installer-gtk:90
+#: src/salix-codecs-installer-gtk:98
 msgid "Download rate:"
 msgstr "Velocitat de baixada:"
 
-#: src/salix-codecs-installer-gtk:667
+#: src/salix-codecs-installer-gtk:741
 msgid "Downloading packages"
 msgstr "Baixant els paquets"
 
-#: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
-#: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
-#: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
-#: src/salix-codecs-installer.ui:789 src/salix-codecs-installer:25
+#: src/salix-codecs-installer.ui:459 src/salix-codecs-installer.ui:544
+#: src/salix-codecs-installer.ui:580 src/salix-codecs-installer.ui:616
+#: src/salix-codecs-installer.ui:652 src/salix-codecs-installer.ui:704
+#: src/salix-codecs-installer.ui:806 src/salix-codecs-installer:25
 #: src/salix-codecs-installer:262 src/salix-codecs-installer:282
 msgid "Error"
 msgstr "Error"
 
-#: src/salix-codecs-installer.ui:551
+#: src/salix-codecs-installer.ui:552
 msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
@@ -86,7 +86,7 @@ msgstr ""
 "conseqüència d'una mala baixada. Si us plau, comproveu la connexió a "
 "Internet."
 
-#: src/salix-codecs-installer.ui:623
+#: src/salix-codecs-installer.ui:624
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
@@ -94,7 +94,7 @@ msgstr ""
 "Error en comprovar la suma de verificació del repositori. Podríeu estar fent "
 "servir un repositori compromès. Si us plau, comproveu les fonts de paquets."
 
-#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:865
+#: src/salix-codecs-installer.ui:299 src/salix-codecs-installer-gtk:943
 msgid "Install"
 msgstr "Instal·la"
 
@@ -108,41 +108,42 @@ msgstr "Instal·la els còdecs necessaris per reproduir formats restringits"
 msgid "Install multimedia codecs"
 msgstr "Instal·la els còdecs multimèdia"
 
-#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:42
+#: src/salix-codecs-installer.ui:136 src/salix-codecs-installer:42
 msgid "Install multimedia codecs?"
 msgstr "Voleu instal·lar els còdecs multimèdia?"
 
-#: src/salix-codecs-installer-gtk:718
+#: src/salix-codecs-installer-gtk:791
 msgid "Installing packages"
 msgstr "Instal·lant els paquets"
 
-#: src/salix-codecs-installer.ui:466 src/salix-codecs-installer:24
+#: src/salix-codecs-installer.ui:467 src/salix-codecs-installer:24
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
 "Sembla que no teniu els permisos per escriure els fitxers de repositori."
 
-#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:191
+#: src/salix-codecs-installer.ui:267 src/salix-codecs-installer.ui:688
+#: src/salix-codecs-installer:191
 msgid "List of packages to install"
 msgstr "Llista de paquets per instal·lar"
 
-#: src/salix-codecs-installer-gtk:868
+#: src/salix-codecs-installer-gtk:946
 msgid "Name"
 msgstr "Nom"
 
-#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:43
+#: src/salix-codecs-installer.ui:170 src/salix-codecs-installer:43
 msgid "Next"
 msgstr "Següent"
 
-#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:154
+#: src/salix-codecs-installer.ui:495 src/salix-codecs-installer:154
 #: src/salix-codecs-installer:204
 msgid "Nothing to install"
 msgstr "Res per instal·lar"
 
-#: src/salix-codecs-installer.ui:515
+#: src/salix-codecs-installer.ui:516
 msgid "OK"
 msgstr "D'acord"
 
-#: src/salix-codecs-installer-gtk:823 src/salix-codecs-installer:39
+#: src/salix-codecs-installer-gtk:901 src/salix-codecs-installer:39
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
@@ -150,39 +151,39 @@ msgstr ""
 "Si us plau, comproveu la legislació del vostre país i seleccioneu instal·lar "
 "els còdecs només si és legal que ho feu."
 
-#: src/salix-codecs-installer.ui:745
+#: src/salix-codecs-installer.ui:762
 msgid "Quit"
 msgstr "Surt"
 
-#: src/salix-codecs-installer-gtk:320 src/salix-codecs-installer:82
+#: src/salix-codecs-installer-gtk:330 src/salix-codecs-installer:82
 msgid "Reading package lists..."
 msgstr "Llegint les llistes de paquets..."
 
-#: src/salix-codecs-installer.ui:759
+#: src/salix-codecs-installer.ui:776
 msgid "Remove"
 msgstr "Elimina"
 
-#: src/salix-codecs-installer-gtk:430
+#: src/salix-codecs-installer-gtk:438
 msgid "Retrieving ChangeLog.txt..."
 msgstr "Recuperant ChangeLog.txt..."
 
-#: src/salix-codecs-installer-gtk:391
+#: src/salix-codecs-installer-gtk:400
 msgid "Retrieving checksum list..."
 msgstr "Recuperant la llista de sumes de verificació..."
 
-#: src/salix-codecs-installer-gtk:409
+#: src/salix-codecs-installer-gtk:417
 msgid "Retrieving checksum signature..."
 msgstr "Recuperant la signatura de la suma de verificació..."
 
-#: src/salix-codecs-installer-gtk:352
+#: src/salix-codecs-installer-gtk:362
 msgid "Retrieving package data..."
 msgstr "Recuperant dades de paquets..."
 
-#: src/salix-codecs-installer-gtk:371
+#: src/salix-codecs-installer-gtk:380
 msgid "Retrieving patch list..."
 msgstr "Recuperant la llista de pedaços..."
 
-#: src/salix-codecs-installer-gtk:821 src/salix-codecs-installer:37
+#: src/salix-codecs-installer-gtk:899 src/salix-codecs-installer:37
 msgid ""
 "Some multimedia codecs are patent encumbered and pose distribution problems "
 "in certain countries. Therefore, support for all codecs is not included by "
@@ -192,11 +193,11 @@ msgstr ""
 "distribució a determinats països. Per tant, el suport de tots els còdecs no "
 "està inclòs per defecte a Salix."
 
-#: src/salix-codecs-installer.ui:797 src/salix-codecs-installer:281
+#: src/salix-codecs-installer.ui:814 src/salix-codecs-installer:281
 msgid "The codecs installer could not be removed from your system."
 msgstr "No s'ha pogut eliminar l'instal·lador de còdecs del sistema."
 
-#: src/salix-codecs-installer:224
+#: src/salix-codecs-installer.ui:697 src/salix-codecs-installer:224
 msgid ""
 "The following packages were not selected, but they are required by the "
 "selected ones and will be installed anyway. Do you want to continue?"
@@ -204,7 +205,7 @@ msgstr ""
 "Els paquets següents no s'han seleccionat, però els seleccionats els "
 "requereixen i s'instal·laran igualment. Voleu continuar?"
 
-#: src/salix-codecs-installer.ui:695
+#: src/salix-codecs-installer.ui:712
 msgid ""
 "There was an error connecting to one of the repositories. Make sure you have "
 "a working internet connection and the right sources specified in /etc/slapt-"
@@ -214,7 +215,7 @@ msgstr ""
 "que tingueu connexió a Internet i les fonts correctes especificades a /etc/"
 "slapt-get/slapt-getrc."
 
-#: src/salix-codecs-installer.ui:587 src/salix-codecs-installer:261
+#: src/salix-codecs-installer.ui:588 src/salix-codecs-installer:261
 msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
@@ -224,7 +225,7 @@ msgstr ""
 "vos que hi hagi prou espai disponible al disc dur i que estigui muntat amb "
 "permisos d'escriptura i torneu-ho a intentar."
 
-#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:190
+#: src/salix-codecs-installer.ui:427 src/salix-codecs-installer:190
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
@@ -238,19 +239,19 @@ msgstr ""
 msgid "Total progress"
 msgstr "Progrés total"
 
-#: src/salix-codecs-installer-gtk:587
+#: src/salix-codecs-installer-gtk:604
 msgid "Updating local package cache"
 msgstr "Actualitzant la memòria cau de paquets local"
 
-#: src/salix-codecs-installer-gtk:419
+#: src/salix-codecs-installer-gtk:426
 msgid "Verifying checksum signature..."
 msgstr "Verificant la signatura de la suma de verificació..."
 
-#: src/salix-codecs-installer-gtk:871
+#: src/salix-codecs-installer-gtk:949
 msgid "Version"
 msgstr "Versió"
 
-#: src/salix-codecs-installer-gtk:822 src/salix-codecs-installer:38
+#: src/salix-codecs-installer-gtk:900 src/salix-codecs-installer:38
 msgid ""
 "You will be able to play files encoded with free codecs, but you will not be "
 "able to play commercial DVDs or use some proprietary formats without these "

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:31+0200\n"
+"POT-Creation-Date: 2026-12-24 19:02+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: Victor, 2022-2023\n"
 "Language-Team: Russian (http://app.transifex.com/gapan/salix/language/ru/)\n"
@@ -24,16 +24,16 @@ msgstr ""
 "%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n"
 "%100>=11 && n%100<=14)? 2 : 3);\n"
 
-#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:153
+#: src/salix-codecs-installer.ui:500 src/salix-codecs-installer:153
 msgid "All codec packages are already installed."
 msgstr "Все пакеты кодеков уже установлены."
 
-#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
-#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:44
+#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:156
+#: src/salix-codecs-installer.ui:285 src/salix-codecs-installer:44
 msgid "Cancel"
 msgstr "Отмена"
 
-#: src/salix-codecs-installer-gtk:824 src/salix-codecs-installer:40
+#: src/salix-codecs-installer-gtk:902 src/salix-codecs-installer:40
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
@@ -41,7 +41,7 @@ msgstr ""
 "Щёлкните «Далее», чтобы обновить кэш пакетов и получить список пакетов, "
 "которые будут установлены."
 
-#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:272
+#: src/salix-codecs-installer.ui:747 src/salix-codecs-installer:272
 msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
@@ -50,7 +50,7 @@ msgstr ""
 "\n"
 "Удалить установщик кодеков из системы?"
 
-#: src/salix-codecs-installer.ui:659
+#: src/salix-codecs-installer.ui:660
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
@@ -58,31 +58,31 @@ msgstr ""
 "Не удалось составить список пакетов для установки. Возможно, некоторые "
 "пакеты отсутствуют в ваших репозиториях. Проверьте источники пакетов."
 
-#: src/salix-codecs-installer-gtk:874
+#: src/salix-codecs-installer-gtk:952
 msgid "Description"
 msgstr "Описание"
 
-#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:273
+#: src/salix-codecs-installer.ui:740 src/salix-codecs-installer:273
 msgid "Done!"
 msgstr "Готово!"
 
-#: src/salix-codecs-installer-gtk:90
+#: src/salix-codecs-installer-gtk:98
 msgid "Download rate:"
 msgstr "Скорость загрузки:"
 
-#: src/salix-codecs-installer-gtk:667
+#: src/salix-codecs-installer-gtk:741
 msgid "Downloading packages"
 msgstr "Загрузка пакетов"
 
-#: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
-#: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
-#: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
-#: src/salix-codecs-installer.ui:789 src/salix-codecs-installer:25
+#: src/salix-codecs-installer.ui:459 src/salix-codecs-installer.ui:544
+#: src/salix-codecs-installer.ui:580 src/salix-codecs-installer.ui:616
+#: src/salix-codecs-installer.ui:652 src/salix-codecs-installer.ui:704
+#: src/salix-codecs-installer.ui:806 src/salix-codecs-installer:25
 #: src/salix-codecs-installer:262 src/salix-codecs-installer:282
 msgid "Error"
 msgstr "Ошибка"
 
-#: src/salix-codecs-installer.ui:551
+#: src/salix-codecs-installer.ui:552
 msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
@@ -92,7 +92,7 @@ msgstr ""
 "Возможно, это произошло из-за ошибки при его загрузке. Проверьте интернет-"
 "соединение."
 
-#: src/salix-codecs-installer.ui:623
+#: src/salix-codecs-installer.ui:624
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
@@ -102,7 +102,7 @@ msgstr ""
 "Возможно, вы используете скомпрометированный репозиторий. Проверьте ваши "
 "источники пакетов."
 
-#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:865
+#: src/salix-codecs-installer.ui:299 src/salix-codecs-installer-gtk:943
 msgid "Install"
 msgstr "Установить"
 
@@ -118,40 +118,41 @@ msgstr ""
 msgid "Install multimedia codecs"
 msgstr "Установка мультимедийных кодеков"
 
-#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:42
+#: src/salix-codecs-installer.ui:136 src/salix-codecs-installer:42
 msgid "Install multimedia codecs?"
 msgstr "Установить мультимедийные кодеки?"
 
-#: src/salix-codecs-installer-gtk:718
+#: src/salix-codecs-installer-gtk:791
 msgid "Installing packages"
 msgstr "Установка пакетов"
 
-#: src/salix-codecs-installer.ui:466 src/salix-codecs-installer:24
+#: src/salix-codecs-installer.ui:467 src/salix-codecs-installer:24
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr "Кажется, у вас нет прав на запись файлов репозитория."
 
-#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:191
+#: src/salix-codecs-installer.ui:267 src/salix-codecs-installer.ui:688
+#: src/salix-codecs-installer:191
 msgid "List of packages to install"
 msgstr "Список пакетов для установки"
 
-#: src/salix-codecs-installer-gtk:868
+#: src/salix-codecs-installer-gtk:946
 msgid "Name"
 msgstr "Имя"
 
-#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:43
+#: src/salix-codecs-installer.ui:170 src/salix-codecs-installer:43
 msgid "Next"
 msgstr "Далее"
 
-#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:154
+#: src/salix-codecs-installer.ui:495 src/salix-codecs-installer:154
 #: src/salix-codecs-installer:204
 msgid "Nothing to install"
 msgstr "Устанавливать нечего"
 
-#: src/salix-codecs-installer.ui:515
+#: src/salix-codecs-installer.ui:516
 msgid "OK"
 msgstr "ОК"
 
-#: src/salix-codecs-installer-gtk:823 src/salix-codecs-installer:39
+#: src/salix-codecs-installer-gtk:901 src/salix-codecs-installer:39
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
@@ -159,39 +160,39 @@ msgstr ""
 "Пожалуйста, проверьте законодательство вашей страны и выберите установку "
 "кодеков только в том случае, если это разрешено законом."
 
-#: src/salix-codecs-installer.ui:745
+#: src/salix-codecs-installer.ui:762
 msgid "Quit"
 msgstr "Выход"
 
-#: src/salix-codecs-installer-gtk:320 src/salix-codecs-installer:82
+#: src/salix-codecs-installer-gtk:330 src/salix-codecs-installer:82
 msgid "Reading package lists..."
 msgstr "Чтение списков пакетов..."
 
-#: src/salix-codecs-installer.ui:759
+#: src/salix-codecs-installer.ui:776
 msgid "Remove"
 msgstr "Удалить"
 
-#: src/salix-codecs-installer-gtk:430
+#: src/salix-codecs-installer-gtk:438
 msgid "Retrieving ChangeLog.txt..."
 msgstr "Получение ChangeLog.txt..."
 
-#: src/salix-codecs-installer-gtk:391
+#: src/salix-codecs-installer-gtk:400
 msgid "Retrieving checksum list..."
 msgstr "Получение списка контрольных сумм..."
 
-#: src/salix-codecs-installer-gtk:409
+#: src/salix-codecs-installer-gtk:417
 msgid "Retrieving checksum signature..."
 msgstr "Получение цифровой подписи контрольных сумм..."
 
-#: src/salix-codecs-installer-gtk:352
+#: src/salix-codecs-installer-gtk:362
 msgid "Retrieving package data..."
 msgstr "Получение данных о пакетах..."
 
-#: src/salix-codecs-installer-gtk:371
+#: src/salix-codecs-installer-gtk:380
 msgid "Retrieving patch list..."
 msgstr "Получение списка обновлений..."
 
-#: src/salix-codecs-installer-gtk:821 src/salix-codecs-installer:37
+#: src/salix-codecs-installer-gtk:899 src/salix-codecs-installer:37
 msgid ""
 "Some multimedia codecs are patent encumbered and pose distribution problems "
 "in certain countries. Therefore, support for all codecs is not included by "
@@ -201,11 +202,11 @@ msgstr ""
 "распространением в отдельных странах. Поэтому в Salix поддержка всех кодеков "
 "не включена по умолчанию."
 
-#: src/salix-codecs-installer.ui:797 src/salix-codecs-installer:281
+#: src/salix-codecs-installer.ui:814 src/salix-codecs-installer:281
 msgid "The codecs installer could not be removed from your system."
 msgstr "Не удалось удалить установщик кодеков из системы."
 
-#: src/salix-codecs-installer:224
+#: src/salix-codecs-installer.ui:697 src/salix-codecs-installer:224
 msgid ""
 "The following packages were not selected, but they are required by the "
 "selected ones and will be installed anyway. Do you want to continue?"
@@ -213,7 +214,7 @@ msgstr ""
 "Следующие пакеты не были выбраны, но они требуются для выбранных пакетов и "
 "всё равно будут установлены. Продолжить?"
 
-#: src/salix-codecs-installer.ui:695
+#: src/salix-codecs-installer.ui:712
 msgid ""
 "There was an error connecting to one of the repositories. Make sure you have "
 "a working internet connection and the right sources specified in /etc/slapt-"
@@ -223,7 +224,7 @@ msgstr ""
 "соединение и правильность указания адресов репозиториев в файле /etc/slapt-"
 "get/slapt-getrc."
 
-#: src/salix-codecs-installer.ui:587 src/salix-codecs-installer:261
+#: src/salix-codecs-installer.ui:588 src/salix-codecs-installer:261
 msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
@@ -234,7 +235,7 @@ msgstr ""
 "Убедитесь, что на жёстком диске достаточно свободного места и что он "
 "смонтирован с правами на запись, и повторите попытку."
 
-#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:190
+#: src/salix-codecs-installer.ui:427 src/salix-codecs-installer:190
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
@@ -248,19 +249,19 @@ msgstr ""
 msgid "Total progress"
 msgstr "Общий прогресс"
 
-#: src/salix-codecs-installer-gtk:587
+#: src/salix-codecs-installer-gtk:604
 msgid "Updating local package cache"
 msgstr "Обновление локального кэша пакетов"
 
-#: src/salix-codecs-installer-gtk:419
+#: src/salix-codecs-installer-gtk:426
 msgid "Verifying checksum signature..."
 msgstr "Проверка цифровой подписи контрольных сумм..."
 
-#: src/salix-codecs-installer-gtk:871
+#: src/salix-codecs-installer-gtk:949
 msgid "Version"
 msgstr "Версия"
 
-#: src/salix-codecs-installer-gtk:822 src/salix-codecs-installer:38
+#: src/salix-codecs-installer-gtk:900 src/salix-codecs-installer:38
 msgid ""
 "You will be able to play files encoded with free codecs, but you will not be "
 "able to play commercial DVDs or use some proprietary formats without these "

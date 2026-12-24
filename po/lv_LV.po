@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:31+0200\n"
+"POT-Creation-Date: 2026-12-24 19:02+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: Gatis Kalniņš <>, 2014\n"
 "Language-Team: Latvian (Latvia) (http://app.transifex.com/gapan/salix/"
@@ -20,16 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
 
-#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:153
+#: src/salix-codecs-installer.ui:500 src/salix-codecs-installer:153
 msgid "All codec packages are already installed."
 msgstr "Visas kodeku pakotnes jau ir instalētas."
 
-#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
-#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:44
+#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:156
+#: src/salix-codecs-installer.ui:285 src/salix-codecs-installer:44
 msgid "Cancel"
 msgstr "Atcelt"
 
-#: src/salix-codecs-installer-gtk:824 src/salix-codecs-installer:40
+#: src/salix-codecs-installer-gtk:902 src/salix-codecs-installer:40
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
@@ -37,7 +37,7 @@ msgstr ""
 "Noklikšķiniet uz „Tālāk”, lai jauninātu pakotņu buferi un saņemtu "
 "instalējamo pakotņu sarakstu."
 
-#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:272
+#: src/salix-codecs-installer.ui:747 src/salix-codecs-installer:272
 msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
@@ -45,7 +45,7 @@ msgstr ""
 "Kodeku instalēšana sekmīgi pabeigta. Vai vēlaties kodeku instalēšanas "
 "programmu dzēst no sistēmas?"
 
-#: src/salix-codecs-installer.ui:659
+#: src/salix-codecs-installer.ui:660
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
@@ -53,31 +53,31 @@ msgstr ""
 "Neizdevās izveidot instalējamo pakotņu sarakstu. Iespējams, ka dažu pakotņu "
 "nav Jūsu repozitorijos. Lūdzu, pārbaudiet pakotņu avotus."
 
-#: src/salix-codecs-installer-gtk:874
+#: src/salix-codecs-installer-gtk:952
 msgid "Description"
 msgstr "Apraksts"
 
-#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:273
+#: src/salix-codecs-installer.ui:740 src/salix-codecs-installer:273
 msgid "Done!"
 msgstr "Izdarīts!"
 
-#: src/salix-codecs-installer-gtk:90
+#: src/salix-codecs-installer-gtk:98
 msgid "Download rate:"
 msgstr "Lejupielādes ātrums:"
 
-#: src/salix-codecs-installer-gtk:667
+#: src/salix-codecs-installer-gtk:741
 msgid "Downloading packages"
 msgstr "Lejupielādē pakotnes"
 
-#: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
-#: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
-#: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
-#: src/salix-codecs-installer.ui:789 src/salix-codecs-installer:25
+#: src/salix-codecs-installer.ui:459 src/salix-codecs-installer.ui:544
+#: src/salix-codecs-installer.ui:580 src/salix-codecs-installer.ui:616
+#: src/salix-codecs-installer.ui:652 src/salix-codecs-installer.ui:704
+#: src/salix-codecs-installer.ui:806 src/salix-codecs-installer:25
 #: src/salix-codecs-installer:262 src/salix-codecs-installer:282
 msgid "Error"
 msgstr "Kļūda"
 
-#: src/salix-codecs-installer.ui:551
+#: src/salix-codecs-installer.ui:552
 msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
@@ -85,7 +85,7 @@ msgstr ""
 "Kļūda, pārbaudot pakotnes kontrolsummu. Iespējams, ka bijusi kļūda "
 "lejupielādes laikā. Lūdzu, pārbaudiet interneta pieslēgumu."
 
-#: src/salix-codecs-installer.ui:623
+#: src/salix-codecs-installer.ui:624
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
@@ -93,7 +93,7 @@ msgstr ""
 "Kļūda, pārbaudot repozitorija kontrolsummu. Iespējams, Jūs izmantojat "
 "kompromitētu repozitoriju. Lūdzu, pārbaudiet pakotņu avotus."
 
-#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:865
+#: src/salix-codecs-installer.ui:299 src/salix-codecs-installer-gtk:943
 msgid "Install"
 msgstr "Instalēt"
 
@@ -107,40 +107,41 @@ msgstr "Instalēt kodekus, kas nepieciešami ierobežotu formātu atskaņošanai
 msgid "Install multimedia codecs"
 msgstr "Instalēt multimediju kodekus"
 
-#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:42
+#: src/salix-codecs-installer.ui:136 src/salix-codecs-installer:42
 msgid "Install multimedia codecs?"
 msgstr "Instalēt multimediju kodekus?"
 
-#: src/salix-codecs-installer-gtk:718
+#: src/salix-codecs-installer-gtk:791
 msgid "Installing packages"
 msgstr "Instalē pakotnes"
 
-#: src/salix-codecs-installer.ui:466 src/salix-codecs-installer:24
+#: src/salix-codecs-installer.ui:467 src/salix-codecs-installer:24
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr "Iespējams, ka Jums nav tiesību rakstīt repozitoriju failus."
 
-#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:191
+#: src/salix-codecs-installer.ui:267 src/salix-codecs-installer.ui:688
+#: src/salix-codecs-installer:191
 msgid "List of packages to install"
 msgstr "Instalējamo pakotņu saraksts"
 
-#: src/salix-codecs-installer-gtk:868
+#: src/salix-codecs-installer-gtk:946
 msgid "Name"
 msgstr "Nosaukums"
 
-#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:43
+#: src/salix-codecs-installer.ui:170 src/salix-codecs-installer:43
 msgid "Next"
 msgstr "Tālāk"
 
-#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:154
+#: src/salix-codecs-installer.ui:495 src/salix-codecs-installer:154
 #: src/salix-codecs-installer:204
 msgid "Nothing to install"
 msgstr "Nav, ko instalēt"
 
-#: src/salix-codecs-installer.ui:515
+#: src/salix-codecs-installer.ui:516
 msgid "OK"
 msgstr "Labi"
 
-#: src/salix-codecs-installer-gtk:823 src/salix-codecs-installer:39
+#: src/salix-codecs-installer-gtk:901 src/salix-codecs-installer:39
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
@@ -148,39 +149,39 @@ msgstr ""
 "Lūdzu, pārbaudiet savas valsts likumdošanu un izvēlieties instalēt kodekus "
 "tikai tad, ja Jums tas ir likumīgi atļauts."
 
-#: src/salix-codecs-installer.ui:745
+#: src/salix-codecs-installer.ui:762
 msgid "Quit"
 msgstr "Iziet"
 
-#: src/salix-codecs-installer-gtk:320 src/salix-codecs-installer:82
+#: src/salix-codecs-installer-gtk:330 src/salix-codecs-installer:82
 msgid "Reading package lists..."
 msgstr "Lasa pakotņu sarakstus..."
 
-#: src/salix-codecs-installer.ui:759
+#: src/salix-codecs-installer.ui:776
 msgid "Remove"
 msgstr "Noņemt"
 
-#: src/salix-codecs-installer-gtk:430
+#: src/salix-codecs-installer-gtk:438
 msgid "Retrieving ChangeLog.txt..."
 msgstr "Saņem ChangeLog.txt..."
 
-#: src/salix-codecs-installer-gtk:391
+#: src/salix-codecs-installer-gtk:400
 msgid "Retrieving checksum list..."
 msgstr "Saņem kontrolsummu sarakstu..."
 
-#: src/salix-codecs-installer-gtk:409
+#: src/salix-codecs-installer-gtk:417
 msgid "Retrieving checksum signature..."
 msgstr "Saņem kontrolsummu parakstu..."
 
-#: src/salix-codecs-installer-gtk:352
+#: src/salix-codecs-installer-gtk:362
 msgid "Retrieving package data..."
 msgstr "Saņem pakotņu datus..."
 
-#: src/salix-codecs-installer-gtk:371
+#: src/salix-codecs-installer-gtk:380
 msgid "Retrieving patch list..."
 msgstr "Saņem ielāpu sarakstu..."
 
-#: src/salix-codecs-installer-gtk:821 src/salix-codecs-installer:37
+#: src/salix-codecs-installer-gtk:899 src/salix-codecs-installer:37
 msgid ""
 "Some multimedia codecs are patent encumbered and pose distribution problems "
 "in certain countries. Therefore, support for all codecs is not included by "
@@ -190,11 +191,11 @@ msgstr ""
 "rada problēmas. Tāpēc Salix pēc noklusējuma nav nodrošināts visu kodeku "
 "atbalsts."
 
-#: src/salix-codecs-installer.ui:797 src/salix-codecs-installer:281
+#: src/salix-codecs-installer.ui:814 src/salix-codecs-installer:281
 msgid "The codecs installer could not be removed from your system."
 msgstr "Neizdevās dzēst kodeku instalēšanas programmu no sistēmas."
 
-#: src/salix-codecs-installer:224
+#: src/salix-codecs-installer.ui:697 src/salix-codecs-installer:224
 msgid ""
 "The following packages were not selected, but they are required by the "
 "selected ones and will be installed anyway. Do you want to continue?"
@@ -202,7 +203,7 @@ msgstr ""
 "Šīs pakotnes netika izvēlētas, taču tās ir nepieciešamas izvēlētajām "
 "pakotnēm un tik un tā tiks instalētas. Vai vēlaties turpināt?"
 
-#: src/salix-codecs-installer.ui:695
+#: src/salix-codecs-installer.ui:712
 msgid ""
 "There was an error connecting to one of the repositories. Make sure you have "
 "a working internet connection and the right sources specified in /etc/slapt-"
@@ -212,7 +213,7 @@ msgstr ""
 "pieslēgums darbojas un failā /etc/slapt-get/slapt-getrc norādītas pareizās "
 "adreses."
 
-#: src/salix-codecs-installer.ui:587 src/salix-codecs-installer:261
+#: src/salix-codecs-installer.ui:588 src/salix-codecs-installer:261
 msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
@@ -222,7 +223,7 @@ msgstr ""
 "brīvas diska vietas un tas ir piemontēts ar rakstīšanas tiesībām. Pēc tam "
 "mēģiniet vēlreiz."
 
-#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:190
+#: src/salix-codecs-installer.ui:427 src/salix-codecs-installer:190
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
@@ -235,19 +236,19 @@ msgstr ""
 msgid "Total progress"
 msgstr "Kopējais progress"
 
-#: src/salix-codecs-installer-gtk:587
+#: src/salix-codecs-installer-gtk:604
 msgid "Updating local package cache"
 msgstr "Jaunina lokālo pakotņu buferi"
 
-#: src/salix-codecs-installer-gtk:419
+#: src/salix-codecs-installer-gtk:426
 msgid "Verifying checksum signature..."
 msgstr "Pārbauda kontrolsummu parakstu..."
 
-#: src/salix-codecs-installer-gtk:871
+#: src/salix-codecs-installer-gtk:949
 msgid "Version"
 msgstr "Versija"
 
-#: src/salix-codecs-installer-gtk:822 src/salix-codecs-installer:38
+#: src/salix-codecs-installer-gtk:900 src/salix-codecs-installer:38
 msgid ""
 "You will be able to play files encoded with free codecs, but you will not be "
 "able to play commercial DVDs or use some proprietary formats without these "

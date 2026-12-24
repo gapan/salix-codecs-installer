@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:31+0200\n"
+"POT-Creation-Date: 2026-12-24 19:02+0200\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>, 2020,2022\n"
 "Language-Team: Hindi (India) (http://app.transifex.com/gapan/salix/language/"
@@ -19,29 +19,29 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:153
+#: src/salix-codecs-installer.ui:500 src/salix-codecs-installer:153
 msgid "All codec packages are already installed."
 msgstr "सभी कोडेक्स पैकेज पहले से ही इंस्टॉल हैं।"
 
-#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
-#: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:44
+#: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:156
+#: src/salix-codecs-installer.ui:285 src/salix-codecs-installer:44
 msgid "Cancel"
 msgstr "रद्द करें"
 
-#: src/salix-codecs-installer-gtk:824 src/salix-codecs-installer:40
+#: src/salix-codecs-installer-gtk:902 src/salix-codecs-installer:40
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
 "पैकेज कैश अपडेट कर इंस्टॉल होने वाले पैकेज की सूची प्राप्त करने हेतु 'आगामी' पर क्लिक करें।"
 
-#: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:272
+#: src/salix-codecs-installer.ui:747 src/salix-codecs-installer:272
 msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr "कोडेक्स इंस्टॉल सफल रहा। क्या आप सिस्टम से कोडेक्स इंस्टॉलर हटाना चाहते हैं?"
 
-#: src/salix-codecs-installer.ui:659
+#: src/salix-codecs-installer.ui:660
 msgid ""
 "Could not create the list of packages to install. Some packages may be "
 "missing from your repositories. Please, check your package sources."
@@ -49,37 +49,37 @@ msgstr ""
 "इंस्टॉल हेतु पैकेज सूची निर्मित नहीं की जा सकी। संभवतः आपके पैकेज-संग्रहों में कुछ पैकेज अनुपस्थित "
 "हैं। कृपया पैकेज स्रोत जाँचें।"
 
-#: src/salix-codecs-installer-gtk:874
+#: src/salix-codecs-installer-gtk:952
 msgid "Description"
 msgstr "विवरण"
 
-#: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:273
+#: src/salix-codecs-installer.ui:740 src/salix-codecs-installer:273
 msgid "Done!"
 msgstr "पूर्ण हुआ!"
 
-#: src/salix-codecs-installer-gtk:90
+#: src/salix-codecs-installer-gtk:98
 msgid "Download rate:"
 msgstr "डाउनलोड गति :"
 
-#: src/salix-codecs-installer-gtk:667
+#: src/salix-codecs-installer-gtk:741
 msgid "Downloading packages"
 msgstr "पैकेज डाउनलोड हो रहे हैं"
 
-#: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
-#: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
-#: src/salix-codecs-installer.ui:651 src/salix-codecs-installer.ui:687
-#: src/salix-codecs-installer.ui:789 src/salix-codecs-installer:25
+#: src/salix-codecs-installer.ui:459 src/salix-codecs-installer.ui:544
+#: src/salix-codecs-installer.ui:580 src/salix-codecs-installer.ui:616
+#: src/salix-codecs-installer.ui:652 src/salix-codecs-installer.ui:704
+#: src/salix-codecs-installer.ui:806 src/salix-codecs-installer:25
 #: src/salix-codecs-installer:262 src/salix-codecs-installer:282
 msgid "Error"
 msgstr "त्रुटि"
 
-#: src/salix-codecs-installer.ui:551
+#: src/salix-codecs-installer.ui:552
 msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr "पैकेज चेकसम पुष्टिकरण त्रुटि। संभवतः डाउनलोड विफल रहा। कृपया इंटरनेट कनेक्शन जाँचें।"
 
-#: src/salix-codecs-installer.ui:623
+#: src/salix-codecs-installer.ui:624
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
@@ -87,7 +87,7 @@ msgstr ""
 "पैकेज-संग्रह चेकसम पुष्टिकरण त्रुटि। संभवतः आप कोई ऐसा पैकेज-संग्रह उपयोग कर रहे हैं जिसकी "
 "सुरक्षा भंग हो चुकी है। कृपया पैकेज स्रोत जाँचें।"
 
-#: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:865
+#: src/salix-codecs-installer.ui:299 src/salix-codecs-installer-gtk:943
 msgid "Install"
 msgstr "इंस्टॉल करें"
 
@@ -101,40 +101,41 @@ msgstr "वर्जित प्रारूप चलाने हेतु �
 msgid "Install multimedia codecs"
 msgstr "मल्टीमीडिया कोडेक्स इंस्टॉल करें"
 
-#: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:42
+#: src/salix-codecs-installer.ui:136 src/salix-codecs-installer:42
 msgid "Install multimedia codecs?"
 msgstr "मल्टीमीडिया कोडेक्स इंस्टॉल किए जाएँ?"
 
-#: src/salix-codecs-installer-gtk:718
+#: src/salix-codecs-installer-gtk:791
 msgid "Installing packages"
 msgstr "पैकेज इंस्टॉल हो रहे हैं"
 
-#: src/salix-codecs-installer.ui:466 src/salix-codecs-installer:24
+#: src/salix-codecs-installer.ui:467 src/salix-codecs-installer:24
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr "प्रतीत होता है, आपके पास पैकेज-संग्रह फ़ाइलों पर राइट करने हेतु अनुमति नहीं है।"
 
-#: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:191
+#: src/salix-codecs-installer.ui:267 src/salix-codecs-installer.ui:688
+#: src/salix-codecs-installer:191
 msgid "List of packages to install"
 msgstr "इंस्टॉल हेतु पैकेज सूची"
 
-#: src/salix-codecs-installer-gtk:868
+#: src/salix-codecs-installer-gtk:946
 msgid "Name"
 msgstr "नाम"
 
-#: src/salix-codecs-installer.ui:169 src/salix-codecs-installer:43
+#: src/salix-codecs-installer.ui:170 src/salix-codecs-installer:43
 msgid "Next"
 msgstr "आगामी"
 
-#: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:154
+#: src/salix-codecs-installer.ui:495 src/salix-codecs-installer:154
 #: src/salix-codecs-installer:204
 msgid "Nothing to install"
 msgstr "इंस्टॉल हेतु कुछ नहीं"
 
-#: src/salix-codecs-installer.ui:515
+#: src/salix-codecs-installer.ui:516
 msgid "OK"
 msgstr "ठीक है"
 
-#: src/salix-codecs-installer-gtk:823 src/salix-codecs-installer:39
+#: src/salix-codecs-installer-gtk:901 src/salix-codecs-installer:39
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
@@ -142,39 +143,39 @@ msgstr ""
 "कृपया अपने देश के कानून जाँचें और कोडेक्स इंस्टॉल करने का चयन केवल तभी करें जब ऐसा करना आपके "
 "लिए कानूनी हो।"
 
-#: src/salix-codecs-installer.ui:745
+#: src/salix-codecs-installer.ui:762
 msgid "Quit"
 msgstr "बंद करें"
 
-#: src/salix-codecs-installer-gtk:320 src/salix-codecs-installer:82
+#: src/salix-codecs-installer-gtk:330 src/salix-codecs-installer:82
 msgid "Reading package lists..."
 msgstr "पैकेज सूची रीड की जा रही है..."
 
-#: src/salix-codecs-installer.ui:759
+#: src/salix-codecs-installer.ui:776
 msgid "Remove"
 msgstr "हटाएँ"
 
-#: src/salix-codecs-installer-gtk:430
+#: src/salix-codecs-installer-gtk:438
 msgid "Retrieving ChangeLog.txt..."
 msgstr "ChangeLog.txt प्राप्त की जा रही है ..."
 
-#: src/salix-codecs-installer-gtk:391
+#: src/salix-codecs-installer-gtk:400
 msgid "Retrieving checksum list..."
 msgstr "चेकसम सूची प्राप्त की जा रही है ..."
 
-#: src/salix-codecs-installer-gtk:409
+#: src/salix-codecs-installer-gtk:417
 msgid "Retrieving checksum signature..."
 msgstr "चेकसम हस्ताक्षर प्राप्त किया जा रहा है ..."
 
-#: src/salix-codecs-installer-gtk:352
+#: src/salix-codecs-installer-gtk:362
 msgid "Retrieving package data..."
 msgstr "पैकेज डाटा प्राप्त किया जा रहा है ..."
 
-#: src/salix-codecs-installer-gtk:371
+#: src/salix-codecs-installer-gtk:380
 msgid "Retrieving patch list..."
 msgstr "पैच सूची प्राप्त की जा रही है ..."
 
-#: src/salix-codecs-installer-gtk:821 src/salix-codecs-installer:37
+#: src/salix-codecs-installer-gtk:899 src/salix-codecs-installer:37
 msgid ""
 "Some multimedia codecs are patent encumbered and pose distribution problems "
 "in certain countries. Therefore, support for all codecs is not included by "
@@ -183,11 +184,11 @@ msgstr ""
 "कुछ मल्टीमीडिया कोडेक्स पेटेंट द्वारा बाधित हैं और कुछ देशों में उनके वितरण में समस्याएँ होती हैं। "
 "अतः डिफ़ॉल्ट रूप से सेलिक्स में सभी कोडेक्स का समर्थन शामिल नहीं है।"
 
-#: src/salix-codecs-installer.ui:797 src/salix-codecs-installer:281
+#: src/salix-codecs-installer.ui:814 src/salix-codecs-installer:281
 msgid "The codecs installer could not be removed from your system."
 msgstr "सिस्टम से कोडेक्स इंस्टॉलर हटाया नहीं जा सका।"
 
-#: src/salix-codecs-installer:224
+#: src/salix-codecs-installer.ui:697 src/salix-codecs-installer:224
 msgid ""
 "The following packages were not selected, but they are required by the "
 "selected ones and will be installed anyway. Do you want to continue?"
@@ -195,7 +196,7 @@ msgstr ""
 "निम्नलिखित पैकेज चयनित नहीं हैं, परन्तु चयनित पैकेज हेतु आवश्यक होने के कारण ये फिर भी इंस्टॉल "
 "होंगे। क्या आप जारी रखना चाहते हैं?"
 
-#: src/salix-codecs-installer.ui:695
+#: src/salix-codecs-installer.ui:712
 msgid ""
 "There was an error connecting to one of the repositories. Make sure you have "
 "a working internet connection and the right sources specified in /etc/slapt-"
@@ -204,7 +205,7 @@ msgstr ""
 "पैकेज-संग्रह से कनेक्ट करते समय त्रुटि। सुनिश्चित करें कि आपका इंटरनेट कनेक्शन सुचारू रूप से कार्य "
 "कर रहा है व /etc/slapt-get/slapt-getrc में उचित स्रोत निर्दिष्ट हैं।"
 
-#: src/salix-codecs-installer.ui:587 src/salix-codecs-installer:261
+#: src/salix-codecs-installer.ui:588 src/salix-codecs-installer:261
 msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
@@ -213,7 +214,7 @@ msgstr ""
 "पैकेज इंस्टॉल करते समय त्रुटि। सुनिश्चित करें कि हार्ड ड्राइव में पर्याप्त स्पेस है व ड्राइव राइट "
 "अनुमति सहित माउंट है और फिर पुनः प्रयास करें।"
 
-#: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:190
+#: src/salix-codecs-installer.ui:427 src/salix-codecs-installer:190
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
@@ -226,19 +227,19 @@ msgstr ""
 msgid "Total progress"
 msgstr "कुल प्रगति"
 
-#: src/salix-codecs-installer-gtk:587
+#: src/salix-codecs-installer-gtk:604
 msgid "Updating local package cache"
 msgstr "लोकल पैकेज कैश अपडेट हो रहा है"
 
-#: src/salix-codecs-installer-gtk:419
+#: src/salix-codecs-installer-gtk:426
 msgid "Verifying checksum signature..."
 msgstr "चेकसम हस्ताक्षर की पुष्टि की जा रही है ..."
 
-#: src/salix-codecs-installer-gtk:871
+#: src/salix-codecs-installer-gtk:949
 msgid "Version"
 msgstr "संस्करण"
 
-#: src/salix-codecs-installer-gtk:822 src/salix-codecs-installer:38
+#: src/salix-codecs-installer-gtk:900 src/salix-codecs-installer:38
 msgid ""
 "You will be able to play files encoded with free codecs, but you will not be "
 "able to play commercial DVDs or use some proprietary formats without these "
