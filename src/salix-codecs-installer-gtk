@@ -52,7 +52,8 @@ timeout = 30
 
 def threaded(f):
     def wrapper(*args):
-        t = threading.Thread(target=f, args=args)
+        # daemon threads don't keep the process running after quitting
+        t = threading.Thread(target=f, args=args, daemon=True)
         t.start()
     return wrapper
 
