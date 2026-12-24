@@ -54,9 +54,13 @@ fi
 # it later to check which of the packages that we were going to install
 # are already there
 #
-installed=$( ls /var/lib/pkgtools/packages/ | sed "s/\(.*\)-\(.*\)-\(.*\)-\(.*\)/\1/" )
-# every package name needs to have a space on both sides
-installed=" $( echo $installed ) "
+list_installed() {
+	local pkgs
+	pkgs=$( ls /var/lib/pkgtools/packages/ | sed "s/\(.*\)-\(.*\)-\(.*\)-\(.*\)/\1/" )
+	# every package name needs to have a space on both sides
+	echo " "$pkgs" "
+}
+installed=$( list_installed )
 
 #
 # Make a list of all the packages that are going to be checked for
@@ -200,6 +204,26 @@ retval=$?
 # if there's a problem somewhere, stop right there and exit with an
 # error
 if [ $retval -ne 0 ]; then
+	exit 1
+fi
+
+#
+# slapt-get skips packages with dependencies that can't be satisfied, but
+# it doesn't exit with an error. Make sure that everything was installed.
+#
+installed=$( list_installed )
+missing=""
+for i in $answer; do
+	if [[ "$installed" != *" $i "* ]]; then
+		missing="$missing $i"
+	fi
+done
+if [[ -n "$missing" ]]; then
+	MSG=$( gettext "There was an error installing one of the packages. Please, make sure there is enough available space in your hard drive and that it is mounted with write permissions and try again." )
+	dialog --title "$( gettext 'Error' )" \
+		--msgbox "$MSG"$'\n\n'"${missing# }" \
+		0 0
+	clear
 	exit 1
 fi
 

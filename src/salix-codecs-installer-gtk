@@ -583,6 +583,12 @@ class SalixCodecsInstaller:
             found = set(i[2] for i in to_be_installed)
             if found != set(i.rpartition('/')[2] for i in uris):
                 raise PackageListError
+            # slapt-get skips packages with dependencies that can't be
+            # satisfied, without returning an error
+            self.skipped_pkgs = sorted(
+                set(pkglist) - set(i[0] for i in to_be_installed))
+            if self.skipped_pkgs and not to_be_installed:
+                raise PackageListError
             if len(to_be_installed) == 0:
                 GLib.idle_add(self.dialog_update.hide)
                 GLib.idle_add(self.messagedialog_nopkgs.show)
@@ -714,18 +720,17 @@ class SalixCodecsInstaller:
                             [spkg, '-u', '--install-new', pkg])
                         if retval != 0:
                             success = False
-                            GLib.idle_add(self.dialog_update.hide)
-                            GLib.idle_add(self.messagedialog_pkginstall_error.show)
                             break
                     step += 1
+            if success and self.skipped_pkgs:
+                success = False
+                GLib.idle_add(
+                    self.messagedialog_pkginstall_error.set_property,
+                    'secondary-text', ' '.join(self.skipped_pkgs))
             if success:
                 GLib.idle_add(self.dialog_update.hide)
                 GLib.idle_add(self.messagedialog_uninstall.show)
             else:
-                # FIXME
-                # check if this actually pops up as it's supposed to, after
-                # a package has been downloaded successfully, but spkg can't
-                # install it for some reason
                 GLib.idle_add(self.dialog_update.hide)
                 GLib.idle_add(self.messagedialog_pkginstall_error.show)
         except KeyboardInterrupt:
@@ -863,6 +868,8 @@ class SalixCodecsInstaller:
 
         builder.connect_signals(self)
 
+        # packages that should be installed, but slapt-get left out
+        self.skipped_pkgs = []
         self.create_dir(self.working_dir)
 
 
