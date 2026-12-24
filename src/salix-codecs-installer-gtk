@@ -724,7 +724,7 @@ class SalixCodecsInstaller:
             else:
                 # FIXME
                 # check if this actually pops up as it's supposed to, after
-                # a package has been downloaded succesfully, but spkg can't
+                # a package has been downloaded successfully, but spkg can't
                 # install it for some reason
                 GLib.idle_add(self.dialog_update.hide)
                 GLib.idle_add(self.messagedialog_pkginstall_error.show)

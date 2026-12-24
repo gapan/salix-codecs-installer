@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 16:10+0200\n"
+"POT-Creation-Date: 2026-12-24 16:15+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -109,7 +109,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
-"Codecs installation was succesfully completed. Would you like to remove the "
+"Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
 

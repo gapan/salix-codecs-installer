@@ -43,7 +43,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
-"Codecs installation was succesfully completed. Would you like to remove the "
+"Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
 "Kodek yüklemesi başarıyla tamamlandı. Kodek yükleyicisini sisteminizden "

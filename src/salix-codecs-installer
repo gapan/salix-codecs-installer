@@ -161,7 +161,7 @@ fi
 #
 # If everything went well, ask if the package should be removed
 #
-MSG=$( gettext 'Codecs installation was succesfully completed. Would you like to remove the codecs installer from your system?' )
+MSG=$( gettext 'Codecs installation was successfully completed. Would you like to remove the codecs installer from your system?' )
 dialog --title "$( gettext 'Done!' )" \
 	--yesno "$MSG" \
 	0 0

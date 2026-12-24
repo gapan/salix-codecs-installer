@@ -727,7 +727,7 @@
     <property name="type-hint">normal</property>
     <property name="urgency-hint">True</property>
     <property name="message-type">question</property>
-    <property name="text" translatable="yes">Codecs installation was succesfully completed. Would you like to remove the codecs installer from your system?</property>
+    <property name="text" translatable="yes">Codecs installation was successfully completed. Would you like to remove the codecs installer from your system?</property>
     <signal name="delete-event" handler="on_messagedialog_delete_event" swapped="no"/>
     <child internal-child="vbox">
       <object class="GtkBox" id="dialog-vbox16">
