@@ -7,14 +7,15 @@
 # ad26c78e4cea31924fe6835256c58e53_c750607 <0538253d2329600969092d4464094b84_7024>, 2011
 # ad26c78e4cea31924fe6835256c58e53_c750607 <0538253d2329600969092d4464094b84_7024>, 2012
 # Serg Bormant <bormant@mail.ru>, 2016,2022
+# Victor, 2022-2023
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-05-15 13:51+0300\n"
 "PO-Revision-Date: 2011-01-08 22:52+0000\n"
-"Last-Translator: Serg Bormant <bormant@mail.ru>, 2016,2022\n"
-"Language-Team: Russian (http://www.transifex.com/gapan/salix/language/ru/)\n"
+"Last-Translator: Victor, 2022-2023\n"
+"Language-Team: Russian (http://app.transifex.com/gapan/salix/language/ru/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -86,7 +87,7 @@ msgid ""
 "There was an error installing one of the packages. Please, make sure there "
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
-msgstr "Ошибка при установке одного из пакетов.\n\nПроверьте наличие свободного места на разделе диска с системой Salix OS."
+msgstr "Ошибка при установке одного из пакетов. Проверьте наличие свободного места на разделе диска с системой Salix и что он смонтирован с правами записи и повторите попытку."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
@@ -99,7 +100,7 @@ msgid ""
 "There was an error connecting to one of the repositories. Make sure you have"
 " a working internet connection and the right sources specified in "
 "/etc/slapt-get/slapt-getrc."
-msgstr "Ошибка при попытке соединения с одним из репозиториев.\n\nПроверьте интернет-соединение и правильность указания адресов репозиториев в файле /etc/slapt-get/slapt-getrc."
+msgstr "Ошибка при попытке соединения с одним из репозиториев. Проверьте интернет-соединение и правильность указания адресов репозиториев в файле /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:687 src/salix-codecs-installer:164
 msgid "Done!"
@@ -109,7 +110,7 @@ msgstr "Готово"
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
-msgstr "Кодеки установлены.\n\nУдалить эту программу (Salix-codecs-installer)?"
+msgstr "Кодеки успешно установлены. Удалить программу установки кодеков из вашей системы?"
 
 #: src/salix-codecs-installer.ui:709
 msgid "Quit"
