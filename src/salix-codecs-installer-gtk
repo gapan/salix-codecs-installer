@@ -184,7 +184,7 @@ class SalixCodecsInstaller:
     def write_package_data_file(self, pkgtxt_file, mirror, priority,
                                 checksums_list):
         working_dir = self.working_dir
-        with open(working_dir + '/package_data', 'a') as f:
+        with open(working_dir + '/package_data.new', 'a') as f:
             has_mirror_line = False
             is_extra = False
             pkgname = ''
@@ -234,8 +234,10 @@ class SalixCodecsInstaller:
 
     def create_package_data(self, repos):
         working_dir = self.working_dir
-        # Make sure the package_data file is empty
-        with open(working_dir + '/package_data', 'w') as f:
+        # Write everything to a temporary file first, so that the package_data
+        # file that slapt-get uses is only replaced if nothing goes wrong.
+        # Make sure the temporary file is empty.
+        with open(working_dir + '/package_data.new', 'w') as f:
             pass
         for i in repos:
             pkgtxtpath = i[0]
@@ -284,6 +286,12 @@ class SalixCodecsInstaller:
                         pkgtxt_file = f.readlines()
                 self.write_package_data_file(
                     pkgtxt_file, mirror, priority + 1, checksums_list)
+        if canceltask:
+            # the list of repositories is probably incomplete
+            os.remove(working_dir + '/package_data.new')
+            raise KeyboardInterrupt
+        os.replace(working_dir + '/package_data.new',
+                   working_dir + '/package_data')
         self.progressbar_repo_total.set_fraction(1)
         self.label_repo_desc.set_text(_('Reading package lists...'))
 
