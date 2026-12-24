@@ -276,4 +276,13 @@ dialog --title "$( gettext 'Done!' )" \
 retval=$?
 if [ $retval -eq 0 ]; then
 	$SPKG -d salix-codecs-installer
+	retval=$?
+	if [ $retval -ne 0 ]; then
+		MSG=$( gettext "The codecs installer could not be removed from your system." )
+		dialog --title "$( gettext 'Error' )" \
+			--msgbox "$MSG" \
+			0 0
+		clear
+		exit 1
+	fi
 fi

@@ -780,10 +780,14 @@ class SalixCodecsInstaller:
     @threaded
     def on_button_uninstall_clicked(self, widget):
         GLib.idle_add(self.messagedialog_uninstall.hide)
-        cmd = ['/sbin/spkg', '-d', 'salix-codecs-installer']
-        process = subprocess.Popen(cmd)
-        process.wait()
-        Gtk.main_quit()
+        try:
+            retval = subprocess.call([spkg, '-d', 'salix-codecs-installer'])
+        except OSError:
+            retval = 1
+        if retval == 0:
+            GLib.idle_add(Gtk.main_quit)
+        else:
+            GLib.idle_add(self.messagedialog_uninstall_error.show)
 
     def on_messagedialog_delete_event(self, widget, event):
         Gtk.main_quit()
@@ -874,6 +878,8 @@ class SalixCodecsInstaller:
         #
         self.messagedialog_uninstall = builder.get_object(
             'messagedialog_uninstall')
+        self.messagedialog_uninstall_error = builder.get_object(
+            'messagedialog_uninstall_error')
 
         #
         # All packages are already installed dialog

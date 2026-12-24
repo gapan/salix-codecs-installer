@@ -783,4 +783,40 @@
       <action-widget response="0">button_uninstall</action-widget>
     </action-widgets>
   </object>
+  <object class="GtkMessageDialog" id="messagedialog_uninstall_error">
+    <property name="can-focus">False</property>
+    <property name="border-width">5</property>
+    <property name="title" translatable="yes">Error</property>
+    <property name="resizable">False</property>
+    <property name="window-position">center-always</property>
+    <property name="icon-name">dialog-error</property>
+    <property name="type-hint">normal</property>
+    <property name="urgency-hint">True</property>
+    <property name="message-type">error</property>
+    <property name="buttons">ok</property>
+    <property name="text" translatable="yes">The codecs installer could not be removed from your system.</property>
+    <signal name="delete-event" handler="on_messagedialog_delete_event" swapped="no"/>
+    <signal name="response" handler="on_messagedialog_response" swapped="no"/>
+    <child internal-child="vbox">
+      <object class="GtkBox" id="dialog-vbox17">
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="orientation">vertical</property>
+        <property name="spacing">2</property>
+        <child internal-child="action_area">
+          <object class="GtkButtonBox" id="dialog-action_area17">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="layout-style">end</property>
+          </object>
+          <packing>
+            <property name="expand">False</property>
+            <property name="fill">False</property>
+            <property name="pack-type">end</property>
+            <property name="position">0</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+  </object>
 </interface>
