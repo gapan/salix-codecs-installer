@@ -617,12 +617,11 @@ class SalixCodecsInstaller:
                             urlgrabber.urlgrab(
                                 uri, filename=dest, progress_obj=meter)
                             if not self.md5sum_check(dest, md5sum):
-                                # FIXME
-                                # check if this actually works right
-                                # I'll need to make a temp repo with a bad pkg
-                                # md5sum
+                                # never install anything if a package is
+                                # corrupted
                                 GLib.idle_add(self.dialog_update.hide)
                                 GLib.idle_add(self.messagedialog_pkg_checksum.show)
+                                return
                         step += 1
             GLib.idle_add(self.progressbar_repo_total.set_fraction, 1)
             # install packages
