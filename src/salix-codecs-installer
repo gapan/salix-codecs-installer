@@ -78,6 +78,8 @@ installed=$( list_installed )
 # Make a list of all the packages that are going to be checked for
 # installation, including their dependencies and suggestions
 #
+clear
+dialog --infobox "$( gettext 'Reading package lists...' )" 0 0
 parse_pkgs() {
 	sed "s/^Package [^:]*:[ ]*//" | \
 		sed "s/[ ]*[<>=][<>=]*[ ]*[^ ,|]*//g" | \
