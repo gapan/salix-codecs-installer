@@ -57,6 +57,7 @@
                 <property name="hexpand">True</property>
                 <property name="vexpand">True</property>
                 <property name="text" translatable="yes">Total progress</property>
+                <property name="show-text">True</property>
               </object>
               <packing>
                 <property name="expand">False</property>
