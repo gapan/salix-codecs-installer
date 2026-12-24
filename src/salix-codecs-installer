@@ -64,7 +64,7 @@ installed=" $( echo $installed ) "
 #
 all_pkgs=" $CODEC_PKGS "
 for i in $CODEC_PKGS; do
-	output=$( LANG=C $SLAPTGET --show $i | \
+	output=$( LC_ALL=C $SLAPTGET --show $i | \
 		grep "Package Required:\|Package Suggests" | \
 		sed "s/Package Required:[ ]*//" | \
 		sed "s/Package Suggests:[ ]*//" | \
@@ -120,7 +120,7 @@ fi
 #
 final_list=()
 for i in $not_installed_pkgs; do
-	desc=$( LANG=C $SLAPTGET --show $i | \
+	desc=$( LC_ALL=C $SLAPTGET --show $i | \
 		grep -A1 "Package Description:" | \
 		sed "/Package Description:/d" | \
 		sed "s/^[ ]*\(.*\)[ ]*$/\1/" )

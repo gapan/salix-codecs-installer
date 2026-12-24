@@ -437,7 +437,7 @@ class SalixCodecsInstaller:
         return allrepos
 
     def pkg_deps_and_sugs(self, pkgname):
-        cmd = ['LANG=C /usr/sbin/slapt-get --show ' + pkgname +
+        cmd = ['LC_ALL=C /usr/sbin/slapt-get --show ' + pkgname +
                '|grep "^Package Required:\|^Package Suggests:"']
         process = subprocess.Popen(cmd, stdout=subprocess.PIPE, shell=True)
         output = process.communicate()[0].decode()
@@ -475,7 +475,7 @@ class SalixCodecsInstaller:
 
     def pkg_uris(self, pkglist):
         pkgstr = ' '.join(pkglist)
-        cmd = [ 'LANG=C /usr/sbin/slapt-get --print-uris -s -i ' + pkgstr ]
+        cmd = [ 'LC_ALL=C /usr/sbin/slapt-get --print-uris -s -i ' + pkgstr ]
         process = subprocess.Popen(cmd, stdout=subprocess.PIPE, shell=True)
         output = process.communicate()[0].decode().split('\n')
         if process.returncode != 0:
