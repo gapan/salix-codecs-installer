@@ -884,12 +884,16 @@ class SalixCodecsInstaller:
 
         # packages that should be installed, but slapt-get left out
         self.skipped_pkgs = []
-        self.create_dir(self.working_dir)
 
 
 if __name__ == "__main__":
     app = SalixCodecsInstaller()
     meter = DownloadMeter()
-    app.infowindow.show()
+    if os.geteuid() == 0:
+        app.create_dir(app.working_dir)
+        app.infowindow.show()
+    else:
+        # nothing works without root privileges
+        app.messagedialog_dir_error.show()
     Gtk.main()
 
