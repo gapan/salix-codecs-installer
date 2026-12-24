@@ -682,6 +682,22 @@
       </object>
     </child>
   </object>
+  <object class="GtkMessageDialog" id="messagedialog_required">
+    <property name="can-focus">False</property>
+    <property name="border-width">5</property>
+    <property name="title" translatable="yes">List of packages to install</property>
+    <property name="resizable">False</property>
+    <property name="modal">True</property>
+    <property name="window-position">center-always</property>
+    <property name="icon-name">salix-codecs-installer</property>
+    <property name="type-hint">normal</property>
+    <property name="transient-for">dialog_pkglist</property>
+    <property name="message-type">question</property>
+    <property name="buttons">yes-no</property>
+    <property name="text" translatable="yes">The following packages were not selected, but they are required by the selected ones and will be installed anyway. Do you want to continue?</property>
+    <signal name="delete-event" handler="on_messagedialog_required_delete_event" swapped="no"/>
+    <signal name="response" handler="on_messagedialog_required_response" swapped="no"/>
+  </object>
   <object class="GtkMessageDialog" id="messagedialog_sources_error">
     <property name="can-focus">False</property>
     <property name="border-width">5</property>

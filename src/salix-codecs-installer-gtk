@@ -671,8 +671,56 @@ class SalixCodecsInstaller:
             return local_md5 == md5sum
 
     def on_button_dlg_pkglist_exec_clicked(self, widget):
+        self.dialog_pkglist.set_sensitive(False)
         # the list shouldn't be accessed from another thread
-        self.install_pkgs([list(i) for i in self.liststore_pkglist])
+        self.check_required([list(i) for i in self.liststore_pkglist])
+
+    @threaded
+    def check_required(self, pkglist):
+        # spkg doesn't check dependencies, so find any packages that are
+        # required by the selected ones, but were not selected themselves
+        try:
+            selected = [i[2] for i in pkglist if i[0]]
+            missing = []
+            if len(selected) < len(pkglist):
+                uris = self.pkg_uris(selected)
+                required = self.pkg_detailed_list(uris)
+                if set(i[3] for i in required) != set(uris):
+                    raise PackageListError
+                missing = [i for i in required if i[0] not in selected]
+        except Exception as e:
+            if not isinstance(e, PackageListError):
+                traceback.print_exc()
+            GLib.idle_add(self.dialog_pkglist.hide)
+            GLib.idle_add(self.messagedialog_pkglist_error.show)
+            return
+        # only the selected packages, along with what they require
+        final_list = sorted(
+            [i for i in pkglist if i[0]] + [[True, False] + i for i in missing],
+            key=lambda i: i[2])
+        if missing:
+            GLib.idle_add(self.show_required, final_list,
+                          ' '.join(i[0] for i in missing))
+        else:
+            self.install_pkgs(final_list)
+
+    def show_required(self, final_list, names):
+        self.final_list = final_list
+        self.messagedialog_required.set_property('secondary-text', names)
+        self.messagedialog_required.show()
+
+    def on_messagedialog_required_response(self, widget, response):
+        self.messagedialog_required.hide()
+        if response == Gtk.ResponseType.YES:
+            self.install_pkgs(self.final_list)
+        else:
+            # go back to the list
+            self.dialog_pkglist.set_sensitive(True)
+
+    def on_messagedialog_required_delete_event(self, widget, event):
+        self.messagedialog_required.response(Gtk.ResponseType.NO)
+        # don't destroy the dialog, it may be needed again
+        return True
 
     @threaded
     def install_pkgs(self, pkglist):
@@ -890,6 +938,10 @@ class SalixCodecsInstaller:
         self.treeviewcolumn_pkgdesc = builder.get_object(
             'treeviewcolumn_pkgdesc')
         self.treeviewcolumn_pkgdesc.set_title(_('Description'))
+
+        # Packages that are required, but were not selected
+        self.messagedialog_required = builder.get_object(
+            'messagedialog_required')
 
         #
         # Remove package dialog
