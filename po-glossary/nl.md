@@ -4,6 +4,7 @@
 - Formal "u" / "uw".
 - Buttons: mostly imperative ("Annuleer", "Verwijder", "Sluit af"), but "Installeren" for Install and "Volgende" for Next.
 - Titles and progress labels: noun phrase or infinitive at the end ("Pakketten downloaden", "Patchlijst ontvangen...").
+- Questions in titles: infinitive at the end ("Multimediacodecs installeren?").
 - Instructions and descriptions: imperative ("Controleer ...", "Installeer ...").
 - "Please" is not translated.
 - Use normal Dutch words, without quotes around English loanwords; write compounds as one word.

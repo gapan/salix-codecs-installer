@@ -65,7 +65,7 @@ msgstr "Готово!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr "Темп на изтегляне:"
+msgstr "Скорост на изтегляне:"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
@@ -111,7 +111,7 @@ msgstr "Инсталирай мултимедийни кодеци"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Инсталирай мултимедийни кодеци?"
+msgstr "Инсталиране на мултимедийни кодеци?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"

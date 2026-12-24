@@ -21,7 +21,7 @@
 | checksum | somme | "lista delle somme" |
 | signature | firma | |
 | patch | patch | |
-| download (noun) | scaricamento | |
+| download (noun) | scaricamento | "Download rate" = "Velocità di scaricamento" |
 | install | installare | |
 | installer | installatore | |
 | remove | rimuovere | |

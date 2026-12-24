@@ -42,8 +42,8 @@ msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
-"Kodeku instalēšana sekmīgi pabeigta. Vai vēlaties instalācijas programmu "
-"dzēst no sistēmas?"
+"Kodeku instalēšana sekmīgi pabeigta. Vai vēlaties kodeku instalēšanas "
+"programmu dzēst no sistēmas?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
@@ -218,7 +218,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
-msgstr "Kopējais stāvoklis"
+msgstr "Kopējais progress"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"

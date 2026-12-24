@@ -15,7 +15,7 @@
 | package | csomag | |
 | repository | csomagtároló | "tároló" also used |
 | package source | csomagok forrása | |
-| package cache | helyi csomagtároló | |
+| package cache | csomaggyorsítótár | "helyi csomaggyorsítótár" for "local package cache"; not "csomagtároló" (= repository) |
 | checksum | ellenőrzőösszeg | |
 | signature | aláírás | |
 | patch | javítás | |

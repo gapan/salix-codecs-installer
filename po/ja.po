@@ -197,8 +197,8 @@ msgid ""
 "get/slapt-getrc."
 msgstr ""
 "いずれかのリポジトリに接続する際エラーが発生しました。 インターネット接続が正"
-"常に動作していること、/etc/slapt-get/slapt-getrc に指定されている正しいソース"
-"があることを確認してください。"
+"常に動作していること、/etc/slapt-get/slapt-getrc に正しいソースが指定されてい"
+"ることを確認してください。"
 
 #: src/salix-codecs-installer.ui:587
 msgid ""

@@ -85,8 +85,7 @@ msgid ""
 "Please, check your internet connection."
 msgstr ""
 "Paket checksum bilgileri kontrol edilirken hata oluştu. Bu muhtemelen hatalı "
-"bir indirmeden kaynaklanmaktadır. Lütfen internet bağlantınızı kontrol "
-"ediniz."
+"bir indirmeden kaynaklanmaktadır. Lütfen internet bağlantınızı kontrol edin."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
@@ -156,7 +155,7 @@ msgstr "Çık"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Paket listesi okunuyor..."
+msgstr "Paket listeleri okunuyor..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -219,7 +218,7 @@ msgid ""
 "allowed to."
 msgstr ""
 "Yüklenecek paketler bunlardır. Lütfen, ülkenizdeki mevcut yasaları göz "
-"önünde bulundurarak sadece izin verilen paketleri seçiniz."
+"önünde bulundurarak sadece izin verilen paketleri seçin."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"

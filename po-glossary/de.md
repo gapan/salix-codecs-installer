@@ -27,6 +27,7 @@
 | retrieve | empfangen | |
 | verify | verifizieren | |
 | update | aktualisieren | |
-| patented / restricted format | patentgeschützt | |
+| patented | patentgeschützt | |
+| restricted formats | Formate mit rechtlichen Einschränkungen | not "patentgeschützt" |
 | Next (button) | Weiter | |
 | Quit (button) | Beenden | |

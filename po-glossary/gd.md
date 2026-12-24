@@ -3,6 +3,7 @@
 ## Style
 - Address the user with singular "thu"; imperatives are singular (Stàlaich, Thoir sùil, Dèan cinnteach).
 - Buttons and the application name use the imperative (Stàlaich codec-ean ioma-mheadhanan).
+- Questions use "A bheil thu airson ...?", not an imperative.
 - Progress labels use a verbal noun: "A' ..." / "Ag ..." for messages ending in "...", a bare noun for headings (Stàladh pacaidean).
 - "Please" is not translated; use the plain imperative.
 - Sentence case. Use “ ” to quote button labels.

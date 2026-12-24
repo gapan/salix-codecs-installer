@@ -162,7 +162,7 @@ msgstr "Zakończ"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Czytanie listy pakietów..."
+msgstr "Czytanie list pakietów..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"

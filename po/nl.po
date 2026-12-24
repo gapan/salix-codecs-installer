@@ -111,7 +111,7 @@ msgstr "Installeer multimediacodecs"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Installeer multimediacodecs?"
+msgstr "Multimediacodecs installeren?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
@@ -120,8 +120,8 @@ msgstr "Pakketten installeren"
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
-"Het blijkt dat u niet de juiste rechten hebt om de repositorybestanden te "
-"schrijven."
+"Het lijkt erop dat u niet de juiste rechten hebt om de repositorybestanden "
+"te schrijven."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"

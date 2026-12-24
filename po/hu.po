@@ -36,7 +36,7 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
-"Kattintson a Tovább gombra a helyi csomagtároló frissítéséhez és a "
+"Kattintson a Tovább gombra a csomaggyorsítótár frissítéséhez és a "
 "telepítendő csomagok listájának lekéréséhez."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
@@ -226,7 +226,7 @@ msgstr "Teljes előrehaladás"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Helyi csomagtároló frissítése"
+msgstr "Helyi csomaggyorsítótár frissítése"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."

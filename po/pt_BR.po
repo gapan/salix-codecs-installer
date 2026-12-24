@@ -218,7 +218,7 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"Esses são os pacotes que estão prestes a serem instalados. Por favor, "
+"Esses são os pacotes que estão prestes a ser instalados. Por favor, "
 "verifique a legislação do seu país e selecione para instalar apenas os que "
 "lhe são permitidos."
 

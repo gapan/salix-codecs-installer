@@ -65,7 +65,7 @@ msgstr "Fatto!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr "Flusso di scaricamento:"
+msgstr "Velocità di scaricamento:"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
@@ -90,7 +90,7 @@ msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Errore nella verifica delle somme dei repository. Potresti star usando un "
+"Errore nella verifica delle somme del repository. Potresti star usando un "
 "repository compromesso. Per favore controlla le fonti dei pacchetti."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
@@ -117,7 +117,7 @@ msgstr "Installo i pacchetti"
 
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
-msgstr "Sembra che tu non abbia i permessi per scrivere i file dei repository."
+msgstr "Sembra che tu non abbia i permessi per scrivere i file del repository."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
@@ -173,7 +173,7 @@ msgstr "Recupero la firma delle somme..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr "Recupero la lista dei pacchetti..."
+msgstr "Recupero i dati dei pacchetti..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."

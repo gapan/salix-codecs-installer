@@ -22,6 +22,7 @@
 | install | орнату | |
 | remove | өшіру | |
 | error | қате | |
+| compromised (repository) | қауіпсіздігі бұзылған | |
 | free (codec) | еркін | freedom, not price |
 | proprietary | проприетарлы | |
 | Next | Келесі | button |

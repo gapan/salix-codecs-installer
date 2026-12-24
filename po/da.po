@@ -106,7 +106,7 @@ msgstr "Installér multimediecodecs"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Installér multimediecodecs?"
+msgstr "Skal multimediecodecs installeres?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
@@ -115,8 +115,8 @@ msgstr "Installerer pakker"
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
-"Det ser ud til at du ikke har rettigheder til at skrive til pakkearkiv-"
-"filerne."
+"Det ser ud til, at du ikke har rettigheder til at skrive til "
+"pakkearkivfilerne."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"

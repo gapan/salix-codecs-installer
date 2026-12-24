@@ -84,7 +84,7 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
-"Mearachd a' dearbhadh suim-dhearbhaidh na pacaid. 'S dòcha gur e droch "
+"Mearachd a' dearbhadh suim-dhearbhaidh na pacaid. 'S dòcha gur e droch-"
 "luchdadh a-nuas as coireach. Thoir sùil air a' cheangal agad ris an eadar-"
 "lìon."
 
@@ -113,7 +113,7 @@ msgstr "Stàlaich codec-ean ioma-mheadhanan"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Stàlaich codec-ean ioma-mheadhanan?"
+msgstr "A bheil thu airson codec-ean ioma-mheadhanan a stàladh?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"

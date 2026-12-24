@@ -108,7 +108,7 @@ msgstr ""
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
 msgid "Install multimedia codecs"
-msgstr "Εγκατάσταση κωδικοποιητών πολυμέσων"
+msgstr "Εγκατάσταση (απο)κωδικοποιητών πολυμέσων"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
@@ -121,8 +121,8 @@ msgstr "Εγκατάσταση πακέτων"
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
-"Φαίνεται πως δεν έχετε τα απαραίτητα δικαιώματα που απαιτούνται για την "
-"εγγραφή των αρχείων των αποθετηρίων."
+"Φαίνεται πως δεν έχετε τα απαραίτητα δικαιώματα για την εγγραφή των αρχείων "
+"των αποθετηρίων."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
@@ -158,7 +158,7 @@ msgstr "Έξοδος"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Ανάγνωση λίστας πακέτων..."
+msgstr "Ανάγνωση λιστών πακέτων..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"

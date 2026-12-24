@@ -64,7 +64,7 @@ msgstr "Terminé !"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr "Taux de téléchargement :"
+msgstr "Vitesse de téléchargement :"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"

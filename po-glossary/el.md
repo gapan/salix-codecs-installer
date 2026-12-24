@@ -14,7 +14,7 @@
 ## Terms
 | English | Translation | Notes |
 |---|---|---|
-| codec | (απο)κωδικοποιητής | Also plain "κωδικοποιητής" (menu name, "free codecs") |
+| codec | (απο)κωδικοποιητής | Also plain "κωδικοποιητής" ("free codecs") |
 | multimedia codecs | (απο)κωδικοποιητές πολυμέσων | |
 | package | πακέτο | |
 | repository | αποθετήριο | |

@@ -85,7 +85,7 @@ msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Репозиторийдің бақылау сомасын тексеру қатесі. Сіз беделі түскен "
+"Репозиторийдің бақылау сомасын тексеру қатесі. Сіз қауіпсіздігі бұзылған "
 "репозиторийді пайдаланып отырған болуыңыз мүмкін. Дестелер көздерін "
 "тексеріңіз."
 

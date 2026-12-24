@@ -212,7 +212,7 @@ msgid ""
 "allowed to."
 msgstr ""
 "Dessa är de paket som är på väg att installeras. Kontrollera ditt lands "
-"lagstiftning och välj att endast installera de som du har tillåtelse till."
+"lagstiftning och välj att endast installera dem som du har tillåtelse till."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -220,7 +220,7 @@ msgstr "Totalt förlopp"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Uppdaterar lokala paketcachen"
+msgstr "Uppdaterar den lokala paketcachen"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."

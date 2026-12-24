@@ -17,7 +17,7 @@
 | package | balíček | |
 | repository | repozitář | |
 | package source | zdroj balíčků | |
-| package cache | balíčkovací paměť | "lokální balíčkovací paměť" |
+| package cache | mezipaměť balíčků | "lokální mezipaměť balíčků" |
 | checksum | kontrolní součet | |
 | compromised | kompromitovaný | |
 | signature | podpis | |

@@ -45,7 +45,7 @@ msgid ""
 "codecs installer from your system?"
 msgstr ""
 "Die Installation der Codecs wurde erfolgreich beendet. Möchten Sie nun das "
-"Installationsprogramm von Ihrem System entfernen?"
+"Codec-Installationsprogramm von Ihrem System entfernen?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
@@ -102,7 +102,7 @@ msgstr "Installieren"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr "Installiere Codecs für patentgeschützte Formate"
+msgstr "Installiere Codecs für Formate mit rechtlichen Einschränkungen"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1

@@ -35,7 +35,7 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
-"Klepněte na „Další“ pro aktualizaci balíčkovací paměti a získání seznamu "
+"Klepněte na „Další“ pro aktualizaci mezipaměti balíčků a získání seznamu "
 "balíčků, které se budou instalovat."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
@@ -43,8 +43,8 @@ msgid ""
 "Codecs installation was successfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
-"Instalace kodeků byla úspěšná. Přejete si odstranit instalátor kodeků z "
-"vašeho systému?"
+"Instalace kodeků byla úspěšná. Přejete si odstranit instalátor kodeků ze "
+"svého systému?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
@@ -143,8 +143,8 @@ msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
-"Prosím prozkoumejte legislativu vaší země a pouze v případě, že kodeky "
-"můžete legálně nainstalovat, je vyberte a nainstalujte."
+"Prosím prozkoumejte legislativu své země a pouze v případě, že kodeky můžete "
+"legálně nainstalovat, je vyberte a nainstalujte."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
@@ -185,8 +185,8 @@ msgid ""
 "default in Salix."
 msgstr ""
 "Některé multimediální kodeky jsou zatíženy patenty a v některých zemích je "
-"jejich distribuce problematická. Proto v Salixu defaultně neexistuje podpora "
-"pro všechny kodeky."
+"jejich distribuce problematická. Proto Salix ve výchozím nastavení "
+"neobsahuje podporu všech kodeků."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -214,7 +214,7 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"Tyto balíčky se budou instalovat. Prosím ověřte legislativu vaší země a "
+"Tyto balíčky se budou instalovat. Prosím ověřte legislativu své země a "
 "vyberte k instalaci jen ty, které nainstalovat smíte."
 
 #: src/salix-codecs-installer.ui:59
@@ -223,7 +223,7 @@ msgstr "Celkový průběh"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Aktualizace lokální balíčkovací paměti"
+msgstr "Aktualizace lokální mezipaměti balíčků"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."

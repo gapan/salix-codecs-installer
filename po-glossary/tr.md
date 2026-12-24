@@ -1,7 +1,7 @@
 # Turkish (tr)
 
 ## Style
-- Formal second person plural: "kontrol edin", "ister misiniz?"; "Lütfen" for "please". Some older strings use "-iniz" imperatives ("seçiniz", "ediniz").
+- Formal second person plural: "kontrol edin", "ister misiniz?"; "Lütfen" for "please". Use the "-in" imperative ("seçin", "edin"), not "-iniz".
 - Buttons are short singular imperatives: "Yükle", "Kaldır", "Vazgeç", "Çık". "Next" is "İleri"; quote it unadorned with a suffix: "İleri'ye tıklayın".
 - Progress labels use "-iyor" forms: "Paket bilgisi alınıyor...", "... güncelleniyor".
 - Errors: "... -ken hata oluştu." followed by a "Lütfen ..." sentence.

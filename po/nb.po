@@ -86,8 +86,8 @@ msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Feil under verifisering av pakkebrønnens sjekksum. Du kan være i ferd med å "
-"bruke en kompromittert pakkebrønn. Sjekk pakkekildene dine."
+"Feil under verifisering av pakkebrønnens sjekksum. Det kan hende du bruker "
+"en kompromittert pakkebrønn. Sjekk pakkekildene dine."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
