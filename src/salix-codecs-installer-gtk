@@ -517,14 +517,12 @@ class SalixCodecsInstaller:
         working_dir = self.working_dir
         with open(working_dir + '/package_data', encoding='utf-8') as f:
             package_data = f.readlines()
-        uri_list = []
-        for i in uris:
-            pkgname = i.rpartition('/')[2]
-            uri_list.append([pkgname, i])
+        remaining_uris = set(uris)
         pkgfilename = ''
         pkgname = ''
         pkgver = ''
         pkgname_match = False
+        mirror = ''
         location = ''
         location_found = False
         md5sum = ''
@@ -554,20 +552,26 @@ class SalixCodecsInstaller:
                 # don't mix up data from different packages
                 pkgname = ''
                 pkgname_match = False
+                mirror = ''
                 location_found = False
                 md5sum_found = False
                 description_found = False
-                for i in uri_list:
-                    if pkgfilename == i[0]:
-                        pkgname = pkgfilename.rpartition(
-                            '-')[0].rpartition('-')[0].rpartition('-')[0]
-                        pkgver = pkgfilename.partition(
-                            pkgname)[2].lstrip('-').rpartition('.')[0]
-                        uri = i[1]
-                        pkgname_match = True
+            elif line_str.startswith('PACKAGE MIRROR'):
+                mirror = line_str.partition('PACKAGE MIRROR:')[2].strip()
             elif line_str.startswith('PACKAGE LOCATION'):
                 location = line_str.partition('PACKAGE LOCATION:')[2].strip()
                 location_found = True
+                # The same package file may be available in more than one
+                # repository, so the filename is not enough. This is how
+                # slapt-get creates the uri.
+                uri = mirror + location.lstrip('./') + '/' + pkgfilename
+                if uri in remaining_uris:
+                    remaining_uris.remove(uri)
+                    pkgname = pkgfilename.rpartition(
+                        '-')[0].rpartition('-')[0].rpartition('-')[0]
+                    pkgver = pkgfilename.partition(
+                        pkgname)[2].lstrip('-').rpartition('.')[0]
+                    pkgname_match = True
             elif line_str.startswith('PACKAGE MD5SUM'):
                 md5sum = line_str.partition('PACKAGE MD5SUM:')[2].strip()
                 md5sum_found = True
@@ -606,8 +610,7 @@ class SalixCodecsInstaller:
                 uris = []
             to_be_installed = self.pkg_detailed_list(uris)
             # every package should have been found in package_data
-            found = set(i[2] for i in to_be_installed)
-            if found != set(i.rpartition('/')[2] for i in uris):
+            if set(i[3] for i in to_be_installed) != set(uris):
                 raise PackageListError
             # slapt-get skips packages with dependencies that can't be
             # satisfied, without returning an error
