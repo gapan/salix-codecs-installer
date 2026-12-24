@@ -24,7 +24,10 @@ from textconfig import TextConfig
 # Internationalization
 import locale
 import gettext
-locale.setlocale(locale.LC_ALL, '')
+try:
+    locale.setlocale(locale.LC_ALL, '')
+except locale.Error:
+    locale.setlocale(locale.LC_ALL, 'C')
 locale.bindtextdomain("salix-codecs-installer", "/usr/share/locale")
 gettext.bindtextdomain("salix-codecs-installer", "/usr/share/locale")
 gettext.textdomain("salix-codecs-installer")
