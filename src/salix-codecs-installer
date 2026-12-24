@@ -117,13 +117,13 @@ fi
 #
 # Create a list of packages to be installed
 #
-final_list=""
+final_list=()
 for i in $not_installed_pkgs; do
 	desc=$( LANG=C $SLAPTGET --show $i | \
 		grep -A1 "Package Description:" | \
 		sed "/Package Description:/d" | \
 		sed "s/^[ ]*\(.*\)[ ]*$/\1/" )
-	final_list="$final_list \"$i\" \"$desc\" on "
+	final_list+=("$i" "$desc" on)
 done
 
 #
@@ -132,10 +132,10 @@ done
 #
 MSG=$( gettext "These are the packages that are about to be installed. Please check your country's legislation and select to install only the ones that you are allowed to." )
 TITLE=$( gettext "List of packages to install" )
-answer="$( eval dialog --stdout \
-	--title \"$TITLE\" \
-	--checklist \"$MSG\" \
-	0 0 15 "$final_list" )"
+answer="$( dialog --stdout \
+	--title "$TITLE" \
+	--checklist "$MSG" \
+	0 0 15 "${final_list[@]}" )"
 retval=$?
 clear
 # if cancel is pressed, exit
