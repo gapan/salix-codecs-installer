@@ -5,25 +5,25 @@
 - Buttons and titles use nouns ("Instalare", "Eliminare"); progress labels too ("Descărcare pachete").
   "Reading package lists..." is the exception: "Se citesc listele de pachete...".
 - The .desktop comment uses the imperative/present form "Instalează ..."; its name uses the noun.
-- Questions address the user: "Doriţi să ...?", "Instalaţi ...?".
+- Questions address the user: "Doriți să ...?", "Instalați ...?".
 - Error messages: "A apărut o eroare la ..." or "Eroare la ...".
-- Diacritics: mostly cedilla forms (ş, ţ); a few older strings use comma forms (ș, ț).
+- Diacritics: comma-below letters (ș, ț), never the cedilla forms.
 - "Next" is "Următor"; quote it the same way in "Click Next ...".
 
 ## Terms
 | English | Translation | Notes |
 |---|---|---|
-| codec | codec, pl. codecuri | one string has "codec-uri" |
+| codec | codec, pl. codecuri | |
 | package | pachet, pl. pachete | |
-| repository | arhivă, pl. arhive | |
-| package sources | sursele pachetului / pachetelor | |
-| package cache | cache pachet local | "local package cache" |
-| checksum | sumă-de-verificare | progress labels keep "checksum" |
+| repository | depozit, pl. depozite | not "arhivă" |
+| package sources | sursele de pachete | |
+| package cache | cache de pachete | "local package cache": "cache local de pachete" |
+| checksum | sumă de verificare | |
 | signature | semnătură | |
-| patch | corecţie | "patch list": "listă corecţii" |
+| patch | corecție | "patch list": "listă corecții" |
 | download | descărcare | "Download rate": "Viteză descărcare" |
 | install | instalare (button, title) | verb: "a instala" |
 | remove | eliminare (button) | verb: "a elimina" |
 | cancel | anulare | |
-| quit | ieşire | |
+| quit | ieșire | |
 | free (codecs) | libere | free as in freedom |

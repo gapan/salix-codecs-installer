@@ -7,6 +7,7 @@
 - Questions to the user: "Přejete si ...?".
 - Sentence case. Final "...", "?", "!", ":" and full stops follow the source.
 - Keep Salix, ChangeLog.txt, DVD, OK and file paths unchanged.
+- Quote button names with „…“ ("Klepněte na „Další“").
 
 ## Terms
 | English | Translation | Notes |
@@ -18,6 +19,7 @@
 | package source | zdroj balíčků | |
 | package cache | balíčkovací paměť | "lokální balíčkovací paměť" |
 | checksum | kontrolní součet | |
+| compromised | kompromitovaný | |
 | signature | podpis | |
 | patch | oprava | "seznam oprav" |
 | download | stahování / stáhnout | |

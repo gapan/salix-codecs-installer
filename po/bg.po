@@ -34,7 +34,7 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
-"Натиснете Напред за да обновите кеша на пакетите и да получите списъка с "
+"Натиснете Напред, за да обновите кеша на пакетите и да получите списъка с "
 "пакетите за инсталиране."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
@@ -89,8 +89,8 @@ msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Грешка при проверката на контролната сума на хранилището. Вероятно "
-"използвате компроментирано хранилище. Моля, проверете вашите източници."
+"Грешка при проверката на контролната сума на хранилището. Възможно е да "
+"използвате компрометирано хранилище. Моля, проверете вашите източници."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -99,7 +99,9 @@ msgstr "Инсталирай"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr "Инсталирай кодеци за за възпроизвеждане на формати с ограничен достъп"
+msgstr ""
+"Инсталирай кодеците, необходими за възпроизвеждане на формати с правни "
+"ограничения"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -143,8 +145,8 @@ msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
-"Моля, съобразете се с законите във вашата държава и инсталирайте кодеците, "
-"само, ако законите го позволяват."
+"Моля, проверете законите във вашата държава и изберете да инсталирате "
+"кодеците само ако законът ви позволява това."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
@@ -152,7 +154,7 @@ msgstr "Изход"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Четене на списъка с пакети..."
+msgstr "Четене на списъците с пакети..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -168,7 +170,7 @@ msgstr "Извличане на списък с контролни суми..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
-msgstr "Извличане на подписите на контролните суми..."
+msgstr "Извличане на подписа на контролните суми..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
@@ -184,8 +186,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
-"Някои мултимедийни кодеци за защитени от патенти в определени държави. "
-"Затова, поддръжка за всички кодеци не е включена по подразбиране в Salix."
+"Някои мултимедийни кодеци са защитени от патенти и създават проблеми при "
+"разпространението им в определени държави. Затова поддръжка за всички кодеци "
+"не е включена по подразбиране в Salix."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -202,9 +205,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
-"Възникна грешка при инсталацията на един от пакетите. Проверете вашето "
-"дисково пространство и дали диска е монтиран с право на запис, и опитайте "
-"отново."
+"Възникна грешка при инсталацията на един от пакетите. Моля, уверете се, че "
+"има достатъчно свободно място на твърдия диск и че той е монтиран с право на "
+"запис, и опитайте отново."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -212,8 +215,8 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"Това са пакетите за инсталиране. Моля, съобразете се с законите във вашата "
-"държава и инсталирайте само тези, които са позволени от тях."
+"Това са пакетите за инсталиране. Моля, проверете законите във вашата държава "
+"и изберете да инсталирате само тези, които имате право да инсталирате."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -225,7 +228,7 @@ msgstr "Актуализиране на локалната кеш памет н�
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr "Проверка на подписите на контролните суми..."
+msgstr "Проверка на подписа на контролните суми..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"

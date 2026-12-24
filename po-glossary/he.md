@@ -16,7 +16,7 @@
 | package | חבילה | |
 | repository | מאגר | |
 | package source | מקור חבילות | |
-| package cache | מטמון חבילות | older string: "מטמון חבילה מקומי" |
+| package cache | מטמון חבילות | |
 | checksum | סכום ביקורת | |
 | signature | חתימה | |
 | patch | טלאי | |

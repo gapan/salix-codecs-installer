@@ -8,6 +8,7 @@
 - Questions start with "Voleu ...?" when the source asks whether to do something.
 - Failure messages: "Error en + infinitive", "S'ha produït un error ..." or "Hi ha hagut un error ...".
 - Sentence case. Quoted button names are written without quotation marks (Feu clic a Següent).
+- "Free" (codecs) is "lliure", never "gratuït".
 - Kept unchanged: Salix, ChangeLog.txt, DVD, /etc/slapt-get/slapt-getrc.
 
 ## Terms
@@ -17,11 +18,11 @@
 | package | paquet | |
 | repository | repositori | |
 | package source | font de paquets | |
-| package cache | memòria cau de paquets | also "cau de paquets" once |
+| package cache | memòria cau de paquets | |
 | checksum | suma de verificació | |
 | signature | signatura | |
 | patch | pedaç | |
-| download | baixada / baixar | also "descàrrega" once |
+| download | baixada / baixar | |
 | install | instal·lar | button "Instal·la" |
 | remove | eliminar | button "Elimina" |
 | installation | instal·lació | |

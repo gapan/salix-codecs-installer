@@ -14,14 +14,14 @@
 ## Terms
 | English | Translation | Notes |
 |---|---|---|
-| codec | codificador | |
-| free codecs | codecs livres | the one place "codec" is kept |
+| codec | codec | masculine: "o codec", "os codecs"; not "codificador" (a codec is not only an encoder) |
+| free codecs | codecs livres | free as in freedom |
 | multimedia | multimédia | |
 | package | pacote | |
 | repository | repositório | |
-| package source | fonte de pacotes | existing strings say just "fontes" |
+| package source | fonte de pacotes | "fontes" alone once "package sources" is clear from context |
 | package cache | cache de pacotes | feminine: "a cache" |
-| checksum | checksum | |
+| checksum | checksum | "lista de checksums", "assinatura do checksum" |
 | signature | assinatura | |
 | patch | correção | "patch list" = "lista de correções" |
 | download | receber / obter | "receber pacotes", "Taxa de receção"; "obter" for "retrieve" |
@@ -29,3 +29,6 @@
 | installer | instalador | |
 | remove | remover | |
 | file | ficheiro | |
+| restricted formats | formatos restritos | |
+| compromised | comprometido | |
+| write permissions | permissões de escrita | |

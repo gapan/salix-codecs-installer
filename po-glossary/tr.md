@@ -24,5 +24,5 @@
 | remove | kaldırmak; "Kaldır" | |
 | free (codecs) | özgür | Freedom, not price |
 | proprietary | sahipli | |
-| format | biçim | Older desktop comment uses "format" |
+| format | biçim | |
 | by default | öntanımlı olarak | |

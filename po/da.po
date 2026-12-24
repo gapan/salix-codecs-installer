@@ -79,7 +79,7 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
-"Fejl under verificering af pakketjeksuum. Dette er sikkert på grund af en "
+"Fejl under verificering af pakketjeksum. Dette er sikkert på grund af en "
 "dårlig nedhentning. Kontrollér venligst din internetforbindelse."
 
 #: src/salix-codecs-installer.ui:623
@@ -97,8 +97,7 @@ msgstr "Installér"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr ""
-"Det er nødvendigt at installere codecs for at afspille lukkede formater"
+msgstr "Installér codecs, der kræves for at afspille begrænsede formater"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1

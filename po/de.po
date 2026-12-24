@@ -36,7 +36,7 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
-"Klicken Sie auf Weiter um den Paket-Cache zu aktualisieren und eine Liste "
+"Klicken Sie auf Weiter, um den Paket-Cache zu aktualisieren und eine Liste "
 "der Pakete zu empfangen, die installiert werden sollen."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
@@ -44,7 +44,7 @@ msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
-"Installation der Codecs wurde erfolgreich beendet. Möchten Sie nun das "
+"Die Installation der Codecs wurde erfolgreich beendet. Möchten Sie nun das "
 "Installationsprogramm von Ihrem System entfernen?"
 
 #: src/salix-codecs-installer.ui:659
@@ -84,7 +84,7 @@ msgid ""
 "Please, check your internet connection."
 msgstr ""
 "Fehler beim Verifizieren der Paketprüfsumme. Das liegt wahrscheinlich an "
-"einem fehlerhaften Download. Bitte überprüfen Sie Ihre Internetverbindung!"
+"einem fehlerhaften Download. Bitte überprüfen Sie Ihre Internetverbindung."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
@@ -92,8 +92,8 @@ msgid ""
 "repository. Please, check your package sources."
 msgstr ""
 "Fehler beim Verifizieren der Repository-Prüfsumme. Sie könnten ein "
-"kompromittiertes Repository verwenden. Bitte überprüfen Sie ihre "
-"Paketquellen!"
+"kompromittiertes Repository verwenden. Bitte überprüfen Sie Ihre "
+"Paketquellen."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -111,7 +111,7 @@ msgstr "Installiere Multimedia-Codecs"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Multimedia Codec installieren?"
+msgstr "Multimedia-Codecs installieren?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
@@ -161,7 +161,7 @@ msgstr "Lese Paketlisten..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
-msgstr "entfernen"
+msgstr "Entfernen"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
@@ -199,7 +199,7 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
-"Beim Verbinden zu einem der Repositorys trat ein Fehler auf. Stellen Sie "
+"Beim Verbinden mit einem der Repositorys trat ein Fehler auf. Stellen Sie "
 "sicher, dass Sie eine funktionierende Internetverbindung haben und dass die "
 "richtigen Paketquellen in /etc/slapt-get/slapt-getrc eingetragen sind."
 
@@ -211,7 +211,7 @@ msgid ""
 msgstr ""
 "Beim Installieren eines Pakets ist ein Fehler aufgetreten. Bitte stellen Sie "
 "sicher, dass genügend freier Speicher auf Ihrer Festplatte verfügbar ist und "
-"dass sie mit Schreibrechten gemounted ist. Versuchen Sie es dann erneut."
+"dass sie mit Schreibrechten eingehängt ist. Versuchen Sie es dann erneut."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -219,12 +219,12 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"Diese Pakete sollen installiert werden. Bitte überprüfen sie die rechtliche "
+"Diese Pakete sollen installiert werden. Bitte überprüfen Sie die rechtliche "
 "Lage in Ihrem Land und wählen Sie nur diejenigen aus, die erlaubt sind."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
-msgstr "Fortschritt"
+msgstr "Gesamtfortschritt"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"

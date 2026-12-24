@@ -23,7 +23,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr "Ya están instalados todos los paquetes de codecs"
+msgstr "Ya están instalados todos los paquetes de códecs."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
@@ -43,8 +43,8 @@ msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
-"La instalación de codecs se completó correctamente.  ¿Quiere eliminar el "
-"instalador de los codecs de su sistema?"
+"La instalación de códecs se completó correctamente. ¿Quiere eliminar el "
+"instalador de los códecs de su sistema?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
@@ -60,7 +60,7 @@ msgstr "Descripción"
 
 #: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
 msgid "Done!"
-msgstr "Hecho!"
+msgstr "¡Hecho!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
@@ -90,8 +90,8 @@ msgid ""
 "repository. Please, check your package sources."
 msgstr ""
 "Error al verificar la suma de comprobación del repositorio. Podría estar "
-"usando un repositorio comprometido. Por favor, verifique las fuentes de su "
-"paquete."
+"usando un repositorio comprometido. Por favor, verifique sus fuentes de "
+"paquetes."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -100,16 +100,16 @@ msgstr "Instalar"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr "Instalar codecs necesarios para ejecutar formatos restringidos"
+msgstr "Instalar los códecs necesarios para reproducir formatos restringidos"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
 msgid "Install multimedia codecs"
-msgstr "Instalar codecs multimedia"
+msgstr "Instalar códecs multimedia"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "¿Instalar codecs multimedia?"
+msgstr "¿Instalar códecs multimedia?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
@@ -139,14 +139,14 @@ msgstr "Nada que instalar"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr "ACEPTAR"
+msgstr "Aceptar"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
-"Por favor, revise la legislación en su país y seleccione instalar los codecs "
+"Por favor, revise la legislación en su país y seleccione instalar los códecs "
 "sólo si es legal que lo haga."
 
 #: src/salix-codecs-installer.ui:745
@@ -163,7 +163,7 @@ msgstr "Eliminar"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr "Recuperando ChageLog.txt..."
+msgstr "Recuperando ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
@@ -175,11 +175,11 @@ msgstr "Recuperando firma de sumas de comprobación..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr "Recuperando datos del paquete..."
+msgstr "Recuperando datos de paquetes..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
-msgstr "Recuperando listas de parches..."
+msgstr "Recuperando lista de parches..."
 
 #: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
 msgid ""
@@ -187,9 +187,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
-"Algunos codecs multimedia están patentados y plantean problemas de "
-"distribución en algunos países. Por ello, no se incluye por defecto soporte "
-"para todos los codecs."
+"Algunos códecs multimedia están patentados y plantean problemas de "
+"distribución en algunos países. Por ello, no se incluye por defecto en Salix "
+"soporte para todos los códecs."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -197,8 +197,8 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
-"Ocurrió un error al conectar con uno de los repositorios. Asegúrese que "
-"tiene una conexión de Internet funcionando y las fuentes correctas "
+"Ocurrió un error al conectar con uno de los repositorios. Asegúrese de que "
+"tiene una conexión a Internet que funciona y las fuentes correctas "
 "especificadas en /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
@@ -207,9 +207,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
-"Ocurrió un error al instalar uno de los paquetes. Por favor, asegúrese que "
-"hay suficiente espacio disponible en su disco duro, que está montado con "
-"permiso de escritura e inténtelo nuevamente."
+"Ocurrió un error al instalar uno de los paquetes. Por favor, asegúrese de "
+"que hay suficiente espacio disponible en su disco duro y de que está montado "
+"con permiso de escritura, e inténtelo nuevamente."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -226,7 +226,7 @@ msgstr "Progreso total"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Actualizando caché local del paquete"
+msgstr "Actualizando caché local de paquetes"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."

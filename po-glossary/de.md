@@ -3,10 +3,10 @@
 ## Style
 - Formal address (Sie, Ihr, capitalised); "Bitte" for "please".
 - Buttons: infinitive ("Abbrechen", "Installieren", "Beenden").
-- Titles and .desktop strings: mostly imperative singular ("Installiere Codecs"); some titles use the infinitive ("Multimedia Codec installieren?").
+- Titles and .desktop strings: .desktop uses the imperative singular ("Installiere Codecs"); dialog questions use the infinitive ("Multimedia-Codecs installieren?").
 - Progress messages: first person without "ich" ("Lade ...", "Empfange ...", "Lese ...", "Verifiziere ...").
 - Error messages: full sentences, "Fehler beim ..." or "... ist ein Fehler aufgetreten".
-- Instructions to the user often end with "!" where the source has a full stop.
+- Final punctuation follows the source (full stop, not "!").
 - Compounds are hyphenated when a part is foreign ("Codec-Pakete", "Paket-Cache").
 - Button names quoted in running text are written without quotation marks.
 

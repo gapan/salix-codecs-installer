@@ -16,7 +16,7 @@
 | package | пакунок | plural пакунки |
 | repository | сховище | |
 | package source | джерело пакунків | |
-| package cache | кеш пакунків | |
+| package cache | кеш пакунків | "local package cache": локальний кеш пакунків |
 | checksum | контрольна сума | |
 | signature | підпис | |
 | patch | поправка | "patch list": список поправок |

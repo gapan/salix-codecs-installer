@@ -24,7 +24,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr "Tha na pacaidean còdaichean stàlaicte mar thà"
+msgstr "Tha na pacaidean codec uile stàlaichte mar-thà."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
@@ -66,7 +66,7 @@ msgstr "Dèante!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr "Ìre luchdadh a-nuas"
+msgstr "Ìre luchdaidh a-nuas:"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
@@ -126,7 +126,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
-msgstr "Liosta na pacaidean a stàladh"
+msgstr "Liosta nam pacaidean ri stàladh"
 
 #: src/salix-codecs-installer-gtk:842
 msgid "Name"
@@ -138,7 +138,7 @@ msgstr "Air adhart"
 
 #: src/salix-codecs-installer.ui:494 src/salix-codecs-installer:111
 msgid "Nothing to install"
-msgstr "Neoni a stàladh"
+msgstr "Chan eil dad ri stàladh"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
@@ -166,7 +166,7 @@ msgstr "Thoir air falbh"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr "Faighinn air ais ChangeLog.txt..."
+msgstr "A' faighinn air ais ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
@@ -237,7 +237,7 @@ msgstr "A' dearbhadh soidhneadh na suime-dearbhaidh..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"
-msgstr "Tionndaidh"
+msgstr "Tionndadh"
 
 #: src/salix-codecs-installer-gtk:796 src/salix-codecs-installer:26
 msgid ""

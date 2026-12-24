@@ -44,8 +44,8 @@ msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
-"コデックのインストールが終了しました。コデック・インストーラーをシステムから"
-"アンインストールしますか。"
+"コーデックのインストールが正常に終了しました。 コーデックインストーラーをシス"
+"テムから削除しますか？"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
@@ -91,8 +91,8 @@ msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"リポジトリのチェックサム検証中にエラーが発生しました。 壊れたリポジトリを使用"
-"している可能性があります。 あなたのパッケージソースを確認してください。"
+"リポジトリのチェックサム検証中にエラーが発生しました。 改ざんされたリポジトリ"
+"を使用している可能性があります。 あなたのパッケージソースを確認してください。"
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -122,7 +122,7 @@ msgstr "リポジトリファイルを書き込む権限がないようです。
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
-msgstr "インストールパッケージのリスト"
+msgstr "インストールするパッケージのリスト"
 
 #: src/salix-codecs-installer-gtk:842
 msgid "Name"
@@ -186,9 +186,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
-"いくつかのマルチメディアコーデックは、特定の国では特許の妨げになり、配信に問"
-"題があります。 したがって、すべてのコーデックサポートはSalixではデフォルトで"
-"含まれていません。"
+"いくつかのマルチメディアコーデックは、特許による制約があり、特定の国では配布"
+"に問題があります。 したがって、Salixではすべてのコーデックのサポートがデフォ"
+"ルトで含まれているわけではありません。"
 
 #: src/salix-codecs-installer.ui:695
 msgid ""

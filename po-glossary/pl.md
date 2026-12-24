@@ -11,7 +11,7 @@
 | English | Translation | Notes |
 |---|---|---|
 | codec | kodek | |
-| package | pakiet | "paczka" appears once |
+| package | pakiet | |
 | repository | repozytorium | |
 | package source | źródło oprogramowania | |
 | package cache | pamięć podręczna pakietów | |

@@ -32,7 +32,9 @@ msgstr "Annuler"
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
-msgstr "Désirez‑vous installer ces codecs multimédias supplémentaires ?"
+msgstr ""
+"Cliquez sur Suivant pour mettre à jour le cache de paquets et obtenir la "
+"liste des paquets qui vont être installés."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
@@ -57,7 +59,7 @@ msgstr "Description"
 
 #: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
 msgid "Done!"
-msgstr "Terminé!"
+msgstr "Terminé !"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
@@ -65,7 +67,7 @@ msgstr "Taux de téléchargement :"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
-msgstr "Téléchargements des paquets"
+msgstr "Téléchargement des paquets"
 
 #: src/salix-codecs-installer.ui:458 src/salix-codecs-installer.ui:543
 #: src/salix-codecs-installer.ui:579 src/salix-codecs-installer.ui:615
@@ -78,9 +80,9 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
-"Une erreur est survenue lors de la vérification d'une somme de contrôle. "
-"C'est probablement dû à une erreur de téléchargement. Veuillez vérifier "
-"votre connexion Internet."
+"Une erreur est survenue lors de la vérification de la somme de contrôle d'un "
+"paquet. C'est probablement dû à une erreur de téléchargement. Veuillez "
+"vérifier votre connexion Internet."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
@@ -98,7 +100,7 @@ msgstr "Installer"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr "Installation de codecs requise pour voir les formats sous licences"
+msgstr "Installer les codecs nécessaires à la lecture des formats restreints"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -107,7 +109,7 @@ msgstr "Installation des codecs multimédias"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Installer les codecs multimédia?"
+msgstr "Installer les codecs multimédias ?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
@@ -144,8 +146,7 @@ msgid ""
 "codecs only if it is legal for you to do so."
 msgstr ""
 "Nous vous invitons à vérifier la législation de votre pays et à procéder à "
-"l'installation de ces codecs supplémentaires uniquement si la légalité vous "
-"le permet (en France, ça ne pose pas de problème)."
+"l'installation de ces codecs uniquement si la loi vous le permet."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
@@ -153,7 +154,7 @@ msgstr "Quitter"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Lecture de la liste des paquets…"
+msgstr "Lecture des listes de paquets…"
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -186,8 +187,8 @@ msgid ""
 "default in Salix."
 msgstr ""
 "Certains codecs multimédias sont couverts par des brevets et ne peuvent pas "
-"être distribués librement dans certains pays. C'est pourquoi, la prise en "
-"charge automatique de tous les codecs n'est pas inclue dans Salix par défaut."
+"être distribués librement dans certains pays. C'est pourquoi la prise en "
+"charge de tous les codecs n'est pas incluse par défaut dans Salix."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -206,8 +207,8 @@ msgid ""
 "write permissions and try again."
 msgstr ""
 "Il y a eu une erreur lors de l'installation d'un des paquets. Veuillez "
-"vérifier qu'il y a assez d'espace disque disponible sur votre disque, qu'il "
-"est monté avec les droits d'écriture et essayez à nouveau."
+"vérifier qu'il y a assez d'espace disponible sur votre disque dur et qu'il "
+"est monté avec les droits d'écriture, puis réessayer."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -216,8 +217,8 @@ msgid ""
 "allowed to."
 msgstr ""
 "Ce sont les paquets qui sont sur le point d'être installés. Veuillez "
-"vérifier la législation de votre pays (ok en France) et ne sélectionner que "
-"ceux qui sont autorisés."
+"vérifier la législation de votre pays et ne sélectionner que ceux qui sont "
+"autorisés."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -241,6 +242,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
-"Il vous sera possible de lire tous les fichiers compressés avec des codecs "
-"libres, mais vous ne pourrez pas lire de DVDs commerciaux ni utiliser "
-"certains formats propriétaires sans ces codecs propriétaires."
+"Il vous sera possible de lire les fichiers encodés avec des codecs libres, "
+"mais vous ne pourrez pas lire de DVD commerciaux ni utiliser certains "
+"formats propriétaires sans ces codecs."

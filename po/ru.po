@@ -25,7 +25,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr "Все пакеты кодеков уже установлены"
+msgstr "Все пакеты кодеков уже установлены."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
@@ -36,16 +36,18 @@ msgstr "Отмена"
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
-msgstr "Щёлкните Далее для обновления кэша пакетов и получения списка пакетов."
+msgstr ""
+"Щёлкните «Далее», чтобы обновить кэш пакетов и получить список пакетов, "
+"которые будут установлены."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
-"Кодеки установлены.\n"
+"Установка кодеков успешно завершена.\n"
 "\n"
-"Удалить эту программу (Salix-codecs-installer)?"
+"Удалить установщик кодеков из системы?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
@@ -61,7 +63,7 @@ msgstr "Описание"
 
 #: src/salix-codecs-installer.ui:723 src/salix-codecs-installer:165
 msgid "Done!"
-msgstr "Готово"
+msgstr "Готово!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
@@ -84,7 +86,7 @@ msgid ""
 msgstr ""
 "Ошибка проверки контрольной суммы пакета.\n"
 "\n"
-"Возможно, это произошло из-за это ошибки его загрузки. Проверьте интернет-"
+"Возможно, это произошло из-за ошибки при его загрузке. Проверьте интернет-"
 "соединение."
 
 #: src/salix-codecs-installer.ui:623
@@ -94,7 +96,8 @@ msgid ""
 msgstr ""
 "Ошибка проверки контрольной суммы репозитория.\n"
 "\n"
-"Возможно, репозиторий повреждён. Проверьте ваши источники пакетов."
+"Возможно, вы используете скомпрометированный репозиторий. Проверьте ваши "
+"источники пакетов."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -103,7 +106,9 @@ msgstr "Установить"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr "Установка кодеков для проигрывания закрытых форматов файлов"
+msgstr ""
+"Установка кодеков, необходимых для воспроизведения форматов с правовыми "
+"ограничениями"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -120,7 +125,7 @@ msgstr "Установка пакетов"
 
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
-msgstr "Кажется, у вас нет прав для записи репозитория с файлами."
+msgstr "Кажется, у вас нет прав на запись файлов репозитория."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
@@ -156,7 +161,7 @@ msgstr "Выход"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Чтение списка пакетов..."
+msgstr "Чтение списков пакетов..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -168,7 +173,7 @@ msgstr "Получение ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
-msgstr "Получение контрольных сумм пакетов..."
+msgstr "Получение списка контрольных сумм..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
@@ -211,14 +216,18 @@ msgid ""
 msgstr ""
 "Ошибка при установке одного из пакетов.\n"
 "\n"
-"Проверьте наличие свободного места на разделе диска с системой Salix OS."
+"Убедитесь, что на жёстком диске достаточно свободного места и что он "
+"смонтирован с правами на запись, и повторите попытку."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
 "These are the packages that are about to be installed. Please check your "
 "country's legislation and select to install only the ones that you are "
 "allowed to."
-msgstr "Отмеченные пакеты кодеков будут установлены."
+msgstr ""
+"Это пакеты, которые будут установлены. Проверьте законодательство вашей "
+"страны и выберите для установки только те, которые вам разрешено "
+"устанавливать."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -226,7 +235,7 @@ msgstr "Общий прогресс"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Обновление списка доступных пакетов"
+msgstr "Обновление локального кэша пакетов"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
@@ -242,6 +251,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
-"Без них вы сможете воспроизводить файлы, закодированные с помощью бесплатных "
+"Без них вы сможете воспроизводить файлы, закодированные с помощью свободных "
 "кодеков, но не сможете воспроизводить коммерческие DVD или некоторые "
 "проприетарные форматы."

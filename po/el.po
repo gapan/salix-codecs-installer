@@ -64,7 +64,7 @@ msgstr "Έτοιμο!"
 
 #: src/salix-codecs-installer-gtk:90
 msgid "Download rate:"
-msgstr "Ρυθμός λήψης"
+msgstr "Ρυθμός λήψης:"
 
 #: src/salix-codecs-installer-gtk:647
 msgid "Downloading packages"
@@ -81,7 +81,7 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
-"Σφάλμα κατά την ταυτοποίηση του αθροίσματος του πακέτου. Αυτό πιθανόν να "
+"Σφάλμα κατά την επαλήθευση του αθροίσματος του πακέτου. Αυτό πιθανόν να "
 "οφείλεται σε λανθασμένη λήψη του πακέτου. Παρακαλούμε ελέγξτε τη σύνδεσή σας "
 "με το internet."
 
@@ -90,8 +90,8 @@ msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Σφάλμα κατά την ταυτοποίηση του αθροίσματος του αποθετηρίου. Ενδέχεται να "
-"χρησιμοποιείτε κάποιο επικίνδυνο αποθετήριο. Παρακαλούμε ελέγξτε τις πηγές "
+"Σφάλμα κατά την επαλήθευση του αθροίσματος του αποθετηρίου. Ενδέχεται να "
+"χρησιμοποιείτε κάποιο παραβιασμένο αποθετήριο. Παρακαλούμε ελέγξτε τις πηγές "
 "των πακέτων."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
@@ -102,8 +102,8 @@ msgstr "Εγκατάσταση"
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
 msgstr ""
-"Εγκατάσταση (απο)κωδικοποιητών που απαιτούνται για την αναπαραγωγή και "
-"δημιουργία αρχείων πολυμέσων κλειστής αρχιτεκτονικής"
+"Εγκατάσταση των (απο)κωδικοποιητών που απαιτούνται για την αναπαραγωγή "
+"μορφών με νομικούς περιορισμούς"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -158,7 +158,7 @@ msgstr "Έξοδος"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Ανάγνωση λίστας πακέτων"
+msgstr "Ανάγνωση λίστας πακέτων..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -182,7 +182,7 @@ msgstr "Ανάκτηση δεδομένων πακέτων..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
-msgstr "Ανάκτηση λίστας διορθώσεων"
+msgstr "Ανάκτηση λίστας διορθώσεων..."
 
 #: src/salix-codecs-installer-gtk:795 src/salix-codecs-installer:25
 msgid ""
@@ -190,8 +190,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
-"Κάποιοι (απο)κωδικοποιητές πολυμέσων ενδέχεται να καταπατούν πατέντες "
-"λογισμικού και η διανομή τους δεν επιτρέπεται σε ορισμένα κράτη."
+"Κάποιοι (απο)κωδικοποιητές πολυμέσων καλύπτονται από πατέντες και "
+"δημιουργούν προβλήματα διανομής σε ορισμένα κράτη. Επομένως, η υποστήριξη "
+"για όλους τους (απο)κωδικοποιητές δεν περιλαμβάνεται εξ ορισμού στο Salix."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -199,9 +200,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
-"Υπήρξε ένα σφάλμα κατά τη σύνδεση με τουλάχιστον μια αποθήκη λογισμικού. "
-"Παρακαλώ ελέγξτε ότι η σύνδεσή σας με το internet λειτουργεί σωστά και οι "
-"αποθήκες λογισμικού είναι σωστά ορισμένες στο /etc/slapt-get/slapt-getrc."
+"Υπήρξε ένα σφάλμα κατά τη σύνδεση με τουλάχιστον ένα αποθετήριο. Παρακαλούμε "
+"ελέγξτε ότι η σύνδεσή σας με το internet λειτουργεί σωστά και τα αποθετήρια "
+"είναι σωστά ορισμένα στο /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -209,9 +210,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
-"Υπήρξε ένα σφάλμα κατά τη λήξη των απαιτούμενων πακέτων. Παρακαλώ ελέγξτε αν "
-"υπάρχει αρκετός χώρος στο δίσκο αν η σύνδεσή σας με το internet λειτουργεί "
-"σωστά και προσπαθήστε ξανά."
+"Υπήρξε ένα σφάλμα κατά την εγκατάσταση ενός από τα πακέτα. Παρακαλούμε "
+"ελέγξτε αν υπάρχει αρκετός χώρος στον σκληρό σας δίσκο και αν αυτός είναι "
+"προσαρτημένος με δικαιώματα εγγραφής και προσπαθήστε ξανά."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -220,7 +221,7 @@ msgid ""
 "allowed to."
 msgstr ""
 "Αυτά είναι τα πακέτα που πρόκειται να εγκατασταθούν. Παρακαλούμε ελέγξτε τη "
-"νομοθεσία στη χώρα σας και επιλέξτε να εγκαταστήστε μόνο αυτά τα οποία σας "
+"νομοθεσία στη χώρα σας και επιλέξτε να εγκαταστήσετε μόνο αυτά τα οποία σας "
 "επιτρέπονται από αυτή."
 
 #: src/salix-codecs-installer.ui:59
@@ -229,7 +230,7 @@ msgstr "Συνολική πρόοδος"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Ανανέωση της τοπικής αποθήκης πακέτων"
+msgstr "Ενημέρωση της τοπικής αποθήκης πακέτων"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
@@ -246,5 +247,5 @@ msgid ""
 "codecs."
 msgstr ""
 "Μπορείτε να αναπαράγετε αρχεία πολυμέσων που χρησιμοποιούν ελεύθερους "
-"κωδικοποιητές, αλλά δεν είναι δυνατή η αναπαραγωγή εμπορικών DVD και κάποιων "
-"άλλων ιδιοταγών αρχείων χωρίς αυτούς τους αποκωδικοποιητές"
+"κωδικοποιητές, αλλά δεν είναι δυνατή η αναπαραγωγή εμπορικών DVD ή η χρήση "
+"κάποιων ιδιοταγών μορφών χωρίς αυτούς τους (απο)κωδικοποιητές."

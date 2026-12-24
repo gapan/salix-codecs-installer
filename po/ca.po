@@ -81,7 +81,7 @@ msgid ""
 "Please, check your internet connection."
 msgstr ""
 "Error en comprovar la suma de verificació del paquet. Probablement això és "
-"conseqüència d'una mala descàrrega. Si us plau, comproveu la connexió a "
+"conseqüència d'una mala baixada. Si us plau, comproveu la connexió a "
 "Internet."
 
 #: src/salix-codecs-installer.ui:623
@@ -99,8 +99,7 @@ msgstr "Instal·la"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr ""
-"La instal·lació de còdecs és necessària per reproduir formats restringits."
+msgstr "Instal·la els còdecs necessaris per reproduir formats restringits"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -138,15 +137,15 @@ msgstr "Res per instal·lar"
 
 #: src/salix-codecs-installer.ui:515
 msgid "OK"
-msgstr "D'ACORD"
+msgstr "D'acord"
 
 #: src/salix-codecs-installer-gtk:797 src/salix-codecs-installer:27
 msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
-"Si us plau, comproveu la legislació del país i seleccioneu instal·lar només "
-"els còdecs si és legal que ho feu."
+"Si us plau, comproveu la legislació del país i seleccioneu instal·lar els "
+"còdecs només si és legal que ho feu."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
@@ -186,7 +185,7 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
-"Alguns còdecs multimèdia són gravats per patents i plantegen problemes de "
+"Alguns còdecs multimèdia estan gravats per patents i plantegen problemes de "
 "distribució a determinats països. Per tant, el suport de tots els còdecs no "
 "està inclòs per defecte a Salix."
 
@@ -207,7 +206,7 @@ msgid ""
 "write permissions and try again."
 msgstr ""
 "Hi ha hagut un error instal·lant un dels paquets. Si us plau, assegureu-vos "
-"que hi ha prou espai disponible al disc dur i que estigui muntat amb "
+"que hi hagi prou espai disponible al disc dur i que estigui muntat amb "
 "permisos d'escriptura i torneu-ho a intentar."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
@@ -226,7 +225,7 @@ msgstr "Progrés total"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Actualitzant la cau de paquets local"
+msgstr "Actualitzant la memòria cau de paquets local"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
@@ -242,6 +241,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
-"Podreu reproduir fitxers codificats amb còdecs gratuïts, però no podreu "
+"Podreu reproduir fitxers codificats amb còdecs lliures, però no podreu "
 "reproduir DVD comercials ni usar alguns formats de propietat sense aquests "
 "còdecs."

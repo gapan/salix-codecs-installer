@@ -6,8 +6,9 @@
 - Buttons and titles of actions: second person imperative ("Asenna", "Poista", "Lopeta").
 - Progress labels: passive present ("Ladataan paketteja", "Noudetaan...").
 - Quotation marks: ”…” (same mark on both sides), e.g. for button names in prose.
-- Sentence case. Write compounds as one word ("multimediakoodekit"); the older
-  "multimedia koodekit" in finished strings is a mistake, do not copy it.
+- Sentence case. Write compounds as one word ("multimediakoodekit").
+- Yes/no questions use the passive with -ko/-kö ("Asennetaanko ...?"), not an
+  imperative with a question mark.
 - "Salix", "DVD", file names and paths stay unchanged.
 
 ## Terms

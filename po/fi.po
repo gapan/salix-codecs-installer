@@ -102,11 +102,11 @@ msgstr ""
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
 msgid "Install multimedia codecs"
-msgstr "Asenna multimedia koodekit"
+msgstr "Asenna multimediakoodekit"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Asenna multimedia koodekit?"
+msgstr "Asennetaanko multimediakoodekit?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"

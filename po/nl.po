@@ -22,7 +22,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr "Alle codec pakketten zijn reeds geinstalleerd."
+msgstr "Alle codecpakketten zijn reeds geïnstalleerd."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
@@ -34,16 +34,16 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
-"Klik op Volgende om de pakketcache te 'updaten' en om een lijst van "
-"pakketten te ontvangen welk geinstalleerd gaan worden."
+"Klik op Volgende om de pakketcache bij te werken en een lijst te ontvangen "
+"van de pakketten die geïnstalleerd gaan worden."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
 "Codecs installation was succesfully completed. Would you like to remove the "
 "codecs installer from your system?"
 msgstr ""
-"De codecs installatie was succesvol. Wilt u de codecs 'installer' "
-"verwijderen van uw systeem?"
+"De installatie van de codecs is met succes voltooid. Wilt u het codec-"
+"installatieprogramma van uw systeem verwijderen?"
 
 #: src/salix-codecs-installer.ui:659
 msgid ""
@@ -51,7 +51,7 @@ msgid ""
 "missing from your repositories. Please, check your package sources."
 msgstr ""
 "Kon de lijst van te installeren pakketten niet aanmaken. Mogelijk ontbreken "
-"er enkele pakketten in uw 'repositories'. Controleer uw pakket 'sources'."
+"er enkele pakketten in uw repository's. Controleer uw pakketbronnen."
 
 #: src/salix-codecs-installer-gtk:848
 msgid "Description"
@@ -80,16 +80,18 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
-"Fout bij het controleren van de pakket 'checksum'. Dit is mogelijk als "
-"gevolg van een foutieve download. Controleer uw internetverbinding."
+"Fout bij het controleren van de controlesom van het pakket. Dit is "
+"waarschijnlijk het gevolg van een foutieve download. Controleer uw "
+"internetverbinding."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Fout bij het controleren van de 'repository checksum'. Het is mogelijk dat u "
-"een gehackte repository gebruikt. Controleer uw pakket 'sources'."
+"Fout bij het controleren van de controlesom van de repository. Het is "
+"mogelijk dat u een gecompromitteerde repository gebruikt. Controleer uw "
+"pakketbronnen."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -98,16 +100,18 @@ msgstr "Installeren"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr "Installeer de codecs nodig om gelicentieerde formaten af te spelen"
+msgstr ""
+"Installeer de codecs die nodig zijn om formaten met wettelijke beperkingen "
+"af te spelen"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
 msgid "Install multimedia codecs"
-msgstr "Installeer multimedia codecs"
+msgstr "Installeer multimediacodecs"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Installeer multimedia codecs?"
+msgstr "Installeer multimediacodecs?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
@@ -116,12 +120,12 @@ msgstr "Pakketten installeren"
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
 msgstr ""
-"het blijkt dat u niet de goede rechten heeft om de 'repository' bestanden te "
-"wijzigen."
+"Het blijkt dat u niet de juiste rechten hebt om de repositorybestanden te "
+"schrijven."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
-msgstr "Lijst van te installeren pakketten "
+msgstr "Lijst van te installeren pakketten"
 
 #: src/salix-codecs-installer-gtk:842
 msgid "Name"
@@ -144,8 +148,8 @@ msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
-"Controleer de legaliteit in uw land en alleen wanneer het legaal is, "
-"selecteer dan de optie om de codecs te installeren."
+"Controleer de wetgeving in uw land en kies er alleen voor om de codecs te "
+"installeren als dat voor u legaal is."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
@@ -153,7 +157,7 @@ msgstr "Sluit af"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Pakketlijst lezen..."
+msgstr "Pakketlijsten lezen..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -161,19 +165,19 @@ msgstr "Verwijder"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr "Changelog.txt ontvangen..."
+msgstr "ChangeLog.txt ontvangen..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
-msgstr "'Checksum' lijst ontvangen..."
+msgstr "Lijst met controlesommen ontvangen..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
-msgstr "'Checksum' handtekening ontvangen..."
+msgstr "Handtekening van controlesommen ontvangen..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr "Pakketdata ontvangen.."
+msgstr "Pakketdata ontvangen..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
@@ -185,9 +189,9 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
-"Sommige multimedia codecs zijn gepatenteerd en dit kan in bepaalde landen "
-"distributieproblemen opleveren. Zodoende is ondersteuning voor alle codecs "
-"niet standaard in Salix."
+"Sommige multimediacodecs zijn gepatenteerd en dit kan in bepaalde landen "
+"distributieproblemen opleveren. Daarom is ondersteuning voor alle codecs "
+"niet standaard in Salix opgenomen."
 
 #: src/salix-codecs-installer.ui:695
 msgid ""
@@ -195,9 +199,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
-"Er is een fout opgetreden bij het verbinden naar een van de 'repositories'. "
-"Conttoleer of u een werkende internetverbinding heeft en de goede 'sources' "
-"gespecificeerd in /etc/slapt-get/slapt-getrc."
+"Er is een fout opgetreden bij het verbinden met een van de repository's. "
+"Controleer of u een werkende internetverbinding hebt en of de juiste bronnen "
+"zijn opgegeven in /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -206,8 +210,8 @@ msgid ""
 "write permissions and try again."
 msgstr ""
 "Er is een fout opgetreden bij het installeren van een van de pakketten. "
-"Controleer of er genoeg ruimte is op uw harde schijf en dat het ge-mount is "
-"met schrijfrechten en probeer het vervolgens nogmaals."
+"Controleer of er genoeg ruimte is op uw harde schijf en of deze met "
+"schrijfrechten is aangekoppeld, en probeer het vervolgens nogmaals."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -215,9 +219,8 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"Dit zijn de pakketten welke geinstalleerd gaan worden. Controleer de "
-"legaliteit van uw land en selecteer uitsluitend degenen welke toegestaan "
-"zijn."
+"Dit zijn de pakketten die geïnstalleerd gaan worden. Controleer de wetgeving "
+"van uw land en selecteer uitsluitend de pakketten die u mag installeren."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -225,11 +228,11 @@ msgstr "Totale voortgang"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Lokale pakketcache 'updaten'."
+msgstr "Lokale pakketcache bijwerken"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr "'Checksum' handtekening controleren..."
+msgstr "Handtekening van controlesommen controleren..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"
@@ -241,6 +244,6 @@ msgid ""
 "able to play commercial DVDs or use some proprietary formats without these "
 "codecs."
 msgstr ""
-"U kunt bestanden afspelen die met gratis codecs ge-encodeerd zijn, maar u "
-"kunt geen commerciêle DVDs of merkgebonden formaten afspelen zonder deze "
-"codecs."
+"U kunt bestanden afspelen die met vrije codecs gecodeerd zijn, maar zonder "
+"deze codecs kunt u geen commerciële DVD's afspelen of bepaalde merkgebonden "
+"formaten gebruiken."

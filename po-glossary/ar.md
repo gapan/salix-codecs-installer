@@ -2,7 +2,7 @@
 
 ## Style
 - Modern Standard Arabic; masculine singular address (هل تريد، تأكد، بلدك).
-- "Please" is الرجاء (one older string uses من فضلك; one uses the plural بلدكم).
+- "Please" is الرجاء (one older string uses من فضلك).
 - Buttons, titles and progress labels use the verbal noun (تثبيت، إزالة، استرداد...).
 - Error messages: "خطأ عند ..." or "حدث خطأ أثناء ..."; "could not" is تعذر.
 - Instructions to the user use the imperative (انقر، تأكد).
@@ -13,15 +13,15 @@
 ## Terms
 | English | Translation | Notes |
 |---|---|---|
-| codec | برامج الترميز | finished strings more often use الترميز alone, which also reads as "encoding" |
+| codec | برامج الترميز | "codec packages": حزم برامج الترميز; do not use bare الترميز |
 | package | حزمة (ج. حزم) | |
-| repository | مستودع | |
-| package source | مصادر الحزمة | |
+| repository | مستودع | "compromised": مخترق |
+| package source | مصادر الحزم | |
 | package cache | ذاكرة التخزين للحزم | |
 | checksum | المجموع الاختباري | |
 | signature | توقيع | |
 | patch | تصحيح | "patch list": قائمة التصحيح |
-| download | تنزيل | "Download rate" and "bad download" use تحميل |
+| download | تنزيل | |
 | install | تثبيت | |
 | remove | إزالة | |
 | retrieve | استرداد | |

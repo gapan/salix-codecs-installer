@@ -13,6 +13,7 @@
 | English | Translation | Notes |
 |---|---|---|
 | codec | कोडेक्स | used for singular and plural |
+| free codecs | मुक्त कोडेक्स | free as in freedom, not निःशुल्क; proprietary is अमुक्त |
 | package | पैकेज | |
 | repository | पैकेज-संग्रह | |
 | package source | पैकेज स्रोत | |

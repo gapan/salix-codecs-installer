@@ -23,7 +23,7 @@ msgstr ""
 
 #: src/salix-codecs-installer.ui:499 src/salix-codecs-installer:110
 msgid "All codec packages are already installed."
-msgstr "Tutti i pacchetti dei codec sono già installati"
+msgstr "Tutti i pacchetti dei codec sono già installati."
 
 #: src/salix-codecs-installer.ui:27 src/salix-codecs-installer.ui:155
 #: src/salix-codecs-installer.ui:284 src/salix-codecs-installer:32
@@ -35,8 +35,8 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
-"Clicca su Next per aggiornare la cache dei pacchetti ed ottenere la lista di "
-"quelli che saranno installati."
+"Clicca su Successivo per aggiornare la cache dei pacchetti ed ottenere la "
+"lista di quelli che saranno installati."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
@@ -90,17 +90,17 @@ msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Errore nella verifica delle somme dei repository. Probabilmente stai usando "
-"un repository compromesso. Per favore controlla le fonti dei pacchetti."
+"Errore nella verifica delle somme dei repository. Potresti star usando un "
+"repository compromesso. Per favore controlla le fonti dei pacchetti."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
-msgstr "In installazione"
+msgstr "Installa"
 
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr " Installa i codec necessari per riprodurre i formati con restrizioni"
+msgstr "Installa i codec necessari per riprodurre i formati con restrizioni"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -109,7 +109,7 @@ msgstr "Installa i codec multimediali"
 
 #: src/salix-codecs-installer.ui:135 src/salix-codecs-installer:30
 msgid "Install multimedia codecs?"
-msgstr "Installare i codecs multimediali?"
+msgstr "Installare i codec multimediali?"
 
 #: src/salix-codecs-installer-gtk:698
 msgid "Installing packages"
@@ -144,7 +144,7 @@ msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
-"A tal propostito controlla la legislazione del tuo paese ed installa questi "
+"A tal proposito controlla la legislazione del tuo paese ed installa questi "
 "codec soltanto se puoi farlo legalmente."
 
 #: src/salix-codecs-installer.ui:745
@@ -153,7 +153,7 @@ msgstr "Abbandona"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Sto leggendo la lista dei pacchetti..."
+msgstr "Sto leggendo le liste dei pacchetti..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -161,7 +161,7 @@ msgstr "Rimuovi"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr "Recupero il file changelog.txt"
+msgstr "Recupero il file ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
@@ -196,7 +196,7 @@ msgid ""
 "get/slapt-getrc."
 msgstr ""
 "Si è verificato un errore durante la connessione ad uno dei repository. "
-"Verifica che la connessione internet sia attiva e che la fonti corrette "
+"Verifica che la connessione internet sia attiva e che le fonti corrette "
 "siano inserite in /etc/slapt-get/slapt-getrc."
 
 #: src/salix-codecs-installer.ui:587
@@ -243,4 +243,4 @@ msgid ""
 msgstr ""
 "Sarai in grado di aprire file codificati con codec liberi, ma non potrai "
 "leggere i DVD in commercio o alcuni dei formati proprietari senza aver "
-"installato questi codec.  "
+"installato questi codec."

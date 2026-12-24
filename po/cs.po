@@ -34,7 +34,9 @@ msgstr "Zrušit"
 msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
-msgstr "Přejete si nainstalovat tyto dodatečné multimediální kodeky?"
+msgstr ""
+"Klepněte na „Další“ pro aktualizaci balíčkovací paměti a získání seznamu "
+"balíčků, které se budou instalovat."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
@@ -88,7 +90,7 @@ msgid ""
 "repository. Please, check your package sources."
 msgstr ""
 "Chyba při verifikaci kontrolního součtu repozitáře. Možná používáte "
-"poškozené repozitáře. Prosím zkontrolujte zdroje balíčků."
+"kompromitovaný repozitář. Prosím zkontrolujte zdroje balíčků."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -150,7 +152,7 @@ msgstr "Ukončit"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Načítání seznamu balíčku..."
+msgstr "Načítání seznamů balíčků..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -158,7 +160,7 @@ msgstr "Odebrat"
 
 #: src/salix-codecs-installer-gtk:430
 msgid "Retrieving ChangeLog.txt..."
-msgstr "Získávání souboru změn - ChangeLog.txt..."
+msgstr "Získávání souboru změn – ChangeLog.txt..."
 
 #: src/salix-codecs-installer-gtk:391
 msgid "Retrieving checksum list..."
@@ -170,7 +172,7 @@ msgstr "Získávání podpisu kontrolních součtů..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr "Získávání dat o balíčku..."
+msgstr "Získávání dat o balíčcích..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
@@ -192,7 +194,7 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
-"Během připojování na jeden z repozitářů se objevila chyba. Ujistěte se, zda "
+"Během připojování k jednomu z repozitářů se objevila chyba. Ujistěte se, že "
 "máte fungující internetové připojení a správně nastavené zdroje v /etc/slapt-"
 "get/slapt-getrc."
 
@@ -202,9 +204,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
-"Vyskytla se chyba při instalaci jednoho z balíčků. Prosím ujistěte se, zda "
-"je na cílovém disku dostatek volného místa, že je připojen s možností zápisu "
-"a zkuste to znovu."
+"Vyskytla se chyba při instalaci jednoho z balíčků. Prosím ujistěte se, že je "
+"na cílovém disku dostatek volného místa, že je připojen s možností zápisu, a "
+"zkuste to znovu."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -212,8 +214,8 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"Tyto balíčky se budou instalovat. Prosím ověřte legislativně, zda je to "
-"možné a povolte jen ty, které povolit můžete."
+"Tyto balíčky se budou instalovat. Prosím ověřte legislativu vaší země a "
+"vyberte k instalaci jen ty, které nainstalovat smíte."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
@@ -225,7 +227,7 @@ msgstr "Aktualizace lokální balíčkovací paměti"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr "Ověřování kontrolního součtu podpisu..."
+msgstr "Ověřování podpisu kontrolních součtů..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"

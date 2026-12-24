@@ -83,16 +83,16 @@ msgid ""
 "Error verifying package checksum. This is probably due to a bad download. "
 "Please, check your internet connection."
 msgstr ""
-"Помилка перевірки контрольної суми пакунка. Можливо це через помилку "
-"звантажування. Перевірте Ваш зв’язок з інтернетом."
+"Помилка перевірки контрольної суми пакунка. Можливо, це через помилку "
+"звантаження. Перевірте Ваш зв’язок з інтернетом."
 
 #: src/salix-codecs-installer.ui:623
 msgid ""
 "Error verifying repository checksum. You could be using a compromised "
 "repository. Please, check your package sources."
 msgstr ""
-"Помилка перевірки контрольної суми сховища. Ви можете використовувати "
-"неперевірене сховище. Будь ласка, перевірте джерела пакунків."
+"Помилка перевірки контрольної суми сховища. Можливо, Ви використовуєте "
+"скомпрометоване сховище. Будь ласка, перевірте джерела пакунків."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -101,8 +101,7 @@ msgstr "Встановити"
 #: salix-codecs-installer.desktop.in.h:2
 #: salix-codecs-installer-kde.desktop.in.h:2
 msgid "Install codecs required for playing restricted formats"
-msgstr ""
-"Встановлення кодеків потрібне для програвання деяких обмежених форматів"
+msgstr "Встановити кодеки, потрібні для відтворення обмежених форматів"
 
 #: salix-codecs-installer.desktop.in.h:1
 #: salix-codecs-installer-kde.desktop.in.h:1
@@ -119,7 +118,7 @@ msgstr "Встановлення пакунків"
 
 #: src/salix-codecs-installer.ui:466
 msgid "It seems you don't have the permissions to write the repository files."
-msgstr "Виглядає на то, що у Вас немає дозволу до запису файлів сховищ."
+msgstr "Схоже, що у Вас немає дозволу на запис файлів сховищ."
 
 #: src/salix-codecs-installer.ui:266 src/salix-codecs-installer:135
 msgid "List of packages to install"
@@ -146,8 +145,8 @@ msgid ""
 "Please check the legislation in your country and select to install the "
 "codecs only if it is legal for you to do so."
 msgstr ""
-"Перевірте законодавство Вашої країни і виберіть для встановлення ті кодеки, "
-"які легальними."
+"Перевірте законодавство Вашої країни і виберіть встановлення кодеків, лише "
+"якщо це для Вас законно."
 
 #: src/salix-codecs-installer.ui:745
 msgid "Quit"
@@ -155,7 +154,7 @@ msgstr "Вийти"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Читання списку пакунків..."
+msgstr "Читання списків пакунків..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -171,11 +170,11 @@ msgstr "Отримання списку контрольних сум..."
 
 #: src/salix-codecs-installer-gtk:409
 msgid "Retrieving checksum signature..."
-msgstr "Отримання підписів контрольних сум..."
+msgstr "Отримання підпису контрольних сум..."
 
 #: src/salix-codecs-installer-gtk:352
 msgid "Retrieving package data..."
-msgstr "Отримання даних пакунка..."
+msgstr "Отримання даних пакунків..."
 
 #: src/salix-codecs-installer-gtk:371
 msgid "Retrieving patch list..."
@@ -187,7 +186,7 @@ msgid ""
 "in certain countries. Therefore, support for all codecs is not included by "
 "default in Salix."
 msgstr ""
-"Деякі мультимедійні кодеки охороняються патентами і існує проблема їх "
+"Деякі мультимедійні кодеки охороняються патентами, і існує проблема їх "
 "розповсюдження в деяких країнах. Через це підтримка усіх кодеків типово не "
 "включена в Salix."
 
@@ -197,9 +196,9 @@ msgid ""
 "a working internet connection and the right sources specified in /etc/slapt-"
 "get/slapt-getrc."
 msgstr ""
-"Сталася помилка при спробі зв’язатися зі сховищем. Переконайтесь, що Ви "
-"маєте інтернет-з’єднання і правильно вказані сховища у /etc/slapt-get/slapt-"
-"getrc"
+"Сталася помилка при спробі зв’язатися з одним зі сховищ. Переконайтесь, що "
+"інтернет-з’єднання працює і що у /etc/slapt-get/slapt-getrc вказані "
+"правильні сховища."
 
 #: src/salix-codecs-installer.ui:587
 msgid ""
@@ -207,9 +206,9 @@ msgid ""
 "is enough available space in your hard drive and that it is mounted with "
 "write permissions and try again."
 msgstr ""
-"Сталась помилка встановлення одного з пакунків. Переконайтесь, чи Ви маєте "
-"достатньо місця на Вашому твердому диску і що він змонтований з дозволом "
-"запису, і спробуйте знову."
+"Сталася помилка встановлення одного з пакунків. Переконайтесь, що Ви маєте "
+"достатньо місця на Вашому твердому диску і що він змонтований з дозволом на "
+"запис, і спробуйте знову."
 
 #: src/salix-codecs-installer.ui:426 src/salix-codecs-installer:134
 msgid ""
@@ -217,20 +216,20 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"Кілька пакунків буде встановлено. Перевірте законодавство Вашої країни і "
-"виберіть для встановлення ті, які ним не заборонені."
+"Ось пакунки, які буде встановлено. Перевірте законодавство Вашої країни і "
+"виберіть для встановлення лише ті, які Вам дозволено встановлювати."
 
 #: src/salix-codecs-installer.ui:59
 msgid "Total progress"
-msgstr "Повний прогрес"
+msgstr "Загальний прогрес"
 
 #: src/salix-codecs-installer-gtk:573
 msgid "Updating local package cache"
-msgstr "Оновлення кешу локальних пакунків"
+msgstr "Оновлення локального кешу пакунків"
 
 #: src/salix-codecs-installer-gtk:419
 msgid "Verifying checksum signature..."
-msgstr "Перевірка підписів контрольних сум..."
+msgstr "Перевірка підпису контрольних сум..."
 
 #: src/salix-codecs-installer-gtk:845
 msgid "Version"

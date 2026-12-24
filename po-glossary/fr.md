@@ -5,7 +5,7 @@
 - Button labels in the infinitive (Installer, Annuler, Quitter, Supprimer); "Next" is "Suivant".
 - Titles and progress labels as noun phrases ("Installation des paquets", "Récupération de …").
 - Progress messages end with the single character "…".
-- Space before a colon ("Taux de téléchargement :"); most existing strings have none before "?" or "!" except in sentences ("supplémentaires ?").
+- Space before ":", "?" and "!" ("Taux de téléchargement :", "Terminé !").
 - Typographic hyphen U+2011 in inversions and compounds ("Voulez‑vous", "Assurez‑vous").
 - Straight apostrophe (').
 - Sentence case. "Salix", "ChangeLog.txt", "DVD" and paths stay unchanged.
@@ -28,3 +28,4 @@
 | internet connection | connexion Internet | |
 | free codecs | codecs libres | |
 | proprietary formats | formats propriétaires | |
+| restricted formats | formats restreints | |

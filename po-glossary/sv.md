@@ -4,9 +4,9 @@
 - Informal "du" / "din".
 - Buttons and titles: verb in the infinitive/imperative ("Installera", "Avbryt", "Ta bort"); "Nästa" for "Next".
 - Progress labels: present tense ("Hämtar ...", "Läser ...", "Installerar paket"), with "..." as in the source.
-- "Please" is "Vänligen, kontrollera ..."; some older strings omit it ("Kontrollera ...").
+- "Please" is "Vänligen kontrollera ..." (no comma); some strings omit it ("Kontrollera ...").
 - Errors: "Fel vid ..." or "Det uppstod ett fel vid ...".
-- Sentence case; "codecs" is kept in English, also as plural.
+- Sentence case; "codecs" is kept in English, also as plural. Write compounds solid ("codecpaket", "multimediacodecs").
 - Keep Salix, ChangeLog.txt, DVD and /etc/slapt-get/slapt-getrc.
 
 ## Terms
@@ -19,11 +19,13 @@
 | package cache | paketcache ("paketcachen") | |
 | checksum | kontrollsumma | |
 | signature | signatur | |
-| patch | patch ("patch lista") | usual Swedish compound would be "patchlista" |
+| patch | patch ("patchlista") | |
 | download | ladda ner; nedladdning | |
 | install | installera; installation | |
 | remove | ta bort | |
-| codecs installer | codecs installationsprogrammet | |
+| codecs installer | codecinstallationsprogrammet | |
 | free (codecs) | fri, plural fria | |
 | proprietary | proprietär | |
-| internet connection | internetanslutning | also written "Internetanslutning", "Internet-anslutning" |
+| internet connection | internetanslutning | |
+| restricted formats | begränsade format | legally restricted, not "licensierade" |
+| progress | förlopp | |

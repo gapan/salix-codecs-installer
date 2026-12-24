@@ -7,7 +7,7 @@
 - Errors: "Erro ao ...", "Houve um erro ao ...", "Não foi possível ...".
 - Sentence case; ellipsis written as "...".
 - "codecs", "download", "cache", "checksum", "Salix" kept as they are.
-- Quote a button by its translated label, without quotation marks (Clique Próximo).
+- Quote a button by its translated label, without quotation marks (Clique em Próximo).
 
 ## Terms
 | English | Translation | Notes |
@@ -25,6 +25,6 @@
 | install | instalar | |
 | remove | remover | |
 | retrieving | recuperando | |
-| verify / check | verificar | one finished string uses "cheque" |
+| verify / check | verificar | |
 | free codecs | codecs livres | |
 | update (verb) | atualizar | |

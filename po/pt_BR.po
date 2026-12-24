@@ -37,8 +37,8 @@ msgid ""
 "Click Next to update the package cache and receive a list of packages about "
 "to be installed."
 msgstr ""
-"Clique Próximo para atualizar o pacote cache e receber uma lista dos pacotes "
-"a serem instalados."
+"Clique em Próximo para atualizar o cache de pacotes e receber uma lista dos "
+"pacotes a serem instalados."
 
 #: src/salix-codecs-installer.ui:730 src/salix-codecs-installer:164
 msgid ""
@@ -93,7 +93,7 @@ msgid ""
 "repository. Please, check your package sources."
 msgstr ""
 "Erro ao verificar o checksum do repositório. Você pode estar usando um "
-"repositório comprometido. Por favor, cheque as fontes dos seus pacotes."
+"repositório comprometido. Por favor, verifique as fontes dos seus pacotes."
 
 #: src/salix-codecs-installer.ui:298 src/salix-codecs-installer-gtk:839
 msgid "Install"
@@ -156,7 +156,7 @@ msgstr "Sair"
 
 #: src/salix-codecs-installer-gtk:320
 msgid "Reading package lists..."
-msgstr "Lendo lista de pacotes..."
+msgstr "Lendo listas de pacotes..."
 
 #: src/salix-codecs-installer.ui:759
 msgid "Remove"
@@ -218,7 +218,7 @@ msgid ""
 "country's legislation and select to install only the ones that you are "
 "allowed to."
 msgstr ""
-"esses são os pacotes que estão prestes a serem instalados. Por favor, "
+"Esses são os pacotes que estão prestes a serem instalados. Por favor, "
 "verifique a legislação do seu país e selecione para instalar apenas os que "
 "lhe são permitidos."
 

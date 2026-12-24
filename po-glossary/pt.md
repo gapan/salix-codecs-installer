@@ -12,13 +12,13 @@
 ## Terms
 | English | Translation | Notes |
 |---|---|---|
-| codec | codificador | "codec" also used, in the text about free codecs |
-| multimedia codecs | codificadores multimédia | |
+| codec | codec | plural "codecs"; not "codificador" (not only an encoder) |
+| multimedia codecs | codecs multimédia | |
 | package | pacote | |
 | repository | repositório | |
-| package source | fonte (de pacotes) | existing strings say just "fontes" |
+| package source | fonte (de pacotes) | |
 | package cache | cache de pacotes | feminine: "a cache" |
-| checksum | checksum | |
+| checksum | checksum | "lista de checksum", "assinatura de checksum" |
 | signature | assinatura | |
 | patch | correção | "patch list" = lista de correções |
 | download | receção / receber | "Taxa de receção", "A receber pacotes" |

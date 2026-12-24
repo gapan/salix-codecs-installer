@@ -3,7 +3,7 @@
 ## Style
 - Address the user with singular "thu"; imperatives are singular (Stàlaich, Thoir sùil, Dèan cinnteach).
 - Buttons and the application name use the imperative (Stàlaich codec-ean ioma-mheadhanan).
-- Progress labels use a verbal noun: "A' ..." / "Ag ..." for messages ending in "...", a bare noun for headings (Stàladh pacaidean). Note: "Faighinn air ais ChangeLog.txt..." lacks the "A'".
+- Progress labels use a verbal noun: "A' ..." / "Ag ..." for messages ending in "...", a bare noun for headings (Stàladh pacaidean).
 - "Please" is not translated; use the plain imperative.
 - Sentence case. Use “ ” to quote button labels.
 - Kept as is: Salix, ChangeLog.txt, DVD (plural DVDan), file paths.
@@ -11,7 +11,7 @@
 ## Terms
 | English | Translation | Notes |
 |---|---|---|
-| codec | codec, pl. codec-ean | one older string uses "còdaichean" |
+| codec | codec, pl. codec-ean | |
 | package | pacaid (fem.), pl. pacaidean | |
 | repository | ionad-tasgaidh, pl. ionadan-tasgaidh | |
 | package source | tùs phacaidean, pl. tùsan nam pacaidean | |
