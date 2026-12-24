@@ -153,8 +153,7 @@ class SalixCodecsInstaller:
         try:
             u = urllib.request.urlopen(url)
             return True
-        except urllib.error.HTTPError as xxx_todo_changeme:
-            urllib.error.URLError = xxx_todo_changeme
+        except urllib.error.HTTPError:
             return False
 
     def verify_checksum(self, working_dir, file):
