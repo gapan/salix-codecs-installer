@@ -57,6 +57,10 @@ def pkg_is_installed(pkg):
 
 
 
+class PackageListError(Exception):
+    pass
+
+
 class DownloadMeter(urlp.BaseMeter):
 
     def __init__(self, fo=sys.stderr):
@@ -452,6 +456,8 @@ class SalixCodecsInstaller:
         cmd = [ 'LANG=C /usr/sbin/slapt-get --print-uris -s -i ' + pkgstr ]
         process = subprocess.Popen(cmd, stdout=subprocess.PIPE, shell=True)
         output = process.communicate()[0].decode().split('\n')
+        if process.returncode != 0:
+            raise PackageListError
         uris = []
         for line in output:
             line = line.strip()
@@ -541,8 +547,15 @@ class SalixCodecsInstaller:
             repos = self.download_repo_info()
             self.create_package_data(repos)
             pkglist = self.pkglist()
-            uris = self.pkg_uris(pkglist)
+            if pkglist:
+                uris = self.pkg_uris(pkglist)
+            else:
+                uris = []
             to_be_installed = self.pkg_detailed_list(uris)
+            # every package should have been found in package_data
+            found = set(i[2] for i in to_be_installed)
+            if found != set(i.rpartition('/')[2] for i in uris):
+                raise PackageListError
             if len(to_be_installed) == 0:
                 GLib.idle_add(self.dialog_update.hide)
                 GLib.idle_add(self.messagedialog_nopkgs.show)
@@ -558,6 +571,9 @@ class SalixCodecsInstaller:
                          i[0], i[1], i[2], i[3], i[4], i[5], i[6]])
         except KeyboardInterrupt:
             GLib.idle_add(self.dialog_update.hide)
+        except PackageListError:
+            GLib.idle_add(self.dialog_update.hide)
+            GLib.idle_add(self.messagedialog_pkglist_error.show)
         except IOError:
             GLib.idle_add(self.dialog_update.hide)
             GLib.idle_add(self.messagedialog_dir_error.show)
@@ -769,6 +785,8 @@ class SalixCodecsInstaller:
             'messagedialog_sources_error')
         self.messagedialog_pkginstall_error = builder.get_object(
             'messagedialog_pkginstall_error')
+        self.messagedialog_pkglist_error = builder.get_object(
+            'messagedialog_pkglist_error')
         self.messagedialog_dir_error = builder.get_object(
             'messagedialog_dir_error')
         self.messagedialog_repo_checksum = builder.get_object(
