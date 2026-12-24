@@ -68,6 +68,7 @@ for i in $CODEC_PKGS; do
 		grep "Package Required:\|Package Suggests" | \
 		sed "s/Package Required:[ ]*//" | \
 		sed "s/Package Suggests:[ ]*//" | \
+		sed "s/[ ]*[<>=][<>=]*[ ]*[^ ,|]*//g" | \
 		sed "s/,/\n/g" | \
 		sed "s/ /\n/g")
 	all_pkgs="$all_pkgs $output"

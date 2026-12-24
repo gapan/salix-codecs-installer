@@ -6,6 +6,7 @@ gi.require_version('Gtk', '3.0')
 from gi.repository import Gtk
 from gi.repository import GLib
 import os
+import re
 import sys
 import subprocess
 import errno
@@ -424,6 +425,8 @@ class SalixCodecsInstaller:
         pkgs = []
         for line in output.split('\n'):
             if line.startswith('Package'):
+                # drop version constraints, e.g. "foo >= 1.0"
+                line = re.sub(r' *[<>=]+ *[^ ,|]*', '', line)
                 for i in line.rpartition('Package Required:')[2]\
                                         .rpartition('Package Suggests:')[2]\
                                         .strip(' ')\
